@@ -66,7 +66,10 @@ export function useSeo(input: SeoInput | (() => SeoInput)) {
       script: (data.jsonLd ?? []).map((entry, index) => ({
         type: 'application/ld+json',
         key: `ld-${index}`,
-        innerHTML: JSON.stringify({ '@context': 'https://schema.org', ...entry }),
+        innerHTML: JSON.stringify({ '@context': 'https://schema.org', ...entry }).replace(
+          /</g,
+          '\\u003c',
+        ),
       })),
     };
   });
