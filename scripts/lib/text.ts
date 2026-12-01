@@ -87,7 +87,20 @@ const EN_MONTHS = [
   'november',
   'december',
 ];
-const EN_SHORT = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+const EN_SHORT = [
+  'jan',
+  'feb',
+  'mar',
+  'apr',
+  'may',
+  'jun',
+  'jul',
+  'aug',
+  'sep',
+  'oct',
+  'nov',
+  'dec',
+];
 const PL_GENITIVE = [
   'stycznia',
   'lutego',
@@ -141,7 +154,10 @@ export function findLaunchDate(text: string, published: Date): string | undefine
   );
   if (enDay) {
     const token = enDay[1] ?? '';
-    const month = EN_MONTHS.indexOf(token) >= 0 ? EN_MONTHS.indexOf(token) : EN_SHORT.indexOf(token.slice(0, 3));
+    const month =
+      EN_MONTHS.indexOf(token) >= 0
+        ? EN_MONTHS.indexOf(token)
+        : EN_SHORT.indexOf(token.slice(0, 3));
     const year = resolveYear(month, explicitYear, published);
     return `${year}-${pad(month + 1)}-${pad(Number(enDay[2]))}`;
   }

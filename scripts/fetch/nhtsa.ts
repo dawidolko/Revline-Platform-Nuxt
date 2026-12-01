@@ -52,7 +52,9 @@ interface Campaign {
 }
 
 function isoDate(value: string): string {
-  return /^\d{8}$/.test(value) ? `${value.slice(0, 4)}-${value.slice(4, 6)}-${value.slice(6, 8)}` : '';
+  return /^\d{8}$/.test(value)
+    ? `${value.slice(0, 4)}-${value.slice(4, 6)}-${value.slice(6, 8)}`
+    : '';
 }
 
 function tidy(value: string | undefined): string {
@@ -160,7 +162,8 @@ async function main(): Promise<void> {
     });
     if (rows < 1000) throw new Error(`only ${rows} rows, the file format may have changed`);
     const items = finish(campaigns);
-    if (items.length === 0) throw new Error('no campaign matched, the file format may have changed');
+    if (items.length === 0)
+      throw new Error('no campaign matched, the file format may have changed');
     const snapshot: RecallSnapshot = {
       generatedAt: now.toISOString(),
       source: 'us',

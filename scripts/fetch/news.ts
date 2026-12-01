@@ -51,7 +51,7 @@ function textOf(value: unknown): string {
 function linkOf(entry: Node): string {
   const link = entry.link;
   if (typeof link === 'string') return link.trim();
-  for (const candidate of asArray(link as Node | Node[])) {
+  for (const candidate of asArray(link as Node | string | (Node | string)[])) {
     if (typeof candidate === 'string') return candidate.trim();
     const rel = candidate['@rel'];
     if (!rel || rel === 'alternate') return String(candidate['@href'] ?? textOf(candidate)).trim();

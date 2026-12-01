@@ -94,7 +94,10 @@ export function parseReport(xml: string): ParsedAlert[] {
     Array.isArray(node.notifications) ? (node.notifications as Node[]) : [node],
   );
   return notifications
-    .filter((alert) => text(alert.category) === CATEGORY || /motor\s?vehicle|pojazd/i.test(text(alert.category)))
+    .filter(
+      (alert) =>
+        text(alert.category) === CATEGORY || /motor\s?vehicle|pojazd/i.test(text(alert.category)),
+    )
     .map((alert) => ({
       id: text(alert.caseNumber),
       date: isoFromDayFirst(text(alert.publicationDate)),
@@ -120,7 +123,10 @@ export function makesFromBrand(brand: string): string[] {
 }
 
 async function download(url: string): Promise<string> {
-  const response = await politeFetch(url, { headers: { Accept: 'application/xml' }, timeoutMs: 90_000 });
+  const response = await politeFetch(url, {
+    headers: { Accept: 'application/xml' },
+    timeoutMs: 90_000,
+  });
   if (!response.ok) throw new Error(`HTTP ${response.status} for ${url}`);
   return response.text();
 }
@@ -149,7 +155,8 @@ async function main(): Promise<void> {
   const reports = parseReportList(await download(LIST_URL)).sort((a, b) =>
     a.date.localeCompare(b.date),
   );
-  if (reports.length === 0) throw new Error('the report list is empty, the format may have changed');
+  if (reports.length === 0)
+    throw new Error('the report list is empty, the format may have changed');
 
   const since = previous?.lastReport
     ? (reports.find((report) => report.reference === previous.lastReport)?.date ?? '')
@@ -159,7 +166,8 @@ async function main(): Promise<void> {
     : reports.slice(-FIRST_RUN_WEEKS);
 
   const byId = new Map<string, Recall>();
-  for (const item of previous?.items ?? []) byId.set(item.id, { ...item, makes: makesFromBrand(item.brand) });
+  for (const item of previous?.items ?? [])
+    byId.set(item.id, { ...item, makes: makesFromBrand(item.brand) });
 
   if (fresh.length === 0) {
     console.log(`safety-gate: no new weekly report since ${previous?.lastReport}`);
@@ -171,7 +179,9 @@ async function main(): Promise<void> {
     const polishXml = await download(report.url.replace('language=en', 'language=pl')).catch(
       () => '',
     );
-    const polish = new Map(polishXml ? parseReport(polishXml).map((alert) => [alert.id, alert]) : []);
+    const polish = new Map(
+      polishXml ? parseReport(polishXml).map((alert) => [alert.id, alert]) : [],
+    );
     for (const alert of english) byId.set(alert.id, toRecall(alert, polish.get(alert.id)));
     console.log(`safety-gate: ${report.reference} ${english.length} motor vehicle alerts`);
     await pause(1_500);
