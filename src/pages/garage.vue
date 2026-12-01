@@ -224,6 +224,7 @@ useSeo(() => ({ title: t('garage.title'), description: t('garage.description') }
             <ul class="live-list">
               <li v-for="item in live[car.id]?.items" :key="item.NHTSACampaignNumber">
                 <a
+                  rel="noopener noreferrer"
                   :href="`https://www.nhtsa.gov/recalls?nhtsaId=${encodeURIComponent(item.NHTSACampaignNumber)}`"
                   >{{ item.NHTSACampaignNumber }}</a
                 >
@@ -236,7 +237,11 @@ useSeo(() => ({ title: t('garage.title'), description: t('garage.description') }
       </div>
     </section>
 
-    <SourceNote :sources="'EU Safety Gate, NHTSA'" :updated="us.data.value?.generatedAt">
+    <SourceNote
+      :sources="'EU Safety Gate, NHTSA'"
+      :max-age-hours="36"
+      :updated="us.data.value?.generatedAt"
+    >
       {{ t('garage.privacy') }}
     </SourceNote>
   </div>

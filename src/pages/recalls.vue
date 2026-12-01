@@ -161,7 +161,11 @@ useSeo(() => ({
       </button>
     </p>
 
-    <SourceNote :sources="'EU Safety Gate, NHTSA'" :updated="first?.us.generatedAt">
+    <SourceNote
+      :sources="'EU Safety Gate, NHTSA'"
+      :max-age-hours="36"
+      :updated="first?.us.generatedAt"
+    >
       {{
         t('recalls.sourceLine', {
           report: first?.eu.lastReport ?? '',

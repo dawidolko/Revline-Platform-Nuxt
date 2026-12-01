@@ -69,7 +69,7 @@ useSeo(() => ({
           <tbody>
             <tr v-for="feed in FEEDS" :key="feed.id">
               <th scope="row">
-                <a :href="feed.homepage">{{ feed.name }}</a>
+                <a rel="noopener noreferrer" :href="feed.homepage">{{ feed.name }}</a>
               </th>
               <td>{{ t(`lang.${feed.lang}`) }}</td>
               <td>{{ feed.lead ? t('sources.withLead') : t('sources.headlineOnly') }}</td>
@@ -82,7 +82,7 @@ useSeo(() => ({
               </td>
               <td>{{ status[feed.id]?.items ?? 0 }}</td>
               <td>
-                <a :href="feed.terms"
+                <a rel="noopener noreferrer" :href="feed.terms"
                   >{{ t('sources.readTerms') }}<span class="sr-only">: {{ feed.name }}</span></a
                 >
               </td>
@@ -101,7 +101,9 @@ useSeo(() => ({
       <div class="recall-sources">
         <article class="panel source-card">
           <h3>
-            <a :href="RECALL_SOURCES.eu.homepage">{{ RECALL_SOURCES.eu.name }}</a>
+            <a rel="noopener noreferrer" :href="RECALL_SOURCES.eu.homepage">{{
+              RECALL_SOURCES.eu.name
+            }}</a>
           </h3>
           <p>{{ t('sources.euText') }}</p>
           <p class="muted">
@@ -114,12 +116,16 @@ useSeo(() => ({
             }}
           </p>
           <p>
-            <a :href="RECALL_SOURCES.eu.terms">{{ t('sources.euTerms') }}</a>
+            <a rel="noopener noreferrer" :href="RECALL_SOURCES.eu.terms">{{
+              t('sources.euTerms')
+            }}</a>
           </p>
         </article>
         <article class="panel source-card">
           <h3>
-            <a :href="RECALL_SOURCES.us.homepage">{{ RECALL_SOURCES.us.name }}</a>
+            <a rel="noopener noreferrer" :href="RECALL_SOURCES.us.homepage">{{
+              RECALL_SOURCES.us.name
+            }}</a>
           </h3>
           <p>{{ t('sources.usText') }}</p>
           <p class="muted">
@@ -131,7 +137,9 @@ useSeo(() => ({
             }}
           </p>
           <p>
-            <a :href="RECALL_SOURCES.us.terms">{{ t('sources.usTerms') }}</a>
+            <a rel="noopener noreferrer" :href="RECALL_SOURCES.us.terms">{{
+              t('sources.usTerms')
+            }}</a>
           </p>
         </article>
       </div>

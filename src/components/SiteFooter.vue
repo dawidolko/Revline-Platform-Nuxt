@@ -5,7 +5,17 @@
 <script setup lang="ts">
 import { AUTHOR_NAME, AUTHOR_URL, REPO_URL } from '~/config/site';
 
-const { t } = useI18n();
+const { t, locale } = useI18n();
+const switchLocalePath = useSwitchLocalePath();
+const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
+
+function toTop() {
+  window.scrollTo({
+    top: 0,
+    behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+  });
+  document.getElementById('main')?.focus({ preventScroll: true });
+}
 const localePath = useLocalePath();
 </script>
 
@@ -28,7 +38,12 @@ const localePath = useLocalePath();
             <NuxtLink :to="localePath('accessibility')">{{ t('nav.accessibility') }}</NuxtLink>
           </li>
           <li>
-            <a :href="REPO_URL">{{ t('footer.code') }}</a>
+            <NuxtLink :to="switchLocalePath(other)" :hreflang="other" :lang="other">{{
+              other === 'en' ? 'English' : 'Polski'
+            }}</NuxtLink>
+          </li>
+          <li>
+            <a :href="REPO_URL" rel="noopener noreferrer">{{ t('footer.code') }}</a>
           </li>
         </ul>
       </nav>
@@ -39,9 +54,11 @@ const localePath = useLocalePath();
     </div>
     <div class="wrap footer-bottom muted">
       <p>
-        {{ t('footer.author') }} <a :href="AUTHOR_URL">{{ AUTHOR_NAME }}</a>.
+        {{ t('footer.author') }}
+        <a rel="noopener noreferrer" :href="AUTHOR_URL">{{ AUTHOR_NAME }}</a>.
         {{ t('footer.license') }}
       </p>
+      <button type="button" class="to-top" @click="toTop">{{ t('footer.top') }}</button>
     </div>
   </footer>
 </template>
@@ -99,5 +116,31 @@ const localePath = useLocalePath();
   padding-top: 1rem;
   border-top: 1px solid var(--line);
   font-size: 0.9rem;
+}
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.to-top {
+  min-height: 44px;
+  padding: 0 1rem;
+  border: 2px solid var(--ink);
+  border-radius: 3px;
+  background: transparent;
+  color: var(--ink);
+  font:
+    600 1.05rem/1 'Barlow Condensed',
+    sans-serif;
+  cursor: pointer;
+}
+
+.to-top:hover {
+  background: var(--signal);
+  color: var(--signal-ink);
+  border-color: var(--signal-ink);
 }
 </style>

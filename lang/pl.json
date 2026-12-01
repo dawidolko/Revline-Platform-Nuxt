@@ -14,7 +14,9 @@
     "makes": "Marki",
     "sources": "Źródła danych",
     "support": "Wsparcie",
-    "accessibility": "Dostępność"
+    "accessibility": "Dostępność",
+    "menu": "Menu",
+    "close": "Zamknij menu"
   },
   "ticker": {
     "label": "Najnowsze nagłówki",
@@ -37,7 +39,8 @@
   },
   "common": {
     "source": "Źródło",
-    "updated": "Aktualizacja"
+    "updated": "Aktualizacja",
+    "stale": "Dane są nieaktualne, odświeżanie czeka."
   },
   "home": {
     "title": "wiadomości motoryzacyjne i wycofania aut",
@@ -239,7 +242,9 @@
     "code": "Kod na GitHubie",
     "support": "Wesprzyj projekt",
     "author": "Autor:",
-    "license": "Kod na licencji MIT. Dane należą do ich źródeł."
+    "license": "Kod na licencji MIT. Dane należą do ich źródeł.",
+    "top": "Wróć na górę",
+    "language": "Język"
   },
   "error": {
     "title": "Nie ma takiej strony",

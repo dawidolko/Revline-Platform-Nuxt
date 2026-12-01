@@ -12,10 +12,14 @@ const { t } = useI18n();
 <template>
   <ul class="support-links" :class="{ 'as-buttons': buttons }">
     <li>
-      <a :href="SPONSORS_URL" :class="{ 'btn btn-signal': buttons }">{{ t('support.sponsors') }}</a>
+      <a rel="noopener noreferrer" :href="SPONSORS_URL" :class="{ 'btn btn-signal': buttons }">{{
+        t('support.sponsors')
+      }}</a>
     </li>
     <li v-if="PATRONITE_URL">
-      <a :href="PATRONITE_URL" :class="{ btn: buttons }">{{ t('support.patronite') }}</a>
+      <a rel="noopener noreferrer" :href="PATRONITE_URL" :class="{ btn: buttons }">{{
+        t('support.patronite')
+      }}</a>
     </li>
   </ul>
 </template>

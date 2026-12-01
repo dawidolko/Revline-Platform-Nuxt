@@ -19,6 +19,7 @@ const paused = ref(false);
         <ul class="ticker-track" :class="{ 'is-paused': paused }">
           <li v-for="item in data.items" :key="item.id">
             <a
+              rel="noopener noreferrer"
               :href="safeHref(item.url, '#', { allowHttp: true })"
               :lang="item.lang !== locale ? item.lang : undefined"
               >{{ item.title }}</a
@@ -31,9 +32,12 @@ const paused = ref(false);
             class="ticker-copy"
             aria-hidden="true"
           >
-            <a :href="safeHref(item.url, '#', { allowHttp: true })" tabindex="-1">{{
-              item.title
-            }}</a>
+            <a
+              rel="noopener noreferrer"
+              :href="safeHref(item.url, '#', { allowHttp: true })"
+              tabindex="-1"
+              >{{ item.title }}</a
+            >
             <span class="ticker-source">{{ feedName(item.source) }}</span>
           </li>
         </ul>

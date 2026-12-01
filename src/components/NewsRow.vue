@@ -23,9 +23,12 @@ const heading = computed(() => `h${props.headingLevel ?? 3}`);
 <template>
   <article class="news-row" :class="{ 'news-big': big }">
     <component :is="heading" class="news-title" :lang="otherLang">
-      <a :href="safeHref(item.url, '#', { allowHttp: true })" :hreflang="item.lang">{{
-        item.title
-      }}</a>
+      <a
+        rel="noopener noreferrer"
+        :href="safeHref(item.url, '#', { allowHttp: true })"
+        :hreflang="item.lang"
+        >{{ item.title }}</a
+      >
     </component>
     <p v-if="item.lead" class="news-lead" :lang="otherLang">{{ item.lead }}</p>
     <p class="news-meta">

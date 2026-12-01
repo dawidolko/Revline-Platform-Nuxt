@@ -26,6 +26,26 @@ const links = computed(() => [
   { to: localePath('makes'), label: t('nav.makes') },
 ]);
 
+const menu = ref<HTMLDialogElement | null>(null);
+const route = useRoute();
+
+function openMenu() {
+  menu.value?.showModal();
+}
+
+function closeMenu() {
+  menu.value?.close();
+}
+
+function backdropClose(event: MouseEvent) {
+  if (event.target === menu.value) closeMenu();
+}
+
+watch(
+  () => route.fullPath,
+  () => closeMenu(),
+);
+
 const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
 </script>
 
@@ -38,12 +58,35 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
         <span class="wordmark-tag">{{ t('app.tagline') }}</span>
       </NuxtLink>
       <div class="masthead-tools">
+        <button type="button" class="menu-btn" aria-haspopup="dialog" @click="openMenu">
+          {{ t('nav.menu') }}
+        </button>
         <NuxtLink :to="switchLocalePath(other)" :hreflang="other" :lang="other" class="lang-link">
           {{ other === 'en' ? 'English' : 'Polski' }}
         </NuxtLink>
         <ThemeToggle />
       </div>
     </div>
+    <dialog ref="menu" class="drawer" :aria-label="t('nav.label')" @click="backdropClose">
+      <button type="button" class="menu-btn drawer-close" @click="closeMenu">
+        {{ t('nav.close') }}
+      </button>
+      <ul>
+        <li v-for="link in links" :key="link.to">
+          <NuxtLink :to="link.to" class="drawer-link">{{ link.label }}</NuxtLink>
+        </li>
+        <li>
+          <NuxtLink
+            :to="switchLocalePath(other)"
+            :hreflang="other"
+            :lang="other"
+            class="drawer-link"
+          >
+            {{ other === 'en' ? 'English' : 'Polski' }}
+          </NuxtLink>
+        </li>
+      </ul>
+    </dialog>
     <nav class="main-nav" :aria-label="t('nav.label')">
       <ul class="wrap">
         <li v-for="link in links" :key="link.to">
@@ -162,6 +205,85 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
   font:
     600 0.85rem/1 'Barlow',
     sans-serif;
+}
+
+.menu-btn {
+  display: none;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 0.9rem;
+  border: 2px solid var(--ink);
+  border-radius: 3px;
+  background: transparent;
+  color: var(--ink);
+  font:
+    600 1.1rem/1 'Barlow Condensed',
+    sans-serif;
+  cursor: pointer;
+}
+
+.drawer {
+  position: fixed;
+  inset: 0 0 0 auto;
+  width: min(20rem, 100vw);
+  max-width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0;
+  padding: 1rem;
+  border: 0;
+  border-left: 3px solid var(--ink);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.drawer::backdrop {
+  background: rgb(0 0 0 / 55%);
+}
+
+.drawer ul {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.drawer-close {
+  display: inline-flex;
+  margin-left: auto;
+}
+
+.drawer-link {
+  display: flex;
+  align-items: center;
+  min-height: 52px;
+  border-bottom: 1px solid var(--line);
+  font:
+    600 1.5rem/1 'Barlow Condensed',
+    sans-serif;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.drawer-link.router-link-active {
+  border-bottom: 4px solid var(--signal);
+}
+
+@media (min-width: 720px) {
+  .drawer {
+    display: none;
+  }
+}
+
+@media (max-width: 719px) {
+  .menu-btn:not(.drawer-close) {
+    display: inline-flex;
+  }
+  .lang-link {
+    display: none;
+  }
+  .main-nav {
+    display: none;
+  }
 }
 
 @media (max-width: 599px) {

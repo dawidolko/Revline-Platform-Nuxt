@@ -35,7 +35,8 @@ useSeo(() => ({ title: t('a11y.title'), description: t('a11y.description') }));
       </ul>
       <h2>{{ t('a11y.contactTitle') }}</h2>
       <p>
-        {{ t('a11y.contact') }} <a :href="`${REPO_URL}/issues`">{{ t('a11y.issues') }}</a>.
+        {{ t('a11y.contact') }}
+        <a rel="noopener noreferrer" :href="`${REPO_URL}/issues`">{{ t('a11y.issues') }}</a>.
       </p>
     </div>
   </div>

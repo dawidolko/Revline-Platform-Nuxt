@@ -14,7 +14,9 @@
     "makes": "Makes",
     "sources": "Data sources",
     "support": "Support",
-    "accessibility": "Accessibility"
+    "accessibility": "Accessibility",
+    "menu": "Menu",
+    "close": "Close menu"
   },
   "ticker": {
     "label": "Latest headlines",
@@ -37,7 +39,8 @@
   },
   "common": {
     "source": "Source",
-    "updated": "Updated"
+    "updated": "Updated",
+    "stale": "This data is out of date, a refresh is pending."
   },
   "home": {
     "title": "motoring news and car recalls",
@@ -239,7 +242,9 @@
     "code": "Code on GitHub",
     "support": "Support the project",
     "author": "Made by",
-    "license": "Code under the MIT licence. The data belongs to its sources."
+    "license": "Code under the MIT licence. The data belongs to its sources.",
+    "top": "Back to top",
+    "language": "Language"
   },
   "error": {
     "title": "This page does not exist",

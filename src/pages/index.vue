@@ -85,9 +85,11 @@ const topicLists = computed(() =>
               }}</time>
             </p>
             <h3 class="recall-mini-title">
-              <a :href="safeHref(recall.url, EU_FALLBACK, { hosts: EU_HOSTS })">{{
-                recallTitle(recall)
-              }}</a>
+              <a
+                rel="noopener noreferrer"
+                :href="safeHref(recall.url, EU_FALLBACK, { hosts: EU_HOSTS })"
+                >{{ recallTitle(recall) }}</a
+              >
             </h3>
             <p
               class="recall-mini-text"

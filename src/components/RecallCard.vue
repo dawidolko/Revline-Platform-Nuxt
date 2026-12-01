@@ -83,7 +83,7 @@ const usModels = computed(() => (props.recall.source === 'us' ? props.recall.mod
       <p :lang="otherLang">{{ content.text.remedy || t('recall.noRemedy') }}</p>
     </details>
     <p class="recall-link">
-      <a :href="safeHref(recall.url, EU_FALLBACK, { hosts: EU_HOSTS })"
+      <a rel="noopener noreferrer" :href="safeHref(recall.url, EU_FALLBACK, { hosts: EU_HOSTS })"
         >{{ t(recall.source === 'eu' ? 'recall.officialEu' : 'recall.officialUs')
         }}<span class="sr-only">: {{ recallTitle(recall) }}</span></a
       >

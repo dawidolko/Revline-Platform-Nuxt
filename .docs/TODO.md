@@ -4,7 +4,7 @@ Work list for any coding agent or person. Read `AGENTS.md`, the README, [archite
 
 ## State (2026-12-01)
 
-Part of the application is built and **not verified**: review `git status` first, some files may be uncommitted on the owner's machine and not yet on GitHub.
+Version 1.0.0-rc.1 is live at https://revline.dawidolko.pl over HTTPS. The data refresh runs hourly. What is left is listed under "Open".
 
 ## Rules
 
@@ -20,29 +20,20 @@ Part of the application is built and **not verified**: review `git status` first
 - Structure, quality gates, deploy workflow, README shape: the public repository `dawidolko/ZbudujKompa`.
 - Accessibility panel: `public/a11y/` (the same copy as in `dawidolko/CVForge-Platform`). Never claim it makes a site WCAG compliant.
 
-## Tasks
+## Done
 
-### 1. Application
+- [x] Data jobs for publisher feeds, EU Safety Gate and NHTSA, with a real first snapshot; hourly refresh workflow.
+- [x] Screens: news, recalls, garage, launch calendar, makes, sources, support, accessibility; Polish and English.
+- [x] Quality scripts: `check:secrets`, `typecheck`, `lint`, `format:check`, `test`, `build`, `verify`.
+- [x] Tests: unit (matching, link guard, snapshots), browser (axe, overflow at six widths, theme, menu).
+- [x] SEO: titles, descriptions, canonical, hreflang, Open Graph image, JSON-LD, robots, sitemap, llms.txt.
+- [x] Security: CSP and Referrer-Policy meta with script hashes, `safeHref()` guard, `npm audit` without high findings.
+- [x] Deploy workflow with gates, Pages with the workflow source, custom domain, HTTPS enforced.
+- [x] README with screenshots and banner; release 1.0.0-rc.1.
 
-- [ ] **Data jobs:** publisher RSS (headline, short lead and link only, within each publisher's terms), EU Safety Gate and NHTSA recalls.
-- [ ] **Screens:** news feed with make and topic filters, recalls, the browser-only garage, launch calendar.
+## Open
 
-### 2. Quality
-
-- [ ] **Scripts.** `check:secrets`, `typecheck`, `lint`, `format:check`, `test`, `build` and `verify` all exist and pass.
-- [ ] **Tests.** Unit tests of the data jobs and Playwright tests of the main flows and both themes.
-- [ ] **Accessibility, WCAG 2.2 AA.** Landmarks, one h1, skip link, visible focus, full keyboard use (a table alternative for every map and chart), contrast, reduced motion, form labels, 360 px layout. An axe test passes on the main pages.
-- [ ] **SEO.** Title, description, canonical, hreflang PL and EN, Open Graph and Twitter image (1200 x 630), JSON-LD, `robots.txt`, `sitemap.xml`, `llms.txt`.
-- [ ] **Design.** Matches the Design section of the README, differs from the other apps, light and dark, reviewed on screenshots.
-
-### 3. Support
-
-- [ ] **GitHub Sponsors** link in the footer and in a Support section, PL and EN.
-- [ ] **Patronite.** Read from one `PATRONITE_URL` constant, hidden while empty. The owner gives the address; then add the `custom:` entry to `.github/FUNDING.yml`.
-
-### 4. Publication
-
-- [ ] **Deploy workflow.** GitHub Pages behind the quality gates; the build output contains `CNAME`. A scheduled workflow refreshes the data.
-- [ ] **Go live.** Pages with the workflow source, custom domain `revline.dawidolko.pl`, HTTPS enforced, the live site checked.
-- [ ] **README** in the ZbudujKompa shape with a banner and real screenshots; `.docs/` and `CHANGELOG.md` up to date.
-- [ ] **Release.** Version bump, tag and GitHub release with user-facing notes.
+- [ ] **Patronite.** The owner gives the profile address: set `PATRONITE_URL` in `src/config/site.ts` and add the `custom:` entry to `.github/FUNDING.yml`.
+- [ ] **Performance.** Mobile Lighthouse is 94 (target 95): cut unused JavaScript and the font swap shift.
+- [ ] **Launch calendar quality.** Dates come from headlines; review false positives.
+- [ ] **Tag the final 1.0.0** after a week of live data.
