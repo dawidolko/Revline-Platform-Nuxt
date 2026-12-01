@@ -30,7 +30,9 @@ useHead({
       rel: 'preload',
       as: 'image',
       type: 'image/avif',
-      imagesrcset: [480, 960, 1600].map((w) => `/img/${photo.name}-${w}.avif ${w}w`).join(', '),
+      imagesrcset: [480, 720, 960, 1600]
+        .map((w) => `/img/${photo.name}-${w}.avif ${w}w`)
+        .join(', '),
       imagesizes: '100vw',
       fetchpriority: 'high',
     },

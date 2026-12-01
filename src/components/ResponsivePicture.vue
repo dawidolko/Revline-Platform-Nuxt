@@ -17,7 +17,7 @@ withDefaults(
   { alt: '', sizes: '100vw', position: '50% 50%' },
 );
 
-const WIDTHS = [480, 960, 1600];
+const WIDTHS = [480, 720, 960, 1600];
 const set = (name: string, format: string) =>
   WIDTHS.map((width) => `/img/${name}-${width}.${format} ${width}w`).join(', ');
 </script>

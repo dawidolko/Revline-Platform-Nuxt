@@ -1,6 +1,6 @@
 /*
  * Builds the responsive photo set in public/img/ from the licensed originals:
- * for each source JPEG three widths (480, 960 and 1600 px) in AVIF and WebP, plus one
+ * for each source JPEG four widths (480, 720, 960 and 1600 px) in AVIF and WebP, plus one
  * 960 px JPEG as the fallback. The originals are not kept in the repository; their source pages and
  * licences are listed in public/credits.json. Pass the folder holding them:
  *
@@ -13,7 +13,7 @@ import sharp from 'sharp';
 
 const source = resolve(process.argv[2] ?? '');
 const target = resolve('public/img');
-const WIDTHS = [480, 960, 1600];
+const WIDTHS = [480, 720, 960, 1600];
 
 await mkdir(target, { recursive: true });
 for (const file of await readdir(source)) {
@@ -23,7 +23,7 @@ for (const file of await readdir(source)) {
     const image = sharp(join(source, file)).resize({ width, withoutEnlargement: true });
     await image
       .clone()
-      .avif({ quality: 45, effort: 6 })
+      .avif({ quality: 36, effort: 6 })
       .toFile(join(target, `${name}-${width}.avif`));
     await image
       .clone()
