@@ -5,6 +5,11 @@
 -->
 <script setup lang="ts">
 import { SITE_NAME, SITE_URL } from '~/config/site';
+import {
+  EU_RECALL_HOSTS as EU_HOSTS,
+  SAFETY_GATE_FALLBACK as EU_FALLBACK,
+  safeHref,
+} from '#shared/safe-url';
 
 const { t, locale } = useI18n();
 const localePath = useLocalePath();
@@ -80,7 +85,9 @@ const topicLists = computed(() =>
               }}</time>
             </p>
             <h3 class="recall-mini-title">
-              <a :href="recall.url">{{ recallTitle(recall) }}</a>
+              <a :href="safeHref(recall.url, EU_FALLBACK, { hosts: EU_HOSTS })">{{
+                recallTitle(recall)
+              }}</a>
             </h3>
             <p
               class="recall-mini-text"

@@ -223,9 +223,10 @@ useSeo(() => ({ title: t('garage.title'), description: t('garage.description') }
             <p class="car-count">{{ t('garage.liveCount', live[car.id]?.items.length ?? 0) }}</p>
             <ul class="live-list">
               <li v-for="item in live[car.id]?.items" :key="item.NHTSACampaignNumber">
-                <a :href="`https://www.nhtsa.gov/recalls?nhtsaId=${item.NHTSACampaignNumber}`">{{
-                  item.NHTSACampaignNumber
-                }}</a>
+                <a
+                  :href="`https://www.nhtsa.gov/recalls?nhtsaId=${encodeURIComponent(item.NHTSACampaignNumber)}`"
+                  >{{ item.NHTSACampaignNumber }}</a
+                >
                 <span class="muted"> {{ liveDate(item.ReportReceivedDate) }}</span>
                 <p lang="en">{{ item.Component }}: {{ item.Summary }}</p>
               </li>

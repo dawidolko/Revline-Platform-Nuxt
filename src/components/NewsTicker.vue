@@ -5,6 +5,7 @@
   prefers reduced motion; then it is a row that scrolls sideways by hand.
 -->
 <script setup lang="ts">
+import { safeHref } from '#shared/safe-url';
 const { t, locale } = useI18n();
 const { data } = await useFetch('/api/ticker', { key: 'ticker' });
 const paused = ref(false);
@@ -17,9 +18,11 @@ const paused = ref(false);
       <div class="ticker-viewport">
         <ul class="ticker-track" :class="{ 'is-paused': paused }">
           <li v-for="item in data.items" :key="item.id">
-            <a :href="item.url" :lang="item.lang !== locale ? item.lang : undefined">{{
-              item.title
-            }}</a>
+            <a
+              :href="safeHref(item.url, '#', { allowHttp: true })"
+              :lang="item.lang !== locale ? item.lang : undefined"
+              >{{ item.title }}</a
+            >
             <span class="ticker-source">{{ feedName(item.source) }}</span>
           </li>
           <li
@@ -28,7 +31,9 @@ const paused = ref(false);
             class="ticker-copy"
             aria-hidden="true"
           >
-            <a :href="item.url" tabindex="-1">{{ item.title }}</a>
+            <a :href="safeHref(item.url, '#', { allowHttp: true })" tabindex="-1">{{
+              item.title
+            }}</a>
             <span class="ticker-source">{{ feedName(item.source) }}</span>
           </li>
         </ul>

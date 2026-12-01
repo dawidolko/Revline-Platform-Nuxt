@@ -6,6 +6,11 @@
   (NHTSA lists model years) or only possibly (Safety Gate does not).
 -->
 <script setup lang="ts">
+import {
+  EU_RECALL_HOSTS as EU_HOSTS,
+  SAFETY_GATE_FALLBACK as EU_FALLBACK,
+  safeHref,
+} from '#shared/safe-url';
 import type { MatchKind } from '#shared/match';
 import type { Recall } from '#shared/types';
 
@@ -78,7 +83,7 @@ const usModels = computed(() => (props.recall.source === 'us' ? props.recall.mod
       <p :lang="otherLang">{{ content.text.remedy || t('recall.noRemedy') }}</p>
     </details>
     <p class="recall-link">
-      <a :href="recall.url"
+      <a :href="safeHref(recall.url, EU_FALLBACK, { hosts: EU_HOSTS })"
         >{{ t(recall.source === 'eu' ? 'recall.officialEu' : 'recall.officialUs')
         }}<span class="sr-only">: {{ recallTitle(recall) }}</span></a
       >

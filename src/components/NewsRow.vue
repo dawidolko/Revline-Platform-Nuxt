@@ -5,6 +5,7 @@
   its own lang attribute so screen readers pronounce it correctly.
 -->
 <script setup lang="ts">
+import { safeHref } from '#shared/safe-url';
 import type { NewsItem } from '#shared/types';
 
 const props = defineProps<{
@@ -22,7 +23,9 @@ const heading = computed(() => `h${props.headingLevel ?? 3}`);
 <template>
   <article class="news-row" :class="{ 'news-big': big }">
     <component :is="heading" class="news-title" :lang="otherLang">
-      <a :href="item.url" :hreflang="item.lang">{{ item.title }}</a>
+      <a :href="safeHref(item.url, '#', { allowHttp: true })" :hreflang="item.lang">{{
+        item.title
+      }}</a>
     </component>
     <p v-if="item.lead" class="news-lead" :lang="otherLang">{{ item.lead }}</p>
     <p class="news-meta">

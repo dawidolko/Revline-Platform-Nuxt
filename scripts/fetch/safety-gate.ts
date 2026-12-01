@@ -14,6 +14,7 @@
  */
 
 import { XMLParser } from 'fast-xml-parser';
+import { EU_RECALL_HOSTS, SAFETY_GATE_FALLBACK, safeHref } from '../../shared/safe-url.ts';
 import { makeFromRegistryName } from '../../shared/taxonomy.ts';
 import type { LocalText, Recall, RecallSnapshot } from '../../shared/types.ts';
 import { pause, politeFetch } from '../lib/http.ts';
@@ -140,7 +141,7 @@ function toRecall(english: ParsedAlert, polish: ParsedAlert | undefined): Recall
     brand: english.brand,
     models: english.model ? [{ name: english.model }] : [],
     text: { en: english.text },
-    url: english.url,
+    url: safeHref(english.url, SAFETY_GATE_FALLBACK, { hosts: EU_RECALL_HOSTS }),
   };
   if (polish) recall.text.pl = polish.text;
   if (english.level) recall.level = english.level;
