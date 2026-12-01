@@ -1,0 +1,170 @@
+{
+  "images": [
+    {
+      "file": "hero-night-highway",
+      "title": "Car trails on dual highway",
+      "author": "Cameron Kirby",
+      "source": "https://commons.wikimedia.org/wiki/File:Car_trails_on_dual_highway_(Unsplash).jpg",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Front page hero"
+    },
+    {
+      "file": "garage-dashboard",
+      "title": "Car dashboard on highway",
+      "author": "Arkady Lifshits",
+      "source": "https://commons.wikimedia.org/wiki/File:Car_dashboard_on_highway_(Unsplash).jpg",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Garage teaser"
+    },
+    {
+      "file": "calendar-expressway",
+      "title": "Speeding on the Expressway",
+      "author": "Ryu Euiseok",
+      "source": "https://commons.wikimedia.org/wiki/File:Speeding_on_the_Expressway_(Unsplash).jpg",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Launch calendar teaser"
+    },
+    {
+      "file": "closing-fog",
+      "title": "Car in fog",
+      "author": "Frantzou Fleurine",
+      "source": "https://commons.wikimedia.org/wiki/File:Car_In_Fog_(Unsplash_5YW-OjzHXjw).jpg",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Closing call to action"
+    },
+    {
+      "file": "road-banff",
+      "title": "Gray SUV mountains banff",
+      "author": "Ezra Jeffrey",
+      "source": "https://commons.wikimedia.org/wiki/File:Gray_SUV_mountains_banff_(Unsplash).jpg",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Make pages and photo strips"
+    },
+    {
+      "file": "offroad-snow",
+      "title": "Off Road SUV on snowy mountain",
+      "author": "NeONBRAND",
+      "source": "https://commons.wikimedia.org/wiki/File:Off_Road_SUV_on_snowy_mountain_(Unsplash).jpg",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Make pages and photo strips"
+    },
+    {
+      "file": "window-mountains",
+      "title": "Road trip along the green mountains",
+      "author": "Paul Hermann",
+      "source": "https://commons.wikimedia.org/wiki/File:Road_trip_along_the_green_mountains_(Unsplash).jpg",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Make pages and photo strips"
+    },
+    {
+      "file": "night-road-lights",
+      "title": "Headlights and Tail Lights",
+      "author": "Alex Bruski",
+      "source": "https://commons.wikimedia.org/wiki/File:Headlights_and_Tail_Lights_(Unsplash).jpg",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Make pages and photo strips"
+    },
+    {
+      "file": "tail-light",
+      "title": "Macro of modern tail light",
+      "author": "Alex Holyoake",
+      "source": "https://commons.wikimedia.org/wiki/File:Macro_of_modern_tail_light_(Unsplash).jpg",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Recalls page header"
+    },
+    {
+      "file": "traffic-headlights",
+      "title": "Rows of car headlights",
+      "author": "Nabeel Syed",
+      "source": "https://commons.wikimedia.org/wiki/File:Rows_of_car_headlights_(Unsplash).jpg",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "News page header"
+    },
+    {
+      "file": "orange-classic",
+      "title": "Orange sports classic car",
+      "author": "Edward Bowden",
+      "source": "https://commons.wikimedia.org/wiki/File:Orange_sports_classic_car_(Unsplash).jpg",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Make pages and photo strips"
+    },
+    {
+      "file": "retro-showroom",
+      "title": "Retro car in showroom",
+      "author": "Chloé Lam",
+      "source": "https://commons.wikimedia.org/wiki/File:Retro_car_in_showroom_(Unsplash).jpg",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Makes page header"
+    },
+    {
+      "file": "evening-drive",
+      "title": "Evening car trip",
+      "author": "Patrick Tomasso",
+      "source": "https://commons.wikimedia.org/wiki/File:Evening_car_trip_(Unsplash).jpg",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Make pages and photo strips"
+    },
+    {
+      "file": "golden-road",
+      "title": "Driving through California during golden hour",
+      "author": "Grant Porter",
+      "source": "https://commons.wikimedia.org/wiki/File:Driving_through_California_during_golden_hour_(Unsplash).jpg",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Make pages and photo strips"
+    },
+    {
+      "file": "garage-hero",
+      "title": "Luxury Vehicle Resort",
+      "author": "Peter Broomfield",
+      "source": "https://commons.wikimedia.org/wiki/File:Luxury_Vehicle_Resort_(Unsplash).jpg",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Garage page hero"
+    },
+    {
+      "file": "classic-sl",
+      "title": "280 SL Automatic car",
+      "author": "Clem Onojeghuo",
+      "source": "https://commons.wikimedia.org/wiki/File:280_SL_Automatic_car_(Unsplash_Xg8teremqDc).jpg",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "use": "Make pages and photo strips"
+    }
+  ],
+  "logos": {
+    "title": "Make logos",
+    "source": "https://github.com/simple-icons/simple-icons",
+    "licence": "CC0 1.0 (the icon set); the marks themselves remain the property of their owners",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "use": "Identifying car makes in lists, tags and pages; Revline is not affiliated with any make",
+    "notice": "Brand names and logos belong to their owners and are used only to identify the make."
+  },
+  "fonts": [
+    {
+      "title": "Inter",
+      "author": "The Inter Project Authors",
+      "source": "https://github.com/rsms/inter",
+      "licence": "SIL OFL 1.1"
+    },
+    {
+      "title": "Sora",
+      "author": "The Sora Project Authors",
+      "source": "https://github.com/sora-xor/sora-font",
+      "licence": "SIL OFL 1.1"
+    }
+  ]
+}
