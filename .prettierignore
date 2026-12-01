@@ -1,0 +1,10 @@
+node_modules
+.output
+.nuxt
+dist
+package-lock.json
+data
+public/a11y
+public/fonts
+docs/readme
+.github/FUNDING.yml
