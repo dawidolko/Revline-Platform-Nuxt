@@ -55,7 +55,10 @@ await png(mark(512, 0.1), 'icon-512.png', 512);
 await png(mark(512, 0.1), 'icon-192.png', 192);
 await png(mark(512, 0.1), 'favicon-96.png', 96);
 await png(mark(512, 0.1), 'apple-touch-icon.png', 180);
-const ico = await sharp(Buffer.from(mark(512, 0.1))).resize(32, 32).png().toBuffer();
+const ico = await sharp(Buffer.from(mark(512, 0.1)))
+  .resize(32, 32)
+  .png()
+  .toBuffer();
 const header = Buffer.alloc(22);
 header.writeUInt16LE(1, 2);
 header.writeUInt16LE(1, 4);
@@ -67,6 +70,12 @@ header.writeUInt32LE(ico.length, 14);
 header.writeUInt32LE(22, 18);
 await writeFile(join(publicDir, 'favicon.ico'), Buffer.concat([header, ico]));
 const og = card(1200, 630, 'Motoring news, recalls and your garage');
-await sharp(Buffer.from(og), { density: 144 }).resize(1200, 630).png({ compressionLevel: 9 }).toFile(join(publicDir, 'og-default.png'));
-await sharp(Buffer.from(og), { density: 144 }).resize(1200, 630).webp({ quality: 88 }).toFile(join(bannerDir, 'banner.webp'));
+await sharp(Buffer.from(og), { density: 144 })
+  .resize(1200, 630)
+  .png({ compressionLevel: 9 })
+  .toFile(join(publicDir, 'og-default.png'));
+await sharp(Buffer.from(og), { density: 144 })
+  .resize(1200, 630)
+  .webp({ quality: 88 })
+  .toFile(join(bannerDir, 'banner.webp'));
 console.log('Brand assets written to public/ and docs/readme/.');
