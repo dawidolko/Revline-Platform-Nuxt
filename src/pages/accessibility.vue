@@ -1,0 +1,42 @@
+<!--
+  The accessibility statement: the standard aimed at, how it is checked, what
+  is known not to be perfect, and what the reading-preferences panel is and
+  is not.
+-->
+<script setup lang="ts">
+import { REPO_URL } from '~/config/site';
+
+const { t } = useI18n();
+useSeo(() => ({ title: t('a11y.title'), description: t('a11y.description') }));
+</script>
+
+<template>
+  <div class="page-stack">
+    <header class="page-head">
+      <h1>{{ t('a11y.title') }}</h1>
+      <p class="lede">{{ t('a11y.intro') }}</p>
+    </header>
+    <div class="prose">
+      <h2>{{ t('a11y.doneTitle') }}</h2>
+      <ul>
+        <li>{{ t('a11y.done1') }}</li>
+        <li>{{ t('a11y.done2') }}</li>
+        <li>{{ t('a11y.done3') }}</li>
+        <li>{{ t('a11y.done4') }}</li>
+        <li>{{ t('a11y.done5') }}</li>
+      </ul>
+      <h2>{{ t('a11y.panelTitle') }}</h2>
+      <p>{{ t('a11y.panel') }}</p>
+      <h2>{{ t('a11y.limitsTitle') }}</h2>
+      <ul>
+        <li>{{ t('a11y.limit1') }}</li>
+        <li>{{ t('a11y.limit2') }}</li>
+        <li>{{ t('a11y.limit3') }}</li>
+      </ul>
+      <h2>{{ t('a11y.contactTitle') }}</h2>
+      <p>
+        {{ t('a11y.contact') }} <a :href="`${REPO_URL}/issues`">{{ t('a11y.issues') }}</a>.
+      </p>
+    </div>
+  </div>
+</template>
