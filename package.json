@@ -1,0 +1,66 @@
+{
+  "name": "revline",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Revline: motoring headlines from many publishers in one feed, filtered to your makes, with EU Safety Gate and NHTSA recalls for your car. Nuxt 4, UnoCSS, static generation.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Dawid Olko",
+  "homepage": "https://revline.dawidolko.pl",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dawidolko/Revline-Platform-Nuxt.git"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt generate",
+    "preview": "npx --yes serve@14.2.4 .output/public -l 3000",
+    "postinstall": "nuxt prepare",
+    "fetch:news": "node scripts/fetch/news.ts",
+    "fetch:eu": "node scripts/fetch/safety-gate.ts",
+    "fetch:us": "node scripts/fetch/nhtsa.ts",
+    "fetch:all": "npm run fetch:news && npm run fetch:eu && npm run fetch:us",
+    "check:secrets": "node .tools/scripts/check-secrets.mjs",
+    "check:data": "node scripts/check-data.ts",
+    "typecheck": "nuxt typecheck && tsc -p tsconfig.scripts.json",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test:unit": "node --test tests/unit/*.test.ts",
+    "test:a11y": "node tests/a11y.spec.mjs",
+    "test:theme": "node tests/theme.spec.mjs",
+    "test:garage": "node tests/garage.spec.mjs",
+    "test:e2e": "npm run test:theme && npm run test:garage && npm run test:a11y",
+    "test": "npm run test:unit && npm run check:data",
+    "verify": "npm run check:secrets && npm run typecheck && npm run lint && npm run format:check && npm run test && npm run build",
+    "screenshots": "node .tools/scripts/screenshots.mjs",
+    "brand:assets": "node .tools/scripts/brand-assets.mjs"
+  },
+  "dependencies": {
+    "@nuxtjs/i18n": "^10.7.0",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.46",
+    "vue-router": "^5.5.3"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@nuxt/eslint": "^1.17.0",
+    "@types/node": "^24.0.0",
+    "@unocss/nuxt": "^66.13.0",
+    "eslint": "^10.16.0",
+    "fast-xml-parser": "^5.12.1",
+    "playwright": "^1.65.1",
+    "prettier": "^3.10.1",
+    "sharp": "^0.35.6",
+    "typescript": "^5.9.3",
+    "unocss": "^66.13.0",
+    "vue-tsc": "^3.3.14"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
