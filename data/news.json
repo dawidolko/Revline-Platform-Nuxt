@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T17:10:14.896Z",
+ "generatedAt": "2026-12-01T22:02:09.374Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -39,7 +39,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 147
+   "count": 143
   },
   {
    "id": "motor1",
@@ -59,6 +59,425 @@
  ],
  "items": [
   {
+   "id": "26848da54f96",
+   "title": "Are Sam's Club And BJ's Gas Discounts Worth The Membership? Here's The Math That Matters",
+   "url": "https://www.jalopnik.com/2332020/warehouse-store-memberships-worth-it-for-gas-discount/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-01T21:05:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Both Costco and BJ's offer significant fuel savings, but are those savings really worth the cost of the membership? Let's break down the math to figure it out."
+  },
+  {
+   "id": "0490791cf856",
+   "title": "This Lifted Brabus Police G-Wagon Is Ready For Anything Except A G63",
+   "url": "https://www.carscoops.com/2331110/brabus-g-wagon-police-vehicle/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-01T21:00:00.000Z",
+   "makes": [
+    "mercedes-benz"
+   ],
+   "topics": [],
+   "lead": "As part of the long-running Tune It! Safe! initiative in Germany, Brabus has converted a Mercedes-Benz G 450d into a lifted police-ready vehicle."
+  },
+  {
+   "id": "51874ab90872",
+   "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
+   "url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-01T20:38:45.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Factorial Energy (NASDAQ: FAC) has now entered into agreements with 6 of the top 10 global automakers to advance its all-solid-state EV battery platform. Its solid-state battery tech is designed for…"
+  },
+  {
+   "id": "56250a0d7aee",
+   "title": "Nissan Can't Decide What To Call Its Next SUV",
+   "url": "https://www.motor1.com/news/817425/nissan-cant-decide-name-new-suv/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-01T20:32:04.000Z",
+   "makes": [
+    "nissan"
+   ],
+   "topics": []
+  },
+  {
+   "id": "f5d99ffe6dff",
+   "title": "Acura Kills Off The Cheapest Manual Integra For 2027",
+   "url": "https://www.jalopnik.com/2332834/acura-kills-cheapest-manual-integra-for-2027/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-01T20:28:15.000Z",
+   "makes": [
+    "acura"
+   ],
+   "topics": [],
+   "lead": "While this is a disappointment for those of us who loved the manual Integra A-Spec, this isn't a death due to slow sales, but new emissions regulations."
+  },
+  {
+   "id": "af15ba17c4b8",
+   "title": "Jakie nowe auto kupiłbym za 90 tys. zł? Wybieram m.in. modele koncernów z Niemiec, Japonii i Chin",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/jakie-nowe-auto-kupilbym-za-90-tys-zl-mam-dla-ciebie-piec-mocnych-typow/k62cmhj",
+   "source": "auto-swiat",
+   "lang": "pl",
+   "published": "2026-12-01T19:45:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "be830192a684",
+   "title": "Nearly 82,000 Jeep Compass Units Recalled For Being *Checks Notes* Too Fast",
+   "url": "https://www.carscoops.com/2332711/jeep-compass-recall-speed-rating-tires/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-01T19:32:32.000Z",
+   "makes": [
+    "jeep"
+   ],
+   "topics": [
+    "recall"
+   ],
+   "lead": "Jeep is recalling some Compass units because the vehicle is capable of going quicker than the speed rating of the tires."
+  },
+  {
+   "id": "e28fde2dffce",
+   "title": "BMW Pleeeeeease Give Us The Electric M3 Wagon",
+   "url": "https://www.jalopnik.com/2332707/bmw-m3-touring-electric-wagon-spy-shots/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-01T19:30:22.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "While this M3 Touring is based on the electric i3, there will also be an M3 wagon powered by a gasoline-fueled inline-6."
+  },
+  {
+   "id": "31bdf301df5f",
+   "title": "BYD Offered Some Cars At 50% Off For German Black Friday Sale",
+   "url": "https://www.carscoops.com/2332693/byd-black-friday-germany-2026/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-01T19:25:11.000Z",
+   "makes": [
+    "byd"
+   ],
+   "topics": [],
+   "lead": "BYD held a Black Friday sale in Germany, and offered some cars at nearly half-price."
+  },
+  {
+   "id": "3ab162f61aca",
+   "title": "Before GM's EV1, The Impact Paved The Way For Understanding How Drivers Would Use EVs",
+   "url": "https://www.jalopnik.com/2332070/gm-ev1-impact-paved/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-01T19:25:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "GM was able to take the black boxes in the cars to analyze how range was effected by AC, heat and radio usage to accelerating and braking tendencies."
+  },
+  {
+   "id": "91d96739b909",
+   "title": "Fabryczny akumulator działał osiem lat, a nowy tylko trzy. Skąd bierze się ta różnica?",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/nowy-akumulator-w-starym-aucie-dlaczego-szybko-sie-zuzywa/w5ghhtl",
+   "source": "auto-swiat",
+   "lang": "pl",
+   "published": "2026-12-01T19:02:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "9f5c5697e8a0",
+   "title": "This Retro Camper Is 16 Feet Of Fun",
+   "url": "https://www.motor1.com/news/817414/scamp-16x-summit-off-road-camper/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-01T19:00:07.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "e72add571c04",
+   "title": "Acura Has Just Launched The Fabulous Integra Type S In Japan",
+   "url": "https://www.carscoops.com/2330973/acura-integra-type-s-japan/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-01T19:00:00.000Z",
+   "makes": [
+    "acura"
+   ],
+   "topics": [
+    "launch"
+   ],
+   "lead": "The latest vehicle in the growing list of American-made cars being imported to the Japanese market is Acura's enthusiast-friendly Integra Type S sedan."
+  },
+  {
+   "id": "26ce3e6c9c2e",
+   "title": "EcoFlow launches RIVER 260 + 520 Gen4 power stations at up to $260 off, Greenworks snow shovels and blowers from $178, more",
+   "url": "https://electrek.co/2026/12/01/ecoflow-river-260-river-520-gen4-power-stations-greenworks-snow-shovel-blowers-more/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-01T19:00:00.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": [
+    "launch",
+    "ev"
+   ],
+   "lead": "Black Friday and Cyber Monday are officially over, but we’re still seeing tons of extended Green Deals for the rest of the week, which we will be keeping track of in our updated Cyber Week Green…"
+  },
+  {
+   "id": "e3964ad17df1",
+   "title": "I Drove The Cayenne Electric. I Respect It, But I Don’t Want One",
+   "url": "https://insideevs.com/reviews/816904/porsche-cayenne-drive-austria-germany/",
+   "source": "insideevs",
+   "lang": "en",
+   "published": "2026-12-01T18:48:41.000Z",
+   "makes": [
+    "alpine",
+    "porsche"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "8c224a4663c2",
+   "title": "Chińskie auta o 100 tys. zł taniej. Niemcy przecierali oczy w Black Friday",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-chinskie-auta-o-100-tys-zl-taniej-niemcy-przecierali-oczy-w,nId,23581615",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-01T18:40:02.000Z",
+   "makes": [
+    "byd"
+   ],
+   "topics": []
+  },
+  {
+   "id": "f84d173a4d3a",
+   "title": "Two More Fords Are Headed For The EV Graveyard",
+   "url": "https://insideevs.com/news/817416/ford-capri-explorer-discontinued-germany/",
+   "source": "insideevs",
+   "lang": "en",
+   "published": "2026-12-01T18:33:14.000Z",
+   "makes": [
+    "ford"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "64c608f5f79a",
+   "title": "BMW begins delivering its new i3, promising ultra-long range and next-gen EV tech",
+   "url": "https://electrek.co/2026/12/01/bmw-begins-delivering-new-i3-ultra-long-range-next-gen-ev-tech/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-01T18:20:44.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "The new BMW i3 brings Neue Klasse technology, impressive range, ultra-fast charging, and a tech-loaded cabin."
+  },
+  {
+   "id": "c95dde86b6f5",
+   "title": "NASCAR talks future in Brazil, possible tournament for international champions",
+   "url": "https://www.motorsport.com/nascar-cup/news/nascar-brazil-future-adam-layton/10879542/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-01T18:15:05.000Z",
+   "makes": [],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "5613706bfe8b",
+   "title": "Alex Albon marries long-term partner Lily Muni He: \"Lifetime contract signed\"",
+   "url": "https://www.motorsport.com/f1/news/alex-albon-marries-long-term-partner-lily-muni-he-lifetime-contract-signed/10879761/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-01T18:08:27.000Z",
+   "makes": [
+    "porsche"
+   ],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "861120a845d7",
+   "title": "StarCom Racing is returning to NASCAR Cup competition in 2027",
+   "url": "https://www.motorsport.com/nascar-cup/news/starcom-racing-is-returning-to-nascar-cup-competition-in-2027/10879756/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-01T18:05:14.000Z",
+   "makes": [],
+   "topics": [
+    "launch",
+    "motorsport"
+   ]
+  },
+  {
+   "id": "231e5a37ca9f",
+   "title": "Ducati has not contacted riders to replace Marc Marquez, says team boss",
+   "url": "https://www.motorsport.com/motogp/news/davide-tardozzi-ducati-replacement-marc-marquez-fernandez/10879750/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-01T18:04:11.000Z",
+   "makes": [],
+   "topics": [
+    "test",
+    "motorsport"
+   ]
+  },
+  {
+   "id": "d203cc38a2df",
+   "title": "Meyer Shank Racing rebrands as MSR ENVE under new multiyear title agreement ahead of 2027 IndyCar season",
+   "url": "https://www.motorsport.com/indycar/news/meyer-shank-racing-rebrands-as-msr-enve-under-new-multiyear-title-agreement-ahead-of-2027-indycar-s/10879752/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-01T18:03:19.000Z",
+   "makes": [
+    "honda"
+   ],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "d514db5f3c91",
+   "title": "Range Rover Is Betting Millions On The Vanity Of Its Wealthiest Buyers",
+   "url": "https://www.carscoops.com/2332501/range-rover-wealthy-bespoke/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-01T18:03:15.000Z",
+   "makes": [
+    "land-rover"
+   ],
+   "topics": [],
+   "lead": "Range Rover has found an infinite money glitch by allowing its wealthiest customers to infinitely customize their vehicles."
+  },
+  {
+   "id": "030cddde26cd",
+   "title": "Everything Might Be Terrible, But Miata Sales Are Up",
+   "url": "https://www.carscoops.com/2332454/miata-sales-up-dec-1/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-01T17:41:42.000Z",
+   "makes": [
+    "mazda"
+   ],
+   "topics": [],
+   "lead": "Even though the car is over a decade old now, more and more people are picking up Miatas."
+  },
+  {
+   "id": "ea1c433f084e",
+   "title": "Report: Max Verstappen to compete in Rolex 24 at Daytona",
+   "url": "https://www.motorsport.com/imsa/news/report-max-verstappen-to-compete-in-rolex-24-at-daytona/10879741/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-01T17:33:57.000Z",
+   "makes": [],
+   "topics": [
+    "launch",
+    "motorsport"
+   ],
+   "launchDate": "2027-01"
+  },
+  {
+   "id": "81ac5cdc0350",
+   "title": "Cyber Week 2026 Green Deals: EVs, e-bikes, power stations, tools, and so much more [Updated]",
+   "url": "https://electrek.co/2026/12/01/cyber-monday-2026-green-deals-evs-e-bikes-power-stations-tools-more/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-01T17:32:36.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Officially, Black Friday and Cyber Monday have ended, but that doesn’t mean there isn’t a ton of extended Green Deals from the last week that are offering a prolonged opportunity to save on various…"
+  },
+  {
+   "id": "1289a947dcf8",
+   "title": "Dzwonisz na 112 po wypadku? Weszły w życie nowe zasady. Oto co zmienia się dla kierowców",
+   "url": "https://www.auto-swiat.pl/porady/wypadek-na-drodze-sprawdz-co-zmienia-sie-w-zglaszaniu-pod-numer-112/41elfsm",
+   "source": "auto-swiat",
+   "lang": "pl",
+   "published": "2026-12-01T17:26:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "5ef9347075f1",
+   "title": "Lamborghini's Next Model Sounds A Lot Like A Plug-In Hybrid Version Of The Canceled Lanzador EV",
+   "url": "https://www.jalopnik.com/2332358/lamborghini-next-model-plug-in-version-lanzador-ev/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-01T17:25:00.000Z",
+   "makes": [
+    "lamborghini"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "While we might not see a Rambo Lambo on the streets of Miami Beach anytime soon, I've got a lot more hope for something that'll look like the Lanzador,"
+  },
+  {
+   "id": "2a9f6aef1101",
+   "title": "1970 Plymouth Hemi 'Cuda Shows 51,000 Miles, And Some Absolute Hero Converted It To A 4-Speed",
+   "url": "https://www.jalopnik.com/2331825/1970-plymouth-barracuda-cuda-51000-miles-replacement-hemi-4-speed-manual/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-01T17:15:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "The Hemi 'Cuda is proper muscle car royalty, and this one is on its second 426 V8 with a new Hurst pistol-grip 4-speed and a completely refurbished cabin."
+  },
+  {
+   "id": "677f6a86f631",
+   "title": "Koniec Forda Explorera i Capri. W 2028 roku, po 100 latach, Ford rezygnuje z produkcji samochodów w Niemczech",
+   "url": "https://elektrowoz.pl/auta/koniec-forda-explorera-i-capri-w-2028-roku-po-100-latach-ford-rezygnuje-z-produkcji-samochodow-w-niemczech/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2026-12-01T17:13:57.000Z",
+   "makes": [
+    "ford"
+   ],
+   "topics": [],
+   "lead": "Ford ogłosił, że całkowicie rezygnuje z produkcji samochodów w fabryce w Kolonii (Niemcy). Dziś wyjeżdżają stamtąd Ford Explorer i Capri, Kolonia..."
+  },
+  {
+   "id": "13f4e1c637da",
+   "title": "VinFast Is Spending $370 Million On An Old Mercedes And Nissan Factory",
+   "url": "https://www.carscoops.com/2332366/vinfast-buys-mercedes-nissan-factory-mexico/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-01T17:06:13.000Z",
+   "makes": [
+    "mercedes-benz",
+    "nissan"
+   ],
+   "topics": [],
+   "lead": "With its North Carolina factory stalled, VinFast is pivoting south-eyeing a former joint-venture assembly plant in Mexico to anchor its North American push."
+  },
+  {
    "id": "657179a84149",
    "title": "Tunel na Zakopiance zostanie zamknięty. Kierowcy muszą korzystać z objazdów",
    "url": "https://motoryzacja.interia.pl/polskie-drogi/news-tunel-na-zakopiance-zostanie-zamkniety-kierowcy-musza-korzys,nId,23581926",
@@ -69,8 +488,19 @@
    "topics": []
   },
   {
+   "id": "4d81e6b5aba0",
+   "title": "Buy A Zamboni, An Eight-Wheeled Amphibious Vehicle Or A Juggernaut Articulating Crawler On This Government Surplus Site",
+   "url": "https://www.jalopnik.com/2331762/govdeals-auction-site-zamboni-amphibious-vehicle-juggernaut-crawler-for-sale/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-01T17:05:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "In case you're bored of Bring a Trailer specials or Cars & Bids contraptions, GovDeals has a much more diversified portfolio of items"
+  },
+  {
    "id": "8943aa2847c9",
-   "title": "BMW i3: Motor1's Best Electrified Car Of 2026",
+   "title": "BMW i3: The Best Electrified Car Of 2026",
    "url": "https://www.motor1.com/news/817275/motor1-best-electrified-2027-bmw-i3/",
    "source": "motor1",
    "lang": "en",
@@ -78,7 +508,9 @@
    "makes": [
     "bmw"
    ],
-   "topics": []
+   "topics": [
+    "ev"
+   ]
   },
   {
    "id": "886a5a526f96",
@@ -129,8 +561,10 @@
    "makes": [
     "kia"
    ],
-   "topics": [],
-   "lead": "After another record month in November, Kia is on track for its fourth consecutive annual US sales record in 2026. more…"
+   "topics": [
+    "ev"
+   ],
+   "lead": "After another record month in November, Kia is on track for its fourth consecutive annual US sales record in 2026."
   },
   {
    "id": "fcad1b4284ab",
@@ -231,7 +665,7 @@
   },
   {
    "id": "bc960d66a4ee",
-   "title": "mibot hits Manufacturing Roadblock as KG Motors Rethinks Production Strategy",
+   "title": "mibot Hits Manufacturing Roadblock as KG Motors Rethinks Production Strategy",
    "url": "https://cleantechnica.com/2026/12/01/mibot-hits-manufacturing-roadblock-as-kg-motors-rethinks-production-strategy/",
    "source": "cleantechnica",
    "lang": "en",
@@ -370,7 +804,7 @@
    "topics": [
     "ev"
    ],
-   "lead": "With “no viable path to profitable vehicle manufacturing,” Ford will end vehicle production at its Cologne plant in Germany, where the Explorer and Capri EVs are built. more…"
+   "lead": "With “no viable path to profitable vehicle manufacturing,” Ford will end vehicle production at its Cologne plant in Germany, where the Explorer and Capri EVs are built."
   },
   {
    "id": "06097670deaa",
@@ -996,7 +1430,7 @@
   },
   {
    "id": "5a95beb32034",
-   "title": "BMW Hands Over The First i3 EVs To Customers, And The U.S. Is Next",
+   "title": "BMW i3 Deliveries Started In Germany, Kicking Off An Electric Era For The 3-Series Sedan",
    "url": "https://insideevs.com/news/817311/bmw-i3-first-deliveries-us-next/",
    "source": "insideevs",
    "lang": "en",
@@ -1474,7 +1908,7 @@
    "topics": [
     "ev"
    ],
-   "lead": "GM says the 2027 Chevy Equinox EV is “America’s most affordable 315+ mile range compact SUV EV,” but is it still cheaper than the Kia EV3? more…"
+   "lead": "GM says the 2027 Chevy Equinox EV is “America’s most affordable 315+ mile range compact SUV EV,” but is it still cheaper than the Kia EV3?"
   },
   {
    "id": "b4adbbea5d40",
@@ -1700,7 +2134,7 @@
    "topics": [
     "ev"
    ],
-   "lead": "After the highly anticipated electric Corolla, Toyota will introduce the next-generation Yaris as an affordable EV. more…"
+   "lead": "After the highly anticipated electric Corolla, Toyota will introduce the next-generation Yaris as an affordable EV."
   },
   {
    "id": "bfe49af81ede",
@@ -1810,7 +2244,7 @@
    "topics": [
     "ev"
    ],
-   "lead": "Half off an electric vehicle for Black Friday? BYD took advantage of the opportunity, offering up to nearly 50% off vehicles in Germany. more…"
+   "lead": "Half off an electric vehicle for Black Friday? BYD took advantage of the opportunity, offering up to nearly 50% off vehicles in Germany."
   },
   {
    "id": "5a12dd8d27ba",
@@ -1852,7 +2286,7 @@
   },
   {
    "id": "19f5e9136b51",
-   "title": "Kia EV3: Motor1's Best Value Of 2026",
+   "title": "Kia EV3: The Best Value Of 2026",
    "url": "https://www.motor1.com/news/817085/motor1-best-value-2026-kia-ev3/",
    "source": "motor1",
    "lang": "en",
@@ -1995,7 +2429,7 @@
    "topics": [
     "ev"
    ],
-   "lead": "Volkswagen’s comeback in the US hinges on a new lineup of vehicles, including the updated ID. Buzz and a replacement for the ID.4 electric SUV. Here’s what else is changing. more…"
+   "lead": "Volkswagen’s comeback in the US hinges on a new lineup of vehicles, including the updated ID. Buzz and a replacement for the ID.4 electric SUV. Here’s what else is changing."
   },
   {
    "id": "d8e367ad3064",
@@ -2965,6 +3399,20 @@
    ]
   },
   {
+   "id": "20e76e2653e0",
+   "title": "Gordon Murray Responds To McLaren's Lawsuit: 'We Will Robustly Defend The Claim' (Update)",
+   "url": "https://www.motor1.com/news/817126/mclaren-sues-gordon-murray-over-stolen-designs/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-11-29T15:31:15.000Z",
+   "makes": [
+    "mclaren"
+   ],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
    "id": "b80f58a48c49",
    "title": "I thought these rearview mirror sunglasses were a gimmick. Now I can’t ride my e-bikes without them",
    "url": "https://electrek.co/2026/11/29/i-thought-these-rearview-mirror-sunglasses-were-a-gimmick-now-i-cant-ride-my-e-bikes-without-them/",
@@ -3371,7 +3819,7 @@
    "topics": [
     "ev"
    ],
-   "lead": "IONNA has a great deal for Thanksgiving EV road-trippers: Charging across its entire fast-charging network is half off until the end of Sunday, November 29. more…"
+   "lead": "IONNA has a great deal for Thanksgiving EV road-trippers: Charging across its entire fast-charging network is half off until the end of Sunday, November 29."
   },
   {
    "id": "c16fc4afd224",
@@ -3513,7 +3961,7 @@
     "launch",
     "ev"
    ],
-   "lead": "BYD’s new flagship MPV is not your average minivan. The Whale can drive over 559 miles (900 km) on a single charge, charge in as little as five minutes, and it’s packed with BYD’s latest tech. more…"
+   "lead": "BYD’s new flagship MPV is not your average minivan. The Whale can drive over 559 miles (900 km) on a single charge, charge in as little as five minutes, and it’s packed with BYD’s latest tech."
   },
   {
    "id": "84890caaa405",
@@ -3545,7 +3993,7 @@
     "launch",
     "ev"
    ],
-   "lead": "The Toyota Highlander 9X will go on sale in early 2027 as the brand’s first extended-range electric vehicle with advanced new tech from Huawei and CATL. more…"
+   "lead": "The Toyota Highlander 9X will go on sale in early 2027 as the brand’s first extended-range electric vehicle with advanced new tech from Huawei and CATL."
   },
   {
    "id": "7880a124c560",
@@ -3603,7 +4051,7 @@
     "launch",
     "ev"
    ],
-   "lead": "Hyundai unveiled the Mercury Concept, a preview of its upcoming entry-level electric SUV set to launch as the IONIQ M in 2027. more…"
+   "lead": "Hyundai unveiled the Mercury Concept, a preview of its upcoming entry-level electric SUV set to launch as the IONIQ M in 2027."
   },
   {
    "id": "098fb54eb3fc",
@@ -4037,7 +4485,7 @@
     "launch",
     "ev"
    ],
-   "lead": "Toyota is set to reveal its first extended-range electric vehicle (EREV) on November 27, and from the first look, it could be based on its flagship Highlander SUV. more…",
+   "lead": "Toyota is set to reveal its first extended-range electric vehicle (EREV) on November 27, and from the first look, it could be based on its flagship Highlander SUV.",
    "launchDate": "2026-11-27"
   },
   {
@@ -4098,7 +4546,7 @@
    "topics": [
     "ev"
    ],
-   "lead": "Suzuki offered a first look at the all-new Ignis, its first compact EV designed specifically for global markets. more…"
+   "lead": "Suzuki offered a first look at the all-new Ignis, its first compact EV designed specifically for global markets."
   },
   {
    "id": "bd7995bb6078",
@@ -4254,7 +4702,7 @@
    "topics": [
     "ev"
    ],
-   "lead": "Cadillac’s three-row electric SUV just got a little more expensive. The 2027 Cadillac Vistiq now starts at over $80,000. more…"
+   "lead": "Cadillac’s three-row electric SUV just got a little more expensive. The 2027 Cadillac Vistiq now starts at over $80,000."
   },
   {
    "id": "0edf99eb8003",
@@ -4382,7 +4830,7 @@
     "launch",
     "ev"
    ],
-   "lead": "The first fully electric Porsche Boxster is finally in the home stretch of development. Ahead of its official debut in early 2027, Porsche offered an early look at the two-door electric sports car…"
+   "lead": "The first fully electric Porsche Boxster is finally in the home stretch of development. Ahead of its official debut in early 2027, Porsche offered an early look at the two-door electric sports car."
   },
   {
    "id": "3dfe24bdf47a",
@@ -4424,7 +4872,7 @@
     "launch",
     "ev"
    ],
-   "lead": "BYD launched the third-generation Tang, a large, high-tech five-seat flagship electric SUV, starting at under $30,000 in China. more…"
+   "lead": "BYD launched the third-generation Tang, a large, high-tech five-seat flagship electric SUV, starting at under $30,000 in China."
   },
   {
    "id": "3ed2180a98e4",
@@ -4481,7 +4929,7 @@
    "topics": [
     "ev"
    ],
-   "lead": "There was a time when 750 watts sounded like a lot of power for an electric bicycle. These days, apparently those are rookie numbers. more…"
+   "lead": "There was a time when 750 watts sounded like a lot of power for an electric bicycle. These days, apparently those are rookie numbers."
   },
   {
    "id": "70890a6462fc",
@@ -4509,7 +4957,7 @@
    "topics": [
     "test"
    ],
-   "lead": "Hyundai isn’t just giving its compact SUV a fresh coat of paint. The next Kona is getting a major overhaul, and now we’ve caught an early glimpse of the N Line variant. more…"
+   "lead": "Hyundai isn’t just giving its compact SUV a fresh coat of paint. The next Kona is getting a major overhaul, and now we’ve caught an early glimpse of the N Line variant."
   },
   {
    "id": "d86a36f2969f",
@@ -4535,7 +4983,7 @@
    "topics": [
     "ev"
    ],
-   "lead": "Subaru vehicles are known for their dual-motor all-wheel-drive (AWD) capabilities, but to cut costs, the company is now offering front-wheel-drive (FWD) versions on select electric models. more…"
+   "lead": "Subaru vehicles are known for their dual-motor all-wheel-drive (AWD) capabilities, but to cut costs, the company is now offering front-wheel-drive (FWD) versions on select electric models."
   },
   {
    "id": "ac79ace96825",
@@ -4604,7 +5052,7 @@
    "topics": [
     "ev"
    ],
-   "lead": "Toyota is overhauling its best-selling vehicle of all time, which will include the first fully electric Corolla. more…"
+   "lead": "Toyota is overhauling its best-selling vehicle of all time, which will include the first fully electric Corolla."
   },
   {
    "id": "aedd8ee2a109",
@@ -4909,7 +5357,7 @@
    "topics": [
     "launch"
    ],
-   "lead": "BYD is preparing to launch a new flagship MPV soon after previewing the large people mover for the first time. more…"
+   "lead": "BYD is preparing to launch a new flagship MPV soon after previewing the large people mover for the first time."
   },
   {
    "id": "d0130f7888e3",
@@ -4967,7 +5415,7 @@
    "topics": [
     "ev"
    ],
-   "lead": "The new Renault Twingo E-Tech is among the most affordable vehicles, electric or gas-powered, starting at just £14,745 in the UK, or under $20,000. more…"
+   "lead": "The new Renault Twingo E-Tech is among the most affordable vehicles, electric or gas-powered, starting at just £14,745 in the UK, or under $20,000."
   },
   {
    "id": "ae2b71d4ecea",
@@ -4996,7 +5444,7 @@
     "launch",
     "ev"
    ],
-   "lead": "Volkswagen revealed the ID. Polo GTI Clubsport Concept, an electric pocket rocket with a massive rear wing and 362 horsepower. more…"
+   "lead": "Volkswagen revealed the ID. Polo GTI Clubsport Concept, an electric pocket rocket with a massive rear wing and 362 horsepower."
   },
   {
    "id": "4f902c6a3a52",
@@ -5064,7 +5512,7 @@
     "launch",
     "ev"
    ],
-   "lead": "Who doesn’t love a good fastback? BYD’s new Han was spotted completely undisguised, giving us an early look at its sleek design and interior ahead of its expected debut next week. more…"
+   "lead": "Who doesn’t love a good fastback? BYD’s new Han was spotted completely undisguised, giving us an early look at its sleek design and interior ahead of its expected debut next week."
   },
   {
    "id": "3c77fa1a27c8",
@@ -5216,7 +5664,7 @@
    "topics": [
     "ev"
    ],
-   "lead": "The US has installed more than 200 gigawatt-hours (GWh) of battery storage, with nearly 50 GWh coming online in the first nine months of 2026 alone. more…"
+   "lead": "The US has installed more than 200 gigawatt-hours (GWh) of battery storage, with nearly 50 GWh coming online in the first nine months of 2026 alone."
   },
   {
    "id": "d12026eb4f63",
@@ -5232,7 +5680,7 @@
     "ev",
     "recall"
    ],
-   "lead": "Toyota is recalling 19,000 electric C-HR SUVs globally, with about 10,000 affected in the US. more…"
+   "lead": "Toyota is recalling 19,000 electric C-HR SUVs globally, with about 10,000 affected in the US."
   },
   {
    "id": "04882c5f5579",
@@ -5248,7 +5696,7 @@
     "launch",
     "test"
    ],
-   "lead": "BYD is preparing to launch a new midsize SUV under its personalized, off-road-focused sub-brand. The new SUV was spotted testing, offering an early look at its boxy, rugged-looking design. more…"
+   "lead": "BYD is preparing to launch a new midsize SUV under its personalized, off-road-focused sub-brand. The new SUV was spotted testing, offering an early look at its boxy, rugged-looking design."
   },
   {
    "id": "fc52d3ec71b6",
@@ -5471,107 +5919,7 @@
    "published": "2026-11-17T22:12:53.000Z",
    "makes": [],
    "topics": [],
-   "lead": "Iceland’s first utility-scale wind farm comes with a useful perk: When the wind picks up, its hydropower reservoirs can save water for later. more…"
-  },
-  {
-   "id": "efb6b779d9ae",
-   "title": "Hyundai reveals new 7-seat Neira electric SUV",
-   "url": "https://electrek.co/2026/11/17/hyundai-reveals-new-7-seat-neira-electric-suv/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-11-17T22:01:42.000Z",
-   "makes": [
-    "hyundai"
-   ],
-   "topics": [
-    "launch",
-    "ev"
-   ],
-   "lead": "Hyundai revealed the production-ready Neira EV for the first time, a three-row, seven-seat electric SUV set to launch in Indonesia on November 20. more…",
-   "launchDate": "2026-11-20"
-  },
-  {
-   "id": "b614e6081c54",
-   "title": "Waymo halts highway operation nationwide after CA DMV pause",
-   "url": "https://electrek.co/2026/11/17/waymo-halts-highway-operation-nationwide-after-ca-dmv-pause/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-11-17T21:26:19.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "Waymo has pulled its vehicles from highways nationwide after the California Department of Motor Vehicles ordered the company to pause highway operation in the state, following a viral video showing a…"
-  },
-  {
-   "id": "6a696d164056",
-   "title": "Scout Motors starts validation builds at $2B SC plant, deliveries in 2028",
-   "url": "https://electrek.co/2026/11/17/scout-motors-validation-builds-south-carolina-deliveries-2028/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-11-17T21:15:34.000Z",
-   "makes": [
-    "volkswagen"
-   ],
-   "topics": [],
-   "lead": "Volkswagen’s revived Scout brand finally has vehicles coming off the line in South Carolina, but they’re validation units, not customer cars. Scout confirms the first deliveries of the Traveler SUV…"
-  },
-  {
-   "id": "1f0edc491ae9",
-   "title": "Toyota adds $1,000 off and 0% APR to its bigger, more powerful electric SUV",
-   "url": "https://electrek.co/2026/11/17/toyota-adds-1000-off-0-apr-to-bigger-electric-suv/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-11-17T20:19:21.000Z",
-   "makes": [
-    "toyota"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "The Woodland version is bigger and more powerful than the standard Toyota bZ , and it may be a better deal right now. more…"
-  },
-  {
-   "id": "a0b8efef6218",
-   "title": "Juiced Scrambler Mini launched as a cooler (and safer) e-bike option for teens and parents",
-   "url": "https://electrek.co/2026/11/17/juiced-scrambler-mini-launched-as-a-cooler-and-safer-e-bike-option-for-teens-and-parents/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-11-17T19:20:09.000Z",
-   "makes": [],
-   "topics": [
-    "launch",
-    "ev"
-   ],
-   "lead": "Finding an electric bike for a teenager can be surprisingly tricky. Parents generally want something safe, manageable, and from a reputable company. Teenagers, meanwhile, generally want something…"
-  },
-  {
-   "id": "7dfeb30cb1bc",
-   "title": "EcoFlow flash sale offers 5,018Wh TITAN Classic + 4x rigid solar panels $1,588 off, Hiboy EVs up to 45% off from $300, more",
-   "url": "https://electrek.co/2026/11/17/ecoflow-5018wh-titan-classic-hiboy-evs-more/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-11-17T19:00:00.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Our headliner today is the latest 48-hour EcoFlow flash sale, which has offers like the TITAN 5000 Classic Power Station with 4x 175W rigid solar panels down at a $2,707 low , and others from $899…"
-  },
-  {
-   "id": "bf4c933b0adf",
-   "title": "BMW’s first US-built EV promises 456 miles of range and ultra-fast charging",
-   "url": "https://electrek.co/2026/11/17/bmws-first-us-built-ev-delivers-435-miles-range-fast-charging/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-11-17T18:23:03.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "The iX5 is BMW’s first fully electric vehicle built in the US, promising an estimated up to 456 miles of range, ultra-fast charging speeds, and plenty of Neue Klasse tech. more…"
+   "lead": "Iceland’s first utility-scale wind farm comes with a useful perk: When the wind picks up, its hydropower reservoirs can save water for later."
   }
  ]
 }
