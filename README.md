@@ -24,11 +24,11 @@ The feed mixes Polish and international publishers and can be switched by langua
 
 ## 📡 Data Sources
 
-| Source | What it gives | Access | Terms |
-| ------ | ------------- | ------ | ----- |
-| Publisher RSS feeds | Headlines, leads, links, dates | Public feeds | Headline and link only, each publisher's terms respected |
-| EU Safety Gate | Dangerous product alerts, filtered to motor vehicles | Public | European Commission reuse policy |
-| NHTSA Recalls API | US vehicle recalls by make, model and year | Public, no key | US government work, public domain |
+| Source              | What it gives                                        | Access         | Terms                                                    |
+| ------------------- | ---------------------------------------------------- | -------------- | -------------------------------------------------------- |
+| Publisher RSS feeds | Headlines, leads, links, dates                       | Public feeds   | Headline and link only, each publisher's terms respected |
+| EU Safety Gate      | Dangerous product alerts, filtered to motor vehicles | Public         | European Commission reuse policy                         |
+| NHTSA Recalls API   | US vehicle recalls by make, model and year           | Public, no key | US government work, public domain                        |
 
 Data refresh: **hourly**. Every screen names its source and the time of the last update. The terms of each source are checked again before launch.
 
@@ -38,12 +38,12 @@ An hourly job reads the feeds and the recall sources, removes duplicates, tags e
 
 ## 🛠️ Technology Stack
 
-| Area | Choice |
-| ---- | ------ |
-| Framework | Nuxt 4 (static generation), Vue 3, TypeScript |
-| Styling | UnoCSS |
+| Area      | Choice                                                       |
+| --------- | ------------------------------------------------------------ |
+| Framework | Nuxt 4 (static generation), Vue 3, TypeScript                |
+| Styling   | UnoCSS                                                       |
 | Data jobs | Node 24 scripts with a feed parser, scheduled GitHub Actions |
-| Hosting | GitHub Pages |
+| Hosting   | GitHub Pages                                                 |
 
 ## 🎨 Design
 
