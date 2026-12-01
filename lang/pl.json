@@ -55,7 +55,93 @@
     "mineEdit": "Wybierz obserwowane marki",
     "moreTopic": "Więcej: {topic}",
     "sources": "nagłówki z {feeds} serwisów, wycofania z EU Safety Gate i NHTSA",
-    "recallSources": "Safety Gate: raport {eu}. NHTSA: plik z {us}."
+    "recallSources": "Safety Gate: raport {eu}. NHTSA: plik z {us}.",
+    "cover": "Najnowsze z drogi",
+    "topics": "Według tematu",
+    "hero": {
+      "kicker": "Na żywo ze źródeł",
+      "lede": "Nagłówki z wielu serwisów w jednym strumieniu i oficjalne wycofania z UE i USA dla aut, które masz. Odświeżane co godzinę, artykuły czytasz u wydawcy.",
+      "tiles": "Liczby na żywo z ostatnich danych"
+    },
+    "stat": {
+      "news": "Nagłówki z ostatnich 24 godzin",
+      "newsNote": "Trend z 14 dni",
+      "newsSeries": "Nagłówki dziennie przez 14 dni: {values}.",
+      "recalls": "Nowe wycofania, 30 dni",
+      "recallsNote": "UE {eu}, NHTSA {us}",
+      "recallsSeries": "Wycofania tygodniowo przez 8 tygodni: {values}.",
+      "feeds": "Serwisy, które odpowiedziały",
+      "feedsNote": "Źródła odczytane przy ostatnim odświeżeniu",
+      "top": "Najczęściej wycofywana marka, 90 dni",
+      "topNote": "{n} wycofań"
+    },
+    "ticker": {
+      "label": "Najnowsze wycofania",
+      "title": "Wycofania",
+      "pause": "Zatrzymaj przewijane wycofania"
+    },
+    "live": {
+      "title": "Teraz na tle zeszłego tygodnia",
+      "intro": "Liczby pochodzą z ostatnich danych. Nic tu nie jest szacowane.",
+      "compare": "Dziś na tle tygodnia temu",
+      "news": "Nagłówki w 24 godziny",
+      "recalls": "Wycofania w 7 dni",
+      "now": "Ostatnio",
+      "before": "Tydzień wcześniej",
+      "topTitle": "Najczęściej wycofywane marki, 90 dni",
+      "noTop": "Brak wycofań ze znaną marką w tym okresie.",
+      "sourcesTitle": "Stan źródeł",
+      "allSources": "Wszystkie źródła"
+    },
+    "byMake": {
+      "title": "Wiadomości według marki",
+      "intro": "Marki z największą liczbą nagłówków w tej chwili, po dwa najnowsze z każdej.",
+      "count": "brak nagłówków | 1 nagłówek | {n} nagłówki | {n} nagłówków"
+    },
+    "garageTeaser": {
+      "title": "Twój garaż sprawdzony pod kątem wycofań",
+      "text": "Zapisz swoje auta, a Revline wypisze wycofania z UE i USA, które ich dotyczą, z opisem zagrożenia i naprawy.",
+      "tick1": "Bez konta, garaż zostaje w twojej przeglądarce",
+      "tick2": "Wycofania dopasowane po marce, modelu i roczniku",
+      "tick3": "Przypomnienie o następnym przeglądzie",
+      "cta": "Otwórz garaż"
+    },
+    "calendarTeaser": {
+      "title": "Kalendarz premier",
+      "text": "Premiery i starty sprzedaży zapowiedziane w nagłówkach, od najbliższych.",
+      "none": "Żaden nagłówek nie podaje teraz daty premiery.",
+      "cta": "Otwórz kalendarz"
+    },
+    "how": {
+      "title": "Jak to działa",
+      "step1Title": "Czytamy źródła",
+      "step1Text": "Co godzinę Revline czyta kanały serwisów, a dwa razy dziennie pliki wycofań EU Safety Gate i NHTSA.",
+      "step2Title": "Wybierasz auta i marki",
+      "step2Text": "Obserwuj marki w wiadomościach i zapisz swoje auta w garażu. Jedno i drugie zostaje tylko w twojej przeglądarce.",
+      "step3Title": "Widzisz to, co ważne",
+      "step3Text": "Nagłówki o twoich markach, wycofania dla twoich aut, każde ze źródłem i czasem odczytu."
+    },
+    "faq": {
+      "title": "Pytania",
+      "q1": "Skąd są nagłówki?",
+      "a1": "Z publicznych kanałów polskich i zagranicznych serwisów motoryzacyjnych. Revline pokazuje tytuł, krótki lead tam, gdzie wydawca na to pozwala, i link. Artykuł czytasz u wydawcy.",
+      "q2": "Czy wycofania są oficjalne?",
+      "a2": "Tak. Pochodzą z EU Safety Gate (Komisja Europejska) i z amerykańskiego NHTSA, z linkiem do każdego komunikatu.",
+      "q3": "Czy zapisujecie moje auta?",
+      "a3": "Nie. Garaż jest w pamięci lokalnej twojej przeglądarki. Nie ma konta i nic nie trafia na serwer.",
+      "q4": "Jak świeże są dane?",
+      "a4": "Nagłówki odświeżają się co godzinę, wycofania dwa razy dziennie. Każdy ekran pokazuje czas swoich danych i oznacza te, które są nieaktualne.",
+      "q5": "Czy serwis jest darmowy?",
+      "a5": "Tak, bez reklam i bez śledzenia. Jeśli jest ci przydatny, możesz wesprzeć jego utrzymanie."
+    },
+    "support": {
+      "title": "Pomóż utrzymać Revline",
+      "text": "Revline jest darmowy, otwarty i bez reklam. Wsparcie pokrywa hosting i czas poświęcony nowym źródłom danych."
+    },
+    "cta": {
+      "title": "Czy twoje auto jest na liście?",
+      "text": "Dodaj je do garażu w pół minuty i zobacz każde pasujące wycofanie z UE i NHTSA."
+    }
   },
   "news": {
     "title": "Wiadomości",
@@ -143,7 +229,36 @@
     "liveLoading": "Pytanie NHTSA…",
     "liveFailed": "NHTSA nie odpowiedziała. Spróbuj za chwilę.",
     "liveCount": "NHTSA nie zna wycofań dla tego modelu i rocznika. | NHTSA podaje 1 wycofanie. | NHTSA podaje {n} wycofania. | NHTSA podaje {n} wycofań.",
-    "privacy": "Twoje auta zostają w tej przeglądarce. Sprawdzenie w NHTSA wysyła do NHTSA tylko markę, model i rocznik."
+    "privacy": "Twoje auta zostają w tej przeglądarce. Sprawdzenie w NHTSA wysyła do NHTSA tylko markę, model i rocznik.",
+    "hero": {
+      "kicker": "Twój garaż",
+      "lede": "Zapisz swoje auta. Revline dopasuje je do wycofań EU Safety Gate i NHTSA, przypomni o następnym przeglądzie i pokaże nagłówki o twoich markach. Wszystko zostaje w tej przeglądarce.",
+      "cta": "Dodaj pierwsze auto",
+      "ctaMore": "Dodaj auto",
+      "widgets": "Twój garaż w skrócie",
+      "recallsTitle": "Wycofania dla twoich aut",
+      "recallsNone": "Żadne wycofanie nie pasuje do twoich aut.",
+      "recallsCount": "brak wycofań | 1 wycofanie | {n} wycofania | {n} wycofań",
+      "recallsEmpty": "Dodaj auto, żeby zobaczyć jego wycofania.",
+      "recallsLoading": "Sprawdzam pliki wycofań...",
+      "serviceTitle": "Najbliższe przeglądy",
+      "serviceEmpty": "Ustaw datę przeglądu przy aucie, a przypomnienie pojawi się tutaj.",
+      "serviceToday": "dziś",
+      "serviceIn": "za {n} dni",
+      "serviceOverdue": "{n} dni po terminie",
+      "newsTitle": "Wiadomości o twoich markach",
+      "newsEmpty": "Dodaj auto, a tutaj pojawią się najnowsze nagłówki o jego marce.",
+      "newsNone": "Brak nagłówków o twoich markach z ostatnich dwóch tygodni."
+    },
+    "service": "Następny przegląd",
+    "serviceHint": "Opcjonalnie. Data, o której chcesz pamiętać, na przykład badanie techniczne albo wymiana oleju.",
+    "serviceSet": "Data przeglądu",
+    "serviceSave": "Zapisz datę",
+    "serviceClear": "Usuń datę",
+    "serviceSaved": "Zapisano datę przeglądu dla {car}.",
+    "serviceCleared": "Usunięto datę przeglądu dla {car}.",
+    "showFewer": "Pokaż mniej",
+    "showAll": "Pokaż wszystkie wycofania ({n})"
   },
   "calendar": {
     "title": "Kalendarz premier",
@@ -160,7 +275,11 @@
     "intro": "Wybierz markę, żeby zobaczyć jej wiadomości i wycofania w jednym miejscu.",
     "news": "brak nagłówków | 1 nagłówek | {n} nagłówki | {n} nagłówków",
     "recalls": "brak wycofań | 1 wycofanie | {n} wycofania | {n} wycofań",
-    "source": "kanały RSS wydawców, EU Safety Gate, NHTSA"
+    "source": "kanały RSS wydawców, EU Safety Gate, NHTSA",
+    "popular": "Najaktywniejsze marki",
+    "popularIntro": "Marki z największą liczbą nagłówków i wycofań w obecnych danych.",
+    "all": "Wszystkie marki",
+    "filter": "Znajdź markę"
   },
   "make": {
     "title": "{make}: wiadomości i wycofania",
@@ -205,7 +324,18 @@
     "usTerms": "Zasady serwisu NHTSA",
     "refreshTitle": "Jak często odświeżamy",
     "refresh": "Zadanie w GitHub Actions co godzinę czyta kanały RSS. Raporty Safety Gate pobiera tylko wtedy, gdy pojawi się nowy, a plik NHTSA tylko wtedy, gdy NHTSA go zmieni. Strona buduje się od nowa po każdej zmianie danych.",
-    "datasetName": "Nagłówki motoryzacyjne Revline"
+    "datasetName": "Nagłówki motoryzacyjne Revline",
+    "imagesTitle": "Autorzy zdjęć",
+    "imagesIntro": "Każde zdjęcie jest udostępnione na licencji CC0 (przekazanie do domeny publicznej) i hostowane w tym serwisie. Podanie autora nie jest wymagane, ale je podajemy.",
+    "imageTitle": "Zdjęcie",
+    "imageAuthor": "Autor",
+    "imageUse": "Użyte jako",
+    "imageLicence": "Licencja",
+    "imageSource": "Źródło",
+    "brandsTitle": "Nazwy i logotypy marek",
+    "brandsText": "Nazwy i logotypy marek należą do ich właścicieli i służą wyłącznie do oznaczenia marki. Revline nie jest z żadną z nich powiązany. Rysunki logo pochodzą ze zbioru simple-icons (CC0 1.0); marka bez rysunku w tym zbiorze jest pokazana samym tekstem.",
+    "fontsTitle": "Czcionki",
+    "fontsText": "Inter i Sora, obie na licencji SIL Open Font License 1.1, hostowane w tym serwisie."
   },
   "support": {
     "title": "Wesprzyj Revline",
@@ -244,12 +374,56 @@
     "author": "Autor:",
     "license": "Kod na licencji MIT. Dane należą do ich źródeł.",
     "top": "Wróć na górę",
-    "language": "Język"
+    "language": "Język",
+    "brands": "Nazwy i logotypy marek należą do ich właścicieli i służą wyłącznie do oznaczenia marki. Revline nie jest z żadną z nich powiązany."
   },
   "error": {
     "title": "Nie ma takiej strony",
     "other": "Coś poszło nie tak",
     "text": "Adres mógł się zmienić albo zawierać literówkę. Wróć na stronę główną albo przejrzyj wycofania.",
     "home": "Strona główna"
+  },
+  "banner": {
+    "news": "Nagłówki",
+    "recalls": "Bezpieczeństwo",
+    "makes": "Marki",
+    "make": "Marka"
+  },
+  "toc": {
+    "title": "Na tej stronie"
+  },
+  "next": {
+    "title": "Dalej",
+    "news": "Nagłówki z wielu serwisów, przefiltrowane do twoich marek.",
+    "recalls": "Oficjalne wycofania z UE i USA z opisem zagrożenia i naprawy.",
+    "garage": "Zapisz swoje auta i zobacz wycofania, które ich dotyczą.",
+    "calendar": "Premiery i starty sprzedaży zapowiedziane w nagłówkach.",
+    "makes": "Każda marka z wiadomościami i wycofaniami.",
+    "sources": "Skąd pochodzi każda liczba."
+  },
+  "pager": {
+    "showing": "Pozycje {from} do {to} z {total}",
+    "perPage": "Na stronie",
+    "previous": "Poprzednia",
+    "next": "Następna",
+    "goTo": "Strona {n}",
+    "label": "{list}: strony"
+  },
+  "sections": {
+    "filters": "Filtry",
+    "headlines": "Nagłówki",
+    "recalls": "Wycofania",
+    "popular": "Najaktywniejsze",
+    "all": "Wszystkie marki",
+    "news": "Wiadomości",
+    "upcoming": "Nadchodzące",
+    "recent": "Ostatnie",
+    "add": "Dodaj auto",
+    "cars": "Twoje auta",
+    "feeds": "Kanały serwisów",
+    "registries": "Rejestry wycofań",
+    "images": "Autorzy zdjęć",
+    "brands": "Marki i czcionki",
+    "refresh": "Odświeżanie"
   }
 }

@@ -5,13 +5,17 @@
   plain text otherwise.
 -->
 <script setup lang="ts">
-const props = defineProps<{
-  label: string;
-  to?: string;
-  pressed?: boolean;
-  small?: boolean;
-  band?: string;
-}>();
+const props = withDefaults(
+  defineProps<{
+    label: string;
+    slug?: string;
+    to?: string;
+    pressed?: boolean;
+    small?: boolean;
+    band?: string;
+  }>(),
+  { pressed: undefined, slug: undefined, to: undefined, band: undefined },
+);
 defineEmits<{ toggle: [] }>();
 const isToggle = computed(() => props.pressed !== undefined);
 </script>
@@ -19,7 +23,9 @@ const isToggle = computed(() => props.pressed !== undefined);
 <template>
   <NuxtLink v-if="to" :to="to" class="plate" :class="{ 'plate-small': small }">
     <span class="plate-band" aria-hidden="true">{{ band ?? '' }}</span>
-    <span class="plate-text">{{ label }}</span>
+    <span class="plate-text"
+      ><MakeLogo :slug="slug" :size="small ? 16 : 22" class="plate-logo" />{{ label }}</span
+    >
   </NuxtLink>
   <button
     v-else-if="isToggle"
@@ -30,11 +36,15 @@ const isToggle = computed(() => props.pressed !== undefined);
     @click="$emit('toggle')"
   >
     <span class="plate-band" aria-hidden="true">{{ band ?? '' }}</span>
-    <span class="plate-text">{{ label }}</span>
+    <span class="plate-text"
+      ><MakeLogo :slug="slug" :size="small ? 16 : 22" class="plate-logo" />{{ label }}</span
+    >
   </button>
   <span v-else class="plate" :class="{ 'plate-small': small }">
     <span class="plate-band" aria-hidden="true">{{ band ?? '' }}</span>
-    <span class="plate-text">{{ label }}</span>
+    <span class="plate-text"
+      ><MakeLogo :slug="slug" :size="small ? 16 : 22" class="plate-logo" />{{ label }}</span
+    >
   </span>
 </template>
 
@@ -49,7 +59,7 @@ const isToggle = computed(() => props.pressed !== undefined);
   color: #111418;
   text-decoration: none;
   font:
-    800 1.15rem/1 'Barlow Condensed',
+    800 1rem/1 'Inter',
     sans-serif;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -77,6 +87,7 @@ span.plate {
 .plate-text {
   display: flex;
   align-items: center;
+  gap: 0.45rem;
   padding: 0.35rem 0.7rem;
   white-space: nowrap;
 }

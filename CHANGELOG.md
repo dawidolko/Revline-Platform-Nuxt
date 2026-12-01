@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.0 (2026-12-02)
+
+- A new front page: a road-photography hero with live figures and sparklines, a recall ticker, a live panel (today against a week ago, most recalled makes, status of the sources), news by make, garage and launch calendar teasers, how it works, FAQ, a support card and a closing call to action.
+- Photo banners on every inner page, a licensed photo set (CC0, credited on the Sources page and in `public/credits.json`) and make logos next to every make.
+- New type: Inter for text and Sora for headings and numbers, self-hosted.
+- Garage: a hero with three widgets (recalls for your cars, next services, news for your makes) and an optional service date per car, stored in the browser.
+- Inner pages: an "On this page" sidebar with scroll-spy, pagination kept in the address (10, 25 or 50 per page), next-step cards, subtle reveals and page fades that stop under reduced motion.
+- English paths for both languages (`/garage/`, `/makes/`, `/accessibility/`, ...). The old Polish paths (`/garaz/`, `/marki/`, ...) redirect to the new ones.
+- Fixed: font files returned 404 on nested pages; a hydration mismatch on the garage page; plate styling on pages without a link.
+
 ## 1.0.0-rc.1 (2026-12-01)
 
 - The site is live at revline.dawidolko.pl: news feed by make and topic, EU Safety Gate and NHTSA recalls, a garage kept in the browser, a launch calendar and a page per make, in Polish and English.

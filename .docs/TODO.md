@@ -4,7 +4,7 @@ Work list for any coding agent or person. Read `AGENTS.md`, the README, [archite
 
 ## State (2026-12-01)
 
-Version 1.0.0-rc.1 is live at https://revline.dawidolko.pl over HTTPS. The data refresh runs hourly. What is left is listed under "Open".
+Version 1.0.0 is live at https://revline.dawidolko.pl over HTTPS. The data refresh runs hourly. What is left is listed under "Open".
 
 ## Rules
 
@@ -30,10 +30,11 @@ Version 1.0.0-rc.1 is live at https://revline.dawidolko.pl over HTTPS. The data 
 - [x] Security: CSP and Referrer-Policy meta with script hashes, `safeHref()` guard, `npm audit` without high findings.
 - [x] Deploy workflow with gates, Pages with the workflow source, custom domain, HTTPS enforced.
 - [x] README with screenshots and banner; release 1.0.0-rc.1.
+- [x] Rich front page with licensed photography, live widgets, make logos, new fonts, inner-page sidebar, pagination and motion; English URL slugs with redirects from the Polish paths; release 1.0.0.
 
 ## Open
 
 - [ ] **Patronite.** The owner gives the profile address: set `PATRONITE_URL` in `src/config/site.ts` and add the `custom:` entry to `.github/FUNDING.yml`.
-- [ ] **Performance.** Mobile Lighthouse is 94 (target 95): cut unused JavaScript and the font swap shift.
+- [ ] **Logos.** About twenty makes have no logo in simple-icons (Lexus, Dodge, GMC, ...): add them from Wikimedia Commons when a licence page allows it.
+- [ ] **Photos per make.** Make pages use a pool of eight generic road photos; replace with make-specific CC0 photos.
 - [ ] **Launch calendar quality.** Dates come from headlines; review false positives.
-- [ ] **Tag the final 1.0.0** after a week of live data.

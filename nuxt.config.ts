@@ -5,7 +5,7 @@
  * page is prerendered, the JSON snapshots in data/ are served as they are under
  * /data/ for the parts that filter in the browser, and the CNAME file is copied
  * into the output so the custom domain survives each deploy. Polish lives at
- * the root and English under /en/, with translated paths for each page.
+ * the root and English under /en/, with the same English path for each page.
  */
 
 import { copyFileSync } from 'node:fs';
@@ -26,6 +26,7 @@ export default defineNuxtConfig({
     defaults: { nuxtLink: { trailingSlash: 'append' } },
   },
   app: {
+    pageTransition: { name: 'page', mode: 'out-in' },
     head: {
       htmlAttrs: { lang: 'pl' },
       meta: [
@@ -40,7 +41,14 @@ export default defineNuxtConfig({
         { rel: 'manifest', href: '/site.webmanifest' },
         {
           rel: 'preload',
-          href: '/fonts/barlow-condensed-800-latin.woff2',
+          href: '/fonts/inter-latin-wght-normal.woff2',
+          as: 'font',
+          type: 'font/woff2',
+          crossorigin: '',
+        },
+        {
+          rel: 'preload',
+          href: '/fonts/sora-latin-800-normal.woff2',
           as: 'font',
           type: 'font/woff2',
           crossorigin: '',
@@ -50,7 +58,7 @@ export default defineNuxtConfig({
         {
           key: 'theme-init',
           innerHTML:
-            "(function(){try{var t=localStorage.getItem('revline.theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()",
+            "(function(){document.documentElement.classList.add('js');try{var t=localStorage.getItem('revline.theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()",
         },
         { key: 'a11y-panel', src: '/a11y/a11y-panel.js', defer: true, 'data-accent': A11Y_ACCENT },
       ],
@@ -67,18 +75,6 @@ export default defineNuxtConfig({
       { code: 'pl', language: 'pl-PL', name: 'Polski', file: 'pl.json' },
       { code: 'en', language: 'en-GB', name: 'English', file: 'en.json' },
     ],
-    customRoutes: 'config',
-    pages: {
-      news: { pl: '/wiadomosci', en: '/news' },
-      recalls: { pl: '/wycofania', en: '/recalls' },
-      garage: { pl: '/garaz', en: '/garage' },
-      calendar: { pl: '/kalendarz', en: '/calendar' },
-      'makes/index': { pl: '/marki', en: '/makes' },
-      'makes/[make]': { pl: '/marki/[make]', en: '/makes/[make]' },
-      sources: { pl: '/zrodla', en: '/sources' },
-      support: { pl: '/wsparcie', en: '/support' },
-      accessibility: { pl: '/dostepnosc', en: '/accessibility' },
-    },
   },
   nitro: {
     preset: 'static',
@@ -91,7 +87,7 @@ export default defineNuxtConfig({
         '/en/',
         '/sitemap.xml',
         '/404.html',
-        ...MAKES.flatMap((make) => [`/marki/${make.slug}/`, `/en/makes/${make.slug}/`]),
+        ...MAKES.flatMap((make) => [`/makes/${make.slug}/`, `/en/makes/${make.slug}/`]),
       ],
     },
   },

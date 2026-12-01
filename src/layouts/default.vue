@@ -27,6 +27,7 @@ const { t } = useI18n();
 .main {
   flex: 1;
   padding-top: 2rem;
+  padding-bottom: 4rem;
 }
 
 .main:focus {

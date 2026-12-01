@@ -26,7 +26,10 @@ Revline gathers motoring headlines from many publishers into one feed and lets y
 - **Launch calendar**: premieres and market launches found in the feeds
 - **Makes**: a page per make with its news and recalls
 - **Honest data**: every screen names its sources and the update time; stale data is labelled
-- **Bilingual and accessible**: Polish at `/`, English at `/en/`, WCAG 2.2 AA in both themes, no tracking
+- **Live hero**: road photography with live figures (headlines, recalls, sources read, the most recalled make) and a recall ticker
+- **Inner pages**: photo banners, an "On this page" sidebar with scroll-spy, pagination in the address, makes with their logos
+- **Garage with reminders**: recalls, next service dates and news for your makes, all kept in the browser
+- **Bilingual and accessible**: Polish at `/`, English at `/en/`, the same English paths in both (`/garage/`, `/en/garage/`), WCAG 2.2 AA in both themes, no tracking
 
 ---
 
@@ -36,19 +39,29 @@ Revline gathers motoring headlines from many publishers into one feed and lets y
 | ------------------------------------------------------------------- | ----------------------------------------------------------------- |
 | ![Revline home page, light theme](docs/screenshots/home-light.webp) | ![Revline home page, dark theme](docs/screenshots/home-dark.webp) |
 
-| Recalls                                              | Garage                                       |
-| ---------------------------------------------------- | -------------------------------------------- |
-| ![Recalls list](docs/screenshots/recalls-light.webp) | ![Garage](docs/screenshots/garage-dark.webp) |
+| Garage, light                                        | Garage, dark                                       |
+| ---------------------------------------------------- | -------------------------------------------------- |
+| ![Garage, light](docs/screenshots/garage-light.webp) | ![Garage, dark](docs/screenshots/garage-dark.webp) |
 
-| Mobile, light                                                       | Mobile, dark                                                      |
-| ------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| ![Home on a phone, light theme](docs/screenshots/mobile-light.webp) | ![News on a phone, dark theme](docs/screenshots/mobile-dark.webp) |
+| Recalls                                              | News                                          |
+| ---------------------------------------------------- | --------------------------------------------- |
+| ![Recalls list](docs/screenshots/recalls-light.webp) | ![News list](docs/screenshots/news-dark.webp) |
+
+| A make                                        | All makes                                   |
+| --------------------------------------------- | ------------------------------------------- |
+| ![BMW page](docs/screenshots/make-light.webp) | ![Makes](docs/screenshots/makes-light.webp) |
+
+| Mobile home, light                                     | Mobile home, dark                                | Mobile garage                                             |
+| ------------------------------------------------------ | ------------------------------------------------ | --------------------------------------------------------- |
+| ![Home on a phone](docs/screenshots/mobile-light.webp) | ![Home, dark](docs/screenshots/mobile-dark.webp) | ![Garage on a phone](docs/screenshots/garage-mobile.webp) |
 
 ---
 
 ## Design
 
-A motoring magazine set in Barlow, the typeface drawn from highway signage, on asphalt and fog. Signal yellow (road marking) carries the fresh-news ticker and focus; recall red is used only for recalls; makes appear as EU number plates. Light and dark themes, responsive from 320 px.
+A motoring magazine set in Inter (text) and Sora (headings and numbers) on photography of the road at night. Signal yellow (road marking) carries the fresh-news ticker and focus; recall red is used only for recalls; makes appear as EU number plates with their logos. Light and dark themes, responsive from 320 px, motion only as short fades and slides that stop when the reader prefers reduced motion.
+
+Images are CC0 and listed with their authors in `public/credits.json` and on the Sources page. Brand names and logos belong to their owners and are used only to identify the make; Revline is not affiliated with any of them.
 
 ## Data Sources
 
@@ -84,7 +97,7 @@ Browser tests run against a built site: `npm run build`, serve `.output/public`,
 
 ## Accessibility
 
-WCAG 2.2 AA is the target and is checked with axe on every main page, in both languages and both themes, plus keyboard checks of the menu and a layout test at six widths. The accessibility panel is a convenience and does not make the site compliant. Statement: [revline.dawidolko.pl/dostepnosc/](https://revline.dawidolko.pl/dostepnosc/).
+WCAG 2.2 AA is the target and is checked with axe on every main page, in both languages and both themes, plus keyboard checks of the menu and a layout test at six widths. The accessibility panel is a convenience and does not make the site compliant. Statement: [revline.dawidolko.pl/accessibility/](https://revline.dawidolko.pl/accessibility/).
 
 ## Security
 
@@ -96,10 +109,10 @@ A Content-Security-Policy and Referrer-Policy meta tag are added to every page a
 Revline-Platform-Nuxt/
 ├── .docs/            Architecture, data sources, roadmap, TODO
 ├── .github/          Workflows (deploy, refresh-data), FUNDING.yml
-├── .tools/scripts/   check-secrets, add-csp, brand-assets, screenshots
+├── .tools/scripts/   check-secrets, add-redirects, add-csp, optimize-images, build-logos, screenshots
 ├── data/             JSON snapshots written by the fetch jobs
 ├── lang/             pl.json and en.json
-├── public/           Icons, manifest, robots.txt, llms.txt, fonts, a11y panel
+├── public/           Icons, manifest, robots.txt, llms.txt, fonts, img (photos), logos (sprite), credits.json, a11y panel
 ├── scripts/fetch/    One job per data source
 ├── server/           Prerendered JSON endpoints and the sitemap
 ├── shared/           Types, taxonomy, matching and the link guard

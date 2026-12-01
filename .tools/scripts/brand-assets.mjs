@@ -37,9 +37,9 @@ function card(width, height, withTitle) {
 <rect width="${width}" height="${height}" fill="${ASPHALT}"/>
 <rect x="0" y="${height - 28 * s}" width="${width}" height="${28 * s}" fill="${SIGNAL}"/>
 <image href="data:image/svg+xml;base64,${iconB64}" x="${70 * s}" y="${80 * s}" width="${height * 0.42}" height="${height * 0.42}"/>
-<text x="${70 * s}" y="${400 * s}" font-family="Barlow Condensed, Arial Narrow, Arial, sans-serif" font-weight="800" font-size="${150 * s}" fill="${FOG}" letter-spacing="-2">Revline</text>
-<text x="${74 * s}" y="${470 * s}" font-family="Barlow, Arial, sans-serif" font-size="${40 * s}" fill="${SIGNAL}">${withTitle}</text>
-<text x="${74 * s}" y="${530 * s}" font-family="Barlow, Arial, sans-serif" font-size="${30 * s}" fill="#a8b0b9">revline.dawidolko.pl</text>
+<text x="${70 * s}" y="${400 * s}" font-family="Sora, Arial, sans-serif" font-weight="800" font-size="${150 * s}" fill="${FOG}" letter-spacing="-2">Revline</text>
+<text x="${74 * s}" y="${470 * s}" font-family="Inter, Arial, sans-serif" font-size="${40 * s}" fill="${SIGNAL}">${withTitle}</text>
+<text x="${74 * s}" y="${530 * s}" font-family="Inter, Arial, sans-serif" font-size="${30 * s}" fill="#a8b0b9">revline.dawidolko.pl</text>
 </svg>`;
 }
 

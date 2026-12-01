@@ -45,7 +45,7 @@ for (const file of pages(outDir)) {
     /<link rel="stylesheet" href="(\/_nuxt\/[^"]+\.css)"[^>]*>/g,
     (tag, href) => {
       const css = readFileSync(join(outDir, href), 'utf8');
-      return css.length < 24000 ? `<style>${css}</style>` : tag;
+      return css.length < 24000 ? `<style>${css.replaceAll('url(../', 'url(/')}</style>` : tag;
     },
   );
   const hashes = new Set();

@@ -58,6 +58,7 @@ const localePath = useLocalePath();
         <a rel="noopener noreferrer" :href="AUTHOR_URL">{{ AUTHOR_NAME }}</a>.
         {{ t('footer.license') }}
       </p>
+      <p class="footer-brands">{{ t('footer.brands') }}</p>
       <button type="button" class="to-top" @click="toTop">{{ t('footer.top') }}</button>
     </div>
   </footer>
@@ -65,7 +66,7 @@ const localePath = useLocalePath();
 
 <style scoped>
 .site-footer {
-  margin-top: 4rem;
+  margin-top: 0;
   border-top: 3px solid var(--ink);
   background: var(--surface);
   padding: 2rem 0 1.5rem;
@@ -84,7 +85,6 @@ const localePath = useLocalePath();
 
 .footer-mark {
   font-size: 2rem;
-  font-style: italic;
 }
 
 .footer-about {
@@ -125,6 +125,11 @@ const localePath = useLocalePath();
   gap: 1rem;
 }
 
+.footer-brands {
+  flex-basis: 100%;
+  order: 3;
+}
+
 .to-top {
   min-height: 44px;
   padding: 0 1rem;
@@ -133,7 +138,7 @@ const localePath = useLocalePath();
   background: transparent;
   color: var(--ink);
   font:
-    600 1.05rem/1 'Barlow Condensed',
+    600 1.05rem/1 'Inter',
     sans-serif;
   cursor: pointer;
 }

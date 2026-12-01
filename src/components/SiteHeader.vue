@@ -128,7 +128,7 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
 
 .wordmark-name {
   font:
-    italic 800 clamp(2.3rem, 5vw, 3.4rem) / 0.9 'Barlow Condensed',
+    800 clamp(1.9rem, 4vw, 2.6rem) / 1 'Sora',
     sans-serif;
   letter-spacing: -0.02em;
 }
@@ -178,7 +178,7 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
   gap: 0.4rem;
   min-height: 44px;
   font:
-    600 1.25rem/1 'Barlow Condensed',
+    600 1.05rem/1 'Inter',
     sans-serif;
   text-decoration: none;
   color: var(--ink);
@@ -203,7 +203,7 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
   background: var(--recall-solid);
   color: #fff;
   font:
-    600 0.85rem/1 'Barlow',
+    600 0.85rem/1 'Inter',
     sans-serif;
 }
 
@@ -217,7 +217,7 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
   background: transparent;
   color: var(--ink);
   font:
-    600 1.1rem/1 'Barlow Condensed',
+    600 1rem/1 'Inter',
     sans-serif;
   cursor: pointer;
 }
@@ -258,7 +258,7 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
   min-height: 52px;
   border-bottom: 1px solid var(--line);
   font:
-    600 1.5rem/1 'Barlow Condensed',
+    600 1.3rem/1 'Inter',
     sans-serif;
   color: var(--ink);
   text-decoration: none;

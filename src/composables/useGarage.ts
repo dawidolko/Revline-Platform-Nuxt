@@ -41,6 +41,10 @@ export function useGarage() {
     cars.value = [...cars.value, { ...car, id }];
   }
 
+  function setService(id: string, service: string | undefined) {
+    cars.value = cars.value.map((car) => (car.id === id ? { ...car, service } : car));
+  }
+
   function removeCar(id: string) {
     cars.value = cars.value.filter((car) => car.id !== id);
   }
@@ -50,5 +54,18 @@ export function useGarage() {
     seen.value = [...new Set([...seen.value, ...ids])];
   }
 
-  return { cars, ready, matches, unseen, loaded, addCar, removeCar, markSeen, loadRecalls, eu, us };
+  return {
+    cars,
+    ready,
+    matches,
+    unseen,
+    loaded,
+    addCar,
+    setService,
+    removeCar,
+    markSeen,
+    loadRecalls,
+    eu,
+    us,
+  };
 }

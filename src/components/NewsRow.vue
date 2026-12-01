@@ -12,7 +12,7 @@ const props = defineProps<{
   item: NewsItem;
   big?: boolean;
   showDate?: boolean;
-  headingLevel?: 2 | 3;
+  headingLevel?: 2 | 3 | 4;
 }>();
 const { t, locale } = useI18n();
 const localePath = useLocalePath();
@@ -47,6 +47,7 @@ const heading = computed(() => `h${props.headingLevel ?? 3}`);
       <MakePlate
         v-for="make in item.makes.slice(0, 4)"
         :key="make"
+        :slug="make"
         :label="makeName(make)"
         :to="localePath({ name: 'makes-make', params: { make } })"
         small
@@ -59,10 +60,11 @@ const heading = computed(() => `h${props.headingLevel ?? 3}`);
 .news-row {
   display: grid;
   gap: 0.35rem;
+  align-content: start;
 }
 
 .news-title {
-  font-family: 'Barlow Condensed', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 600;
   font-size: 1.4rem;
   line-height: 1.12;

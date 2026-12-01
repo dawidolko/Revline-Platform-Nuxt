@@ -4,12 +4,12 @@
 
 ## Pages
 
-- [News](https://revline.dawidolko.pl/wiadomosci/): headlines by make and topic, each linking to the publisher
-- [Recalls](https://revline.dawidolko.pl/wycofania/): EU Safety Gate and NHTSA safety recalls
-- [Garage](https://revline.dawidolko.pl/garaz/): your cars and their recalls, stored only in the browser
-- [Calendar](https://revline.dawidolko.pl/kalendarz/): launches and premieres
-- [Makes](https://revline.dawidolko.pl/marki/): news and recalls per make
-- [Sources](https://revline.dawidolko.pl/zrodla/): every data source with its update time
+- [News](https://revline.dawidolko.pl/news/): headlines by make and topic, each linking to the publisher
+- [Recalls](https://revline.dawidolko.pl/recalls/): EU Safety Gate and NHTSA safety recalls
+- [Garage](https://revline.dawidolko.pl/garage/): your cars and their recalls, stored only in the browser
+- [Calendar](https://revline.dawidolko.pl/calendar/): launches and premieres
+- [Makes](https://revline.dawidolko.pl/makes/): news and recalls per make
+- [Sources](https://revline.dawidolko.pl/sources/): every data source with its update time
 
 ## Languages
 

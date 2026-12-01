@@ -55,7 +55,93 @@
     "mineEdit": "Choose the makes you follow",
     "moreTopic": "More: {topic}",
     "sources": "headlines from {feeds} publishers, recalls from EU Safety Gate and NHTSA",
-    "recallSources": "Safety Gate: report {eu}. NHTSA: file of {us}."
+    "recallSources": "Safety Gate: report {eu}. NHTSA: file of {us}.",
+    "cover": "The latest from the road",
+    "topics": "By topic",
+    "hero": {
+      "kicker": "Live from the sources",
+      "lede": "Headlines from many publishers in one feed, and the official EU and US recalls for the cars you own. Updated every hour, read at the publisher.",
+      "tiles": "Live figures from the latest data"
+    },
+    "stat": {
+      "news": "Headlines, last 24 hours",
+      "newsNote": "Trend over 14 days",
+      "newsSeries": "Headlines per day over 14 days: {values}.",
+      "recalls": "New recalls, last 30 days",
+      "recallsNote": "EU {eu}, NHTSA {us}",
+      "recallsSeries": "Recalls per week over 8 weeks: {values}.",
+      "feeds": "Publishers answering",
+      "feedsNote": "Feeds read at the last refresh",
+      "top": "Most recalled make, 90 days",
+      "topNote": "{n} recalls"
+    },
+    "ticker": {
+      "label": "Latest recalls",
+      "title": "Recalls",
+      "pause": "Pause the scrolling recalls"
+    },
+    "live": {
+      "title": "Now against a week ago",
+      "intro": "Counts come from the latest snapshots. Nothing here is estimated.",
+      "compare": "Today against a week ago",
+      "news": "Headlines in 24 hours",
+      "recalls": "Recalls in 7 days",
+      "now": "Latest",
+      "before": "Week before",
+      "topTitle": "Most recalled makes, 90 days",
+      "noTop": "No recalls with a known make in this period.",
+      "sourcesTitle": "Status of the sources",
+      "allSources": "All sources"
+    },
+    "byMake": {
+      "title": "News by make",
+      "intro": "The makes with the most headlines right now, with the two newest from each.",
+      "count": "no headlines | 1 headline | {n} headlines"
+    },
+    "garageTeaser": {
+      "title": "Your garage, checked against the recalls",
+      "text": "Save the cars you own and Revline lists the EU and US recalls that concern them, with the hazard and the remedy.",
+      "tick1": "No account, the garage stays in your browser",
+      "tick2": "Recalls matched by make, model and year",
+      "tick3": "A reminder for the next service",
+      "cta": "Open the garage"
+    },
+    "calendarTeaser": {
+      "title": "Launch calendar",
+      "text": "Premieres and market launches announced in the headlines, soonest first.",
+      "none": "No headline names a launch date right now.",
+      "cta": "Open the calendar"
+    },
+    "how": {
+      "title": "How it works",
+      "step1Title": "We read the sources",
+      "step1Text": "Every hour Revline reads publisher feeds, and twice a day the EU Safety Gate and NHTSA recall files.",
+      "step2Title": "You pick your cars and makes",
+      "step2Text": "Follow makes in the news feed and save your cars in the garage. Both are stored only in your browser.",
+      "step3Title": "You see what matters",
+      "step3Text": "Headlines for your makes, recalls for your cars, each with its source and the time it was read."
+    },
+    "faq": {
+      "title": "Questions",
+      "q1": "Where do the headlines come from?",
+      "a1": "From the public feeds of Polish and international motoring publishers. Revline shows the title, a short lead where the publisher allows it, and the link. You read the article at its publisher.",
+      "q2": "Are the recalls official?",
+      "a2": "Yes. They come from the EU Safety Gate (the European Commission) and from NHTSA in the United States, with a link to each notice.",
+      "q3": "Do you store my cars?",
+      "a3": "No. The garage lives in your browser's local storage. There is no account and nothing is sent to a server.",
+      "q4": "How fresh is the data?",
+      "a4": "Headlines refresh every hour and recalls twice a day. Each screen shows the time of its snapshot and labels data that is out of date.",
+      "q5": "Is the site free?",
+      "a5": "Yes, with no ads and no tracking. If it is useful you can support its upkeep."
+    },
+    "support": {
+      "title": "Keep Revline running",
+      "text": "Revline is free, open source and without ads. Sponsors pay for hosting and for the time that goes into new data sources."
+    },
+    "cta": {
+      "title": "Is your car on the list?",
+      "text": "Add it to the garage in half a minute and see every EU and NHTSA recall that matches it."
+    }
   },
   "news": {
     "title": "News",
@@ -143,7 +229,36 @@
     "liveLoading": "Asking NHTSA…",
     "liveFailed": "NHTSA did not answer. Try again in a moment.",
     "liveCount": "NHTSA lists no recalls for this model and year. | NHTSA lists 1 recall. | NHTSA lists {n} recalls.",
-    "privacy": "Your cars stay in this browser. The NHTSA check sends only the make, model and year to NHTSA."
+    "privacy": "Your cars stay in this browser. The NHTSA check sends only the make, model and year to NHTSA.",
+    "hero": {
+      "kicker": "Your garage",
+      "lede": "Save the cars you own. Revline matches them with EU Safety Gate and NHTSA recalls, reminds you of the next service and shows the headlines for your makes. Everything stays in this browser.",
+      "cta": "Add your first car",
+      "ctaMore": "Add a car",
+      "widgets": "Your garage at a glance",
+      "recallsTitle": "Recalls for your cars",
+      "recallsNone": "No recalls match your cars.",
+      "recallsCount": "no recalls | 1 recall | {n} recalls",
+      "recallsEmpty": "Add a car to see its recalls.",
+      "recallsLoading": "Checking the recall files...",
+      "serviceTitle": "Next services",
+      "serviceEmpty": "Set a service date on a car to get a reminder here.",
+      "serviceToday": "today",
+      "serviceIn": "in {n} days",
+      "serviceOverdue": "{n} days overdue",
+      "newsTitle": "News for your makes",
+      "newsEmpty": "Add a car and the latest headlines for its make appear here.",
+      "newsNone": "No headline for your makes in the last two weeks."
+    },
+    "service": "Next service",
+    "serviceHint": "Optional. A date you want to be reminded of, such as the inspection or an oil change.",
+    "serviceSet": "Service date",
+    "serviceSave": "Save date",
+    "serviceClear": "Clear date",
+    "serviceSaved": "Service date saved for {car}.",
+    "serviceCleared": "Service date cleared for {car}.",
+    "showFewer": "Show fewer",
+    "showAll": "Show all {n} recalls"
   },
   "calendar": {
     "title": "Launch calendar",
@@ -160,7 +275,11 @@
     "intro": "Pick a make to see its news and its recalls in one place.",
     "news": "no headlines | 1 headline | {n} headlines",
     "recalls": "no recalls | 1 recall | {n} recalls",
-    "source": "publishers' RSS feeds, EU Safety Gate, NHTSA"
+    "source": "publishers' RSS feeds, EU Safety Gate, NHTSA",
+    "popular": "Most active makes",
+    "popularIntro": "The makes with the most headlines and recalls in the current data.",
+    "all": "All makes",
+    "filter": "Find a make"
   },
   "make": {
     "title": "{make}: news and recalls",
@@ -205,7 +324,18 @@
     "usTerms": "NHTSA website policies",
     "refreshTitle": "How often it refreshes",
     "refresh": "A GitHub Actions job reads the RSS feeds every hour. It downloads a Safety Gate report only when a new one appears, and the NHTSA file only when NHTSA changes it. The site is rebuilt after every data change.",
-    "datasetName": "Revline motoring headlines"
+    "datasetName": "Revline motoring headlines",
+    "imagesTitle": "Image credits",
+    "imagesIntro": "Every photograph is released under CC0 (public domain dedication) and hosted on this site. Credit is not required; it is given anyway.",
+    "imageTitle": "Photo",
+    "imageAuthor": "Author",
+    "imageUse": "Used for",
+    "imageLicence": "Licence",
+    "imageSource": "Source",
+    "brandsTitle": "Brand names and logos",
+    "brandsText": "Brand names and logos belong to their owners and are used only to identify the make. Revline is not affiliated with any of them. The logo drawings come from the simple-icons collection (CC0 1.0); a make without a drawing there is shown as text only.",
+    "fontsTitle": "Fonts",
+    "fontsText": "Inter and Sora, both under the SIL Open Font License 1.1, hosted on this site."
   },
   "support": {
     "title": "Support Revline",
@@ -244,12 +374,56 @@
     "author": "Made by",
     "license": "Code under the MIT licence. The data belongs to its sources.",
     "top": "Back to top",
-    "language": "Language"
+    "language": "Language",
+    "brands": "Brand names and logos belong to their owners and are used only to identify the make. Revline is not affiliated with any of them."
   },
   "error": {
     "title": "This page does not exist",
     "other": "Something went wrong",
     "text": "The address may have changed or contain a typo. Go back to the front page or browse the recalls.",
     "home": "Front page"
+  },
+  "banner": {
+    "news": "Headlines",
+    "recalls": "Safety",
+    "makes": "Makes",
+    "make": "Make"
+  },
+  "toc": {
+    "title": "On this page"
+  },
+  "next": {
+    "title": "Next steps",
+    "news": "Headlines from many publishers, filtered to your makes.",
+    "recalls": "Official EU and US recalls with the hazard and the remedy.",
+    "garage": "Save your cars and see the recalls that concern them.",
+    "calendar": "Premieres and launches announced in the headlines.",
+    "makes": "Every make with its news and recalls.",
+    "sources": "Where every number comes from."
+  },
+  "pager": {
+    "showing": "Showing {from} to {to} of {total}",
+    "perPage": "Per page",
+    "previous": "Previous",
+    "next": "Next",
+    "goTo": "Page {n}",
+    "label": "{list}: pages"
+  },
+  "sections": {
+    "filters": "Filters",
+    "headlines": "Headlines",
+    "recalls": "Recalls",
+    "popular": "Most active",
+    "all": "All makes",
+    "news": "News",
+    "upcoming": "Upcoming",
+    "recent": "Recent",
+    "add": "Add a car",
+    "cars": "Your cars",
+    "feeds": "Publisher feeds",
+    "registries": "Recall registries",
+    "images": "Image credits",
+    "brands": "Brands and fonts",
+    "refresh": "Refresh"
   }
 }

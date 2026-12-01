@@ -36,7 +36,6 @@ const notFound = computed(() => props.error.statusCode === 404);
 
 .error-code {
   font-size: 6rem;
-  font-style: italic;
   color: var(--ink-soft);
 }
 

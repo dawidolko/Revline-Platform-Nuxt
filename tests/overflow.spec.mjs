@@ -10,15 +10,15 @@ const BASE = process.env.TEST_BASE_URL ?? 'http://localhost:3000';
 const WIDTHS = [320, 360, 390, 768, 1024, 1440];
 const PAGES = [
   '/',
-  '/wiadomosci/',
-  '/wycofania/',
-  '/garaz/',
-  '/kalendarz/',
-  '/marki/',
-  '/marki/skoda/',
-  '/zrodla/',
-  '/wsparcie/',
-  '/dostepnosc/',
+  '/news/',
+  '/recalls/',
+  '/garage/',
+  '/calendar/',
+  '/makes/',
+  '/makes/skoda/',
+  '/sources/',
+  '/support/',
+  '/accessibility/',
   '/en/',
 ];
 

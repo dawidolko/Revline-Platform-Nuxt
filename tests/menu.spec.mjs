@@ -35,7 +35,7 @@ check(
 
 await page.click('.menu-btn:not(.drawer-close)');
 await page.click('dialog.drawer a.drawer-link >> nth=1');
-await page.waitForURL('**/wycofania/');
+await page.waitForURL('**/recalls/');
 check(
   'navigation closes the menu',
   await page.evaluate(() => !document.querySelector('dialog.drawer').open),

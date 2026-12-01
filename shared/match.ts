@@ -16,6 +16,7 @@ export interface GarageCar {
   make: string;
   model: string;
   year: number;
+  service?: string;
 }
 
 export type MatchKind = 'match' | 'possible';

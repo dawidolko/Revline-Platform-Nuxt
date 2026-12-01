@@ -5,11 +5,14 @@
   snapshots, which the browser loads from /data/ when the page opens.
 -->
 <script setup lang="ts">
+import { PHOTOS } from '#shared/photos';
+
 import { MAKES } from '#shared/taxonomy';
 import type { RecallSnapshot } from '#shared/types';
 import { SITE_URL } from '~/config/site';
 
-const PAGE = 24;
+definePageMeta({ layout: 'wide' });
+
 const { t, locale } = useI18n();
 const route = useRoute();
 const { data: first } = await useFetch('/api/recalls', { key: 'recalls' });
@@ -19,7 +22,6 @@ const us = useSnapshot<RecallSnapshot>('recalls-us.json');
 const source = ref('');
 const make = ref('');
 const query = ref('');
-const limit = ref(PAGE);
 
 onMounted(() => {
   const q = route.query;
@@ -27,9 +29,10 @@ onMounted(() => {
   if (q.source === 'eu' || q.source === 'us') source.value = q.source;
 });
 
-watch([source, make, query], () => {
-  limit.value = PAGE;
-});
+const sections = computed(() => [
+  { id: 'filters', label: t('sections.filters') },
+  { id: 'recalls', label: t('sections.recalls') },
+]);
 
 const loaded = computed(() => Boolean(eu.data.value && us.data.value));
 const all = computed(() =>
@@ -67,7 +70,10 @@ const total = computed(() =>
     ? filtered.value.length
     : (first.value?.eu.total ?? 0) + (first.value?.us.total ?? 0),
 );
-const shown = computed(() => filtered.value.slice(0, limit.value));
+const pager = usePagination(total);
+const shown = computed(() => pager.slice(filtered.value));
+
+watch([source, make, query], pager.reset);
 
 useSeo(() => ({
   title: t('recalls.title'),
@@ -77,7 +83,7 @@ useSeo(() => ({
       '@type': 'Dataset',
       name: t('recalls.datasetName'),
       description: t('recalls.description'),
-      url: `${SITE_URL}${locale.value === 'en' ? '/en/recalls/' : '/wycofania/'}`,
+      url: `${SITE_URL}${locale.value === 'en' ? '/en/recalls/' : '/recalls/'}`,
       isAccessibleForFree: true,
       dateModified: first.value?.us.generatedAt,
       creator: [
@@ -110,70 +116,97 @@ useSeo(() => ({
 </script>
 
 <template>
-  <div class="page-stack">
-    <header class="page-head">
-      <h1>{{ t('recalls.title') }}</h1>
-      <p class="lede">{{ t('recalls.intro') }}</p>
-    </header>
-
-    <form class="filters panel" role="search" :aria-label="t('recalls.filters')" @submit.prevent>
-      <div class="field">
-        <label for="recall-q">{{ t('recalls.search') }}</label>
-        <input id="recall-q" v-model="query" class="input" type="search" autocomplete="off" />
-      </div>
-      <div class="field">
-        <label for="recall-source">{{ t('recalls.source') }}</label>
-        <select id="recall-source" v-model="source" class="input">
-          <option value="">{{ t('recalls.allSources') }}</option>
-          <option value="eu">EU Safety Gate</option>
-          <option value="us">NHTSA (USA)</option>
-        </select>
-      </div>
-      <div class="field">
-        <label for="recall-make">{{ t('recalls.make') }}</label>
-        <select id="recall-make" v-model="make" class="input">
-          <option value="">{{ t('news.allMakes') }}</option>
-          <option v-for="item in MAKES" :key="item.slug" :value="item.slug">{{ item.name }}</option>
-        </select>
-      </div>
-    </form>
-
-    <p class="muted">
-      {{ t('recalls.garageHint') }}
-      <NuxtLinkLocale to="garage">{{ t('recalls.garageLink') }}</NuxtLinkLocale>
-    </p>
-
-    <p class="count" role="status">{{ t('recalls.count', { shown: shown.length, total }) }}</p>
-    <p v-if="loaded && filtered.length === 0" class="empty">{{ t('recalls.empty') }}</p>
-
-    <div class="recall-grid">
-      <RecallCard
-        v-for="recall in shown"
-        :key="`${recall.source}-${recall.id}`"
-        :recall="recall"
-        :heading-level="2"
-      />
-    </div>
-
-    <p v-if="shown.length < total">
-      <button type="button" class="btn btn-signal" :disabled="!loaded" @click="limit += PAGE">
-        {{ t('recalls.more') }}
-      </button>
-    </p>
-
-    <SourceNote
-      :sources="'EU Safety Gate, NHTSA'"
-      :max-age-hours="36"
+  <div>
+    <PageBanner
+      :photo="PHOTOS.recalls.name"
+      :position="PHOTOS.recalls.position"
+      :kicker="t('banner.recalls')"
+      :title="t('recalls.title')"
+      :lede="t('recalls.intro')"
+      source="EU Safety Gate, NHTSA"
       :updated="first?.us.generatedAt"
-    >
-      {{
-        t('recalls.sourceLine', {
-          report: first?.eu.lastReport ?? '',
-          date: formatDate(first?.eu.sourceUpdated, locale),
-          us: formatDate(first?.us.sourceUpdated, locale),
-        })
-      }}
-    </SourceNote>
+    />
+    <PageShell :sections="sections">
+      <section id="filters" class="page-stack">
+        <h2 class="sr-only">{{ t('sections.filters') }}</h2>
+        <form
+          class="filters panel"
+          role="search"
+          :aria-label="t('recalls.filters')"
+          @submit.prevent
+        >
+          <div class="field">
+            <label for="recall-q">{{ t('recalls.search') }}</label>
+            <input id="recall-q" v-model="query" class="input" type="search" autocomplete="off" />
+          </div>
+          <div class="field">
+            <label for="recall-source">{{ t('recalls.source') }}</label>
+            <select id="recall-source" v-model="source" class="input">
+              <option value="">{{ t('recalls.allSources') }}</option>
+              <option value="eu">EU Safety Gate</option>
+              <option value="us">NHTSA (USA)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="recall-make">{{ t('recalls.make') }}</label>
+            <select id="recall-make" v-model="make" class="input">
+              <option value="">{{ t('news.allMakes') }}</option>
+              <option v-for="item in MAKES" :key="item.slug" :value="item.slug">
+                {{ item.name }}
+              </option>
+            </select>
+          </div>
+        </form>
+
+        <p class="muted">
+          {{ t('recalls.garageHint') }}
+          <NuxtLinkLocale to="garage">{{ t('recalls.garageLink') }}</NuxtLinkLocale>
+        </p>
+      </section>
+
+      <section id="recalls" class="page-stack">
+        <h2 class="sr-only">{{ t('sections.recalls') }}</h2>
+        <p class="count" role="status">{{ t('recalls.count', { shown: shown.length, total }) }}</p>
+        <p v-if="loaded && filtered.length === 0" class="empty">{{ t('recalls.empty') }}</p>
+
+        <div class="recall-grid">
+          <RecallCard
+            v-for="recall in shown"
+            :key="`${recall.source}-${recall.id}`"
+            :recall="recall"
+            :heading-level="3"
+          />
+        </div>
+
+        <PaginationBar
+          id="recalls-pager"
+          :label="t('pager.label', { list: t('sections.recalls') })"
+          :total="total"
+          :page="pager.page.value"
+          :size="pager.size.value"
+          :pages="pager.pages.value"
+          :from="pager.from.value"
+          :to="pager.to.value"
+          @update:page="pager.setPage"
+          @update:size="pager.setSize"
+        />
+      </section>
+
+      <SourceNote
+        :sources="'EU Safety Gate, NHTSA'"
+        :max-age-hours="36"
+        :updated="first?.us.generatedAt"
+      >
+        {{
+          t('recalls.sourceLine', {
+            report: first?.eu.lastReport ?? '',
+            date: formatDate(first?.eu.sourceUpdated, locale),
+            us: formatDate(first?.us.sourceUpdated, locale),
+          })
+        }}
+      </SourceNote>
+      <NextSteps current="recalls" />
+    </PageShell>
   </div>
 </template>
 

@@ -71,7 +71,6 @@ const paused = ref(false);
 .ticker-title {
   flex: none;
   font-size: 1.05rem;
-  font-style: italic;
 }
 
 .ticker-viewport {

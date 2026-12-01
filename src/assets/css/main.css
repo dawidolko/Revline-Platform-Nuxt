@@ -1,6 +1,7 @@
 /*
- * Revline's look: a motoring magazine set in Barlow, the typeface drawn from
- * highway signage, on asphalt and fog. Signal yellow (road marking) carries
+ * Revline's look: a motoring magazine set in Inter for text and Sora for big
+ * headings and numerals, on asphalt and fog, with photography of the road at
+ * night. Signal yellow (road marking) carries
  * the fresh-news ticker and focus; recall red is kept for recalls only, so a
  * red tag always means a safety recall. Makes appear as EU number plates.
  * Both themes are defined as custom properties on :root[data-theme].
@@ -56,7 +57,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
+  font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
   font-size: 1.0625rem;
   line-height: 1.55;
   font-variant-numeric: tabular-nums;
@@ -66,26 +67,27 @@ h1,
 h2,
 h3,
 .display {
-  font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  font-family: 'Sora', 'Arial', sans-serif;
   font-weight: 800;
-  line-height: 1;
-  letter-spacing: -0.01em;
+  line-height: 1.12;
+  letter-spacing: -0.005em;
   margin: 0;
   text-wrap: balance;
 }
 
 h1 {
-  font-size: clamp(2.5rem, 6vw, 4.25rem);
+  letter-spacing: -0.015em;
+  font-size: clamp(2rem, 5vw, 3.4rem);
 }
 
 h2 {
-  font-size: clamp(1.75rem, 3.4vw, 2.6rem);
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
 }
 
 h3 {
-  font-size: 1.5rem;
+  font-size: 1.25rem;
   font-weight: 600;
-  line-height: 1.1;
+  line-height: 1.2;
 }
 
 p {
@@ -164,7 +166,7 @@ a:hover {
   background: transparent;
   color: var(--ink);
   font:
-    600 1rem/1.2 'Barlow',
+    600 1rem/1.2 'Inter',
     sans-serif;
   text-decoration: none;
   cursor: pointer;
@@ -225,7 +227,7 @@ a:hover {
 }
 
 .time {
-  font-family: 'Barlow Condensed', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-weight: 600;
   font-size: 1.05rem;
   letter-spacing: 0.01em;
@@ -300,7 +302,7 @@ button:disabled {
 }
 
 .data-table thead th {
-  font-family: 'Barlow Condensed', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 1.1rem;
   border-bottom: 3px solid var(--ink);
 }
@@ -317,4 +319,94 @@ button:disabled {
 .status-bad {
   font-weight: 600;
   color: var(--recall);
+}
+
+.on-photo :focus-visible {
+  outline-color: #f5c518;
+}
+
+.section {
+  padding: 3.25rem 0;
+}
+
+.section-alt {
+  background: var(--surface);
+  border-block: 1px solid var(--line);
+}
+
+.section-head {
+  display: grid;
+  gap: 0.6rem;
+  margin-bottom: 1.75rem;
+  max-width: 62ch;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  box-shadow: var(--shadow);
+}
+
+.section-alt .card {
+  background: var(--bg);
+}
+
+.page-body {
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+}
+
+.js .no-js-note {
+  display: none;
+}
+
+[id] {
+  scroll-margin-top: 1.5rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(14px);
+    transition:
+      opacity 300ms ease,
+      transform 300ms ease;
+  }
+
+  .reveal.reveal-in {
+    opacity: 1;
+    transform: none;
+  }
+
+  .page-enter-active,
+  .page-leave-active {
+    transition: opacity 150ms ease;
+  }
+
+  .page-enter-from,
+  .page-leave-to {
+    opacity: 0;
+  }
+
+  .card,
+  .btn {
+    transition:
+      transform 150ms ease,
+      box-shadow 150ms ease,
+      background-color 150ms ease,
+      color 150ms ease;
+  }
+
+  .card:hover {
+    transform: translateY(-2px);
+  }
+
+  .btn:active {
+    transform: translateY(1px);
+  }
 }
