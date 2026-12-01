@@ -72,7 +72,9 @@ const paused = ref(false);
 
 .ticker-viewport {
   flex: 1;
+  min-width: 0;
   overflow: hidden;
+  contain: paint;
   mask-image: linear-gradient(90deg, transparent, #000 2%, #000 96%, transparent);
 }
 
@@ -120,6 +122,8 @@ const paused = ref(false);
 }
 
 .ticker-toggle {
+  position: relative;
+  z-index: 2;
   flex: none;
   display: grid;
   place-items: center;

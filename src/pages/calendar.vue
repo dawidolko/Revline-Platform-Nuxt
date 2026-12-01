@@ -34,14 +34,12 @@ useSeo(() => ({ title: t('calendar.title'), description: t('calendar.description
       <p v-if="data.upcoming.length === 0" class="empty">{{ t('calendar.none') }}</p>
       <ol class="cal-list">
         <li v-for="item in data.upcoming" :key="item.id" class="cal-entry">
-          <p
-            class="tile"
-            :aria-label="
+          <p class="tile">
+            <span class="sr-only">{{
               item.launchDate!.length === 10
                 ? formatDate(item.launchDate!, locale)
                 : formatMonth(item.launchDate!, locale)
-            "
-          >
+            }}</span>
             <span class="tile-month" aria-hidden="true">{{ tileMonth(item.launchDate!) }}</span>
             <span class="tile-day display" aria-hidden="true">{{
               tileDay(item.launchDate!) || '…'

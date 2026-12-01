@@ -306,6 +306,7 @@ button:disabled {
 }
 
 .table-scroll {
+  position: relative;
   overflow-x: auto;
 }
 

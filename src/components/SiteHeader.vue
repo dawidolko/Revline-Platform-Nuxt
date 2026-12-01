@@ -33,7 +33,7 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
   <header class="site-header">
     <NewsTicker />
     <div class="masthead wrap">
-      <NuxtLink :to="localePath('index')" class="wordmark" :aria-label="t('nav.home')">
+      <NuxtLink :to="localePath('index')" class="wordmark">
         <span class="wordmark-name">Revline</span>
         <span class="wordmark-tag">{{ t('app.tagline') }}</span>
       </NuxtLink>
