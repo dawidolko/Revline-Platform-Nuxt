@@ -1,0 +1,74 @@
+name: Deploy to GitHub Pages
+
+# Quality gates run first; the site is published only when all of them pass.
+# Rebuilt on every push to main, by hand, and when the data refresh workflow
+# finishes (a push made with GITHUB_TOKEN does not start other workflows).
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  NODE_VERSION: '24'
+
+jobs:
+  verify:
+    name: Verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run check:secrets
+      - run: npm audit --audit-level=high
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm run format:check
+      - run: npm test
+      - run: npm run build
+      - name: Check the output
+        run: |
+          test -f .output/public/CNAME
+          test -f .output/public/index.html
+          test -f .output/public/en/index.html
+          touch .output/public/.nojekyll
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Browser tests
+        run: |
+          npx --yes serve@14.2.4 .output/public -l 3000 &
+          npx --yes wait-on@8 http://localhost:3000/ --timeout 60000
+          npm run test:e2e
+        env:
+          TEST_BASE_URL: http://localhost:3000
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .output/public
+
+  deploy:
+    name: Deploy
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

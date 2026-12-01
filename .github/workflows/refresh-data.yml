@@ -1,0 +1,66 @@
+name: Refresh data
+
+# Runs the data jobs, commits changed snapshots to main and redeploys the
+# site. News every hour, recalls twice a day. A source that fails keeps its
+# previous snapshot; a source that changes shape fails the schema check and
+# nothing is committed.
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: Refresh snapshots
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Fetch news
+        run: npm run fetch:news
+      - name: Fetch recalls
+        if: github.event_name == 'workflow_dispatch' || github.run_number % 12 == 0
+        run: |
+          npm run fetch:eu
+          npm run fetch:us
+      - name: Validate the snapshots
+        run: npm test
+      - name: Commit
+        id: commit
+        run: |
+          if git diff --quiet -- data; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "chore(data): refresh snapshots [skip ci]"
+          git pull --rebase
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    name: Redeploy
+    needs: refresh
+    if: needs.refresh.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
