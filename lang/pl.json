@@ -311,6 +311,7 @@
     "related": "Inne marki, o których się teraz pisze"
   },
   "sources": {
+    "tableLabel": "Tabela: {name}",
     "title": "Źródła danych",
     "description": "Skąd Revline bierze nagłówki i wycofania, co pokazuje z każdego źródła i na jakich zasadach.",
     "intro": "Revline zbiera dane z publicznych kanałów RSS wydawców i z dwóch urzędowych rejestrów wycofań. Każde źródło sprawdziliśmy pod kątem jego warunków.",

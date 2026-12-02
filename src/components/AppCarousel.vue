@@ -67,7 +67,7 @@ onBeforeUnmount(() => {
 <template>
   <div
     class="carousel"
-    role="region"
+    role="group"
     aria-roledescription="carousel"
     :aria-label="label"
     :style="width ? { '--card-width': width } : undefined"

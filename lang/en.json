@@ -311,6 +311,7 @@
     "related": "Other makes in the news now"
   },
   "sources": {
+    "tableLabel": "Table: {name}",
     "title": "Data sources",
     "description": "Where Revline gets its headlines and recalls, what it shows from each source, and on what terms.",
     "intro": "Revline reads the public RSS feeds of publishers and two official recall registries. Each source was checked against its own terms.",

@@ -147,6 +147,8 @@ const paused = ref(false);
 }
 
 .rticker-toggle {
+  position: relative;
+  z-index: 1;
   flex: none;
   display: grid;
   place-items: center;

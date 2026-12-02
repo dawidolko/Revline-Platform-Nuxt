@@ -74,7 +74,12 @@ useSeo(() => ({
           <p>{{ t('sources.policy') }}</p>
           <p>{{ t('sources.policyLead') }}</p>
         </div>
-        <div class="table-scroll" tabindex="0" role="region" :aria-label="t('sources.feeds')">
+        <div
+          class="table-scroll"
+          tabindex="0"
+          role="region"
+          :aria-label="t('sources.tableLabel', { name: t('sources.feeds') })"
+        >
           <table class="data-table">
             <caption class="sr-only">
               {{
@@ -173,7 +178,12 @@ useSeo(() => ({
       <section id="images" aria-labelledby="src-images" class="page-stack">
         <h2 id="src-images">{{ t('sources.imagesTitle') }}</h2>
         <p class="prose">{{ t('sources.imagesIntro') }}</p>
-        <div class="table-scroll" tabindex="0" role="region" :aria-label="t('sources.imagesTitle')">
+        <div
+          class="table-scroll"
+          tabindex="0"
+          role="region"
+          :aria-label="t('sources.tableLabel', { name: t('sources.imagesTitle') })"
+        >
           <table class="data-table">
             <caption class="sr-only">
               {{

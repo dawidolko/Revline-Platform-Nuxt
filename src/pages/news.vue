@@ -91,13 +91,14 @@ const days = computed(() => {
   for (const item of shown.value) {
     const day = dayKey(item.published);
     const last = groups[groups.length - 1];
-    if (last && last.day === day && last.lang === item.lang) last.items.push(item);
+    const lang = readerOrder.value ? item.lang : 'all';
+    if (last && last.day === day && last.lang === lang) last.items.push(item);
     else
       groups.push({
-        key: `${item.lang}-${day}`,
+        key: `${lang}-${day}`,
         day,
-        lang: item.lang,
-        other: readerOrder.value && item.lang !== 'pl' && (!last || last.lang === 'pl'),
+        lang,
+        other: readerOrder.value && lang !== 'pl' && (!last || last.lang === 'pl'),
         items: [item],
       });
   }
