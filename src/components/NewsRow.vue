@@ -21,7 +21,21 @@ const heading = computed(() => `h${props.headingLevel ?? 3}`);
 </script>
 
 <template>
-  <article class="news-row" :class="{ 'news-big': big }">
+  <article class="news-row" :class="{ 'news-big': big, 'news-other': otherLang }">
+    <p class="news-meta">
+      <span class="news-source">{{ feedName(item.source) }}</span>
+      <time :datetime="item.published" class="news-time">
+        <template v-if="showDate">{{ formatShortDate(item.published, locale) }}, </template
+        >{{ formatTime(item.published, locale) }}
+      </time>
+      <span v-if="otherLang" class="lang-badge"
+        >{{ item.lang.toUpperCase()
+        }}<span class="sr-only">, {{ t(`lang.${item.lang}`) }}</span></span
+      >
+      <span v-if="item.topics.includes('recall')" class="news-recall">{{
+        t('topics.recall')
+      }}</span>
+    </p>
     <component :is="heading" class="news-title" :lang="otherLang">
       <a
         rel="noopener noreferrer"
@@ -31,17 +45,6 @@ const heading = computed(() => `h${props.headingLevel ?? 3}`);
       >
     </component>
     <p v-if="item.lead" class="news-lead" :lang="otherLang">{{ item.lead }}</p>
-    <p class="news-meta">
-      <span class="news-source">{{ feedName(item.source) }}</span>
-      <time :datetime="item.published" class="time">
-        <template v-if="showDate">{{ formatShortDate(item.published, locale) }}, </template
-        >{{ formatTime(item.published, locale) }}
-      </time>
-      <span v-if="otherLang" class="news-lang">{{ t(`lang.${item.lang}`) }}</span>
-      <span v-if="item.topics.includes('recall')" class="news-recall">{{
-        t('topics.recall')
-      }}</span>
-    </p>
     <p v-if="item.makes.length" class="news-makes">
       <span class="sr-only">{{ t('news.makes') }}:</span>
       <MakePlate
@@ -59,34 +62,43 @@ const heading = computed(() => `h${props.headingLevel ?? 3}`);
 <style scoped>
 .news-row {
   display: grid;
-  gap: 0.35rem;
+  gap: 0.4rem;
   align-content: start;
 }
 
 .news-title {
   font-family: 'Inter', sans-serif;
-  font-weight: 600;
-  font-size: 1.4rem;
-  line-height: 1.12;
+  font-weight: 700;
+  font-size: 1.2rem;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  overflow-wrap: anywhere;
 }
 
 .news-title a {
   text-decoration: none;
+  background-image: linear-gradient(var(--signal), var(--signal));
+  background-size: 0% 3px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 200ms ease;
 }
 
-.news-title a:hover {
-  text-decoration: underline;
+.news-title a:hover,
+.news-title a:focus-visible {
+  background-size: 100% 3px;
 }
 
 .news-big .news-title {
+  font-family: 'Sora', sans-serif;
   font-weight: 800;
-  font-size: clamp(2.2rem, 5.2vw, 4rem);
-  line-height: 0.98;
-  letter-spacing: -0.015em;
+  font-size: clamp(1.9rem, 4.2vw, 3.1rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
 }
 
 .news-big .news-lead {
-  font-size: 1.2rem;
+  font-size: 1.15rem;
   max-width: 60ch;
 }
 
@@ -98,22 +110,19 @@ const heading = computed(() => `h${props.headingLevel ?? 3}`);
 .news-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.25rem 0.9rem;
-  align-items: baseline;
-  font-size: 0.95rem;
+  gap: 0.25rem 0.75rem;
+  align-items: center;
+  font-size: 0.88rem;
   color: var(--ink-soft);
 }
 
 .news-source {
-  font-weight: 600;
+  font-weight: 700;
   color: var(--ink);
 }
 
-.news-lang {
-  border: 1px solid var(--ink-soft);
-  border-radius: 3px;
-  padding: 0 0.3rem;
-  font-size: 0.8rem;
+.news-time {
+  font-variant-numeric: tabular-nums;
 }
 
 .news-recall {
@@ -125,6 +134,6 @@ const heading = computed(() => `h${props.headingLevel ?? 3}`);
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem;
-  margin-top: 0.15rem;
+  margin-top: 0.2rem;
 }
 </style>

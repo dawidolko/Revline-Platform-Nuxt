@@ -18,7 +18,10 @@ definePageMeta({ layout: 'wide' });
 
 const { t, locale } = useI18n();
 const localePath = useLocalePath();
-const { data } = await useFetch('/api/home', { key: 'home' });
+const { data } = await useFetch('/api/home', {
+  key: `home-${locale.value}`,
+  query: { lang: locale.value },
+});
 const { state: followed } = useStoredState<string[]>('revline.makes', () => []);
 
 useSeo(() => ({
@@ -100,10 +103,11 @@ const topicLists = computed(() =>
           <ol class="recall-list">
             <li v-for="recall in data.recalls" :key="recall.id">
               <p class="recall-mini-meta">
-                <span>{{ recall.source === 'eu' ? 'EU Safety Gate' : 'NHTSA' }}</span>
-                <time class="time" :datetime="recall.date">{{
-                  formatShortDate(recall.date, locale)
-                }}</time>
+                <span>{{ recall.source === 'eu' ? 'EU Safety Gate' : 'NHTSA (USA)' }}</span>
+                <time :datetime="recall.date">{{ formatShortDate(recall.date, locale) }}</time>
+                <span v-if="recallText(recall, locale).lang !== locale" class="lang-badge"
+                  >EN<span class="sr-only">, {{ t('lang.en') }}</span></span
+                >
               </p>
               <h4 class="recall-mini-title">
                 <a
@@ -171,6 +175,10 @@ const topicLists = computed(() =>
             :href="safeHref(item.url, '#', { allowHttp: true })"
             :lang="item.lang !== locale ? item.lang : undefined"
             >{{ item.title }}</a
+          >
+          <span v-if="item.lang !== locale" class="lang-badge"
+            >{{ item.lang.toUpperCase()
+            }}<span class="sr-only">, {{ t(`lang.${item.lang}`) }}</span></span
           >
         </li>
       </ul>
@@ -481,18 +489,23 @@ const topicLists = computed(() =>
 
 .cover-news {
   display: grid;
-  gap: 2rem;
+  gap: 1.25rem;
   align-content: start;
 }
 
 .cover-lead {
-  padding-bottom: 1.75rem;
-  border-bottom: 6px solid var(--ink);
+  padding: 1.5rem 0 1.5rem 1.5rem;
+  border-left: 6px solid var(--signal);
 }
 
 .cover-stories {
   display: grid;
-  gap: 1.5rem 2rem;
+  gap: 0 2rem;
+}
+
+.cover-stories > * {
+  padding: 1.1rem 0;
+  border-top: 1px solid var(--line);
 }
 
 @media (min-width: 600px) {
@@ -506,6 +519,7 @@ const topicLists = computed(() =>
   padding: 1.25rem;
   background: var(--recall-wash);
   border-top: 6px solid var(--recall-solid);
+  border-radius: 0 0 12px 12px;
 }
 
 .recalls-heading {
@@ -518,29 +532,35 @@ const topicLists = computed(() =>
 
 .recall-list {
   display: grid;
-  gap: 1.1rem;
-  margin: 1.25rem 0;
+  gap: 0.6rem;
+  margin: 1rem 0 1.25rem;
   padding: 0;
   list-style: none;
 }
 
 .recall-list li {
   display: grid;
-  gap: 0.2rem;
-  padding-bottom: 1rem;
-  border-bottom: 1px solid var(--line);
+  gap: 0.3rem;
+  padding: 0.8rem 0.9rem;
+  background: var(--surface);
+  border-radius: 8px;
+  box-shadow: var(--shadow-card);
 }
 
 .recall-mini-meta {
   display: flex;
-  gap: 0.75rem;
-  font-size: 0.9rem;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.85rem;
   font-weight: 600;
   color: var(--recall);
 }
 
 .recall-mini-title {
-  font-size: 1.1rem;
+  font:
+    800 1.02rem/1.25 'Sora',
+    sans-serif;
+  overflow-wrap: anywhere;
 }
 
 .recall-mini-title a {
@@ -552,7 +572,12 @@ const topicLists = computed(() =>
 }
 
 .recall-mini-text {
-  font-size: 0.95rem;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
 }
 
 .more-link {

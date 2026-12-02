@@ -1,6 +1,7 @@
 <!--
-  The footer: what Revline is and is not, links to the sources, the support
-  page and the accessibility statement, the support links and the author.
+  The footer on the same asphalt as the masthead, under a lane marking: what
+  Revline is and is not, the main sections, the pages about the service, the
+  support links, the author, the brand notice and a back-to-top button.
 -->
 <script setup lang="ts">
 import { AUTHOR_NAME, AUTHOR_URL, REPO_URL } from '~/config/site';
@@ -17,135 +18,224 @@ function toTop() {
   document.getElementById('main')?.focus({ preventScroll: true });
 }
 const localePath = useLocalePath();
+const sections = ['news', 'recalls', 'garage', 'calendar', 'makes'] as const;
 </script>
 
 <template>
   <footer class="site-footer">
+    <div class="lane" aria-hidden="true" />
     <div class="wrap footer-grid">
-      <div>
-        <p class="footer-mark display">Revline</p>
-        <p class="muted footer-about">{{ t('footer.about') }}</p>
+      <div class="footer-brand">
+        <p class="footer-mark">
+          <span class="footer-logo" aria-hidden="true"><AppIcon name="road" :size="20" /></span>
+          Revline
+        </p>
+        <p class="footer-about">{{ t('footer.about') }}</p>
       </div>
-      <nav :aria-label="t('footer.navLabel')">
-        <ul class="footer-list">
-          <li>
-            <NuxtLink :to="localePath('sources')">{{ t('nav.sources') }}</NuxtLink>
-          </li>
-          <li>
-            <NuxtLink :to="localePath('support')">{{ t('nav.support') }}</NuxtLink>
-          </li>
-          <li>
-            <NuxtLink :to="localePath('accessibility')">{{ t('nav.accessibility') }}</NuxtLink>
-          </li>
-          <li>
-            <NuxtLink :to="switchLocalePath(other)" :hreflang="other" :lang="other">{{
-              other === 'en' ? 'English' : 'Polski'
-            }}</NuxtLink>
-          </li>
-          <li>
-            <a :href="REPO_URL" rel="noopener noreferrer">{{ t('footer.code') }}</a>
-          </li>
-        </ul>
+      <nav :aria-label="t('footer.navLabel')" class="footer-nav">
+        <div>
+          <p class="footer-heading">{{ t('footer.explore') }}</p>
+          <ul class="footer-list">
+            <li v-for="key in sections" :key="key">
+              <NuxtLink :to="localePath(key)">{{ t(`nav.${key}`) }}</NuxtLink>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">{{ t('footer.info') }}</p>
+          <ul class="footer-list">
+            <li>
+              <NuxtLink :to="localePath('sources')">{{ t('nav.sources') }}</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink :to="localePath('accessibility')">{{ t('nav.accessibility') }}</NuxtLink>
+            </li>
+            <li>
+              <NuxtLink :to="switchLocalePath(other)" :hreflang="other" :lang="other">{{
+                other === 'en' ? 'English' : 'Polski'
+              }}</NuxtLink>
+            </li>
+            <li>
+              <a :href="REPO_URL" rel="noopener noreferrer">{{ t('footer.code') }}</a>
+            </li>
+          </ul>
+        </div>
       </nav>
-      <div>
+      <div class="footer-support">
         <p class="footer-heading">{{ t('footer.support') }}</p>
-        <SupportLinks />
+        <p class="footer-support-text">{{ t('support.free') }}</p>
+        <SupportLinks buttons />
+        <NuxtLink :to="localePath('support')" class="footer-more">{{ t('nav.support') }}</NuxtLink>
       </div>
     </div>
-    <div class="wrap footer-bottom muted">
+    <div class="wrap footer-bottom">
       <p>
         {{ t('footer.author') }}
         <a rel="noopener noreferrer" :href="AUTHOR_URL">{{ AUTHOR_NAME }}</a>.
         {{ t('footer.license') }}
       </p>
+      <button type="button" class="to-top" @click="toTop">
+        <span class="to-top-icon" aria-hidden="true"><AppIcon name="arrow" :size="18" /></span>
+        {{ t('footer.top') }}
+      </button>
       <p class="footer-brands">{{ t('footer.brands') }}</p>
-      <button type="button" class="to-top" @click="toTop">{{ t('footer.top') }}</button>
     </div>
   </footer>
 </template>
 
 <style scoped>
 .site-footer {
-  margin-top: 0;
-  border-top: 3px solid var(--ink);
-  background: var(--surface);
-  padding: 2rem 0 1.5rem;
+  background: var(--asphalt);
+  color: var(--on-asphalt);
+  padding-bottom: 1.5rem;
+}
+
+.site-footer :focus-visible {
+  outline-color: var(--signal);
+}
+
+.lane {
+  height: 4px;
+  margin-bottom: 3rem;
+  background: repeating-linear-gradient(90deg, var(--signal) 0 28px, transparent 28px 46px);
 }
 
 .footer-grid {
   display: grid;
-  gap: 2rem;
+  gap: 2.25rem;
 }
 
 @media (min-width: 820px) {
   .footer-grid {
-    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-columns: 1.4fr 1.6fr 1.2fr;
+    gap: 3rem;
   }
 }
 
 .footer-mark {
-  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font:
+    800 1.6rem/1 'Sora',
+    sans-serif;
+  letter-spacing: -0.03em;
 }
 
-.footer-about {
-  max-width: 52ch;
-  margin-top: 0.5rem;
+.footer-logo {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: var(--signal);
+  color: var(--signal-ink);
+}
+
+.footer-about,
+.footer-support-text {
+  max-width: 46ch;
+  margin-top: 0.9rem;
+  color: var(--on-asphalt-soft);
+  font-size: 0.95rem;
+}
+
+.footer-support-text {
+  margin: 0 0 1rem;
+}
+
+.footer-nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
 }
 
 .footer-heading {
-  font-weight: 600;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.6rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--on-asphalt);
 }
 
 .footer-list {
   display: grid;
-  gap: 0.25rem;
+  gap: 0.1rem;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .footer-list a,
-.site-footer :deep(.support-links a) {
+.footer-more,
+.footer-bottom a {
+  color: var(--on-asphalt-soft);
+}
+
+.footer-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  text-decoration: none;
+}
+
+.footer-list a:hover,
+.footer-more:hover,
+.footer-bottom a:hover {
+  color: var(--signal);
+}
+
+.footer-more {
   display: inline-block;
+  margin-top: 0.75rem;
   padding: 0.3rem 0;
 }
 
-.footer-bottom {
-  margin-top: 2rem;
-  padding-top: 1rem;
-  border-top: 1px solid var(--line);
-  font-size: 0.9rem;
+.site-footer :deep(.btn-signal:hover) {
+  background: var(--on-asphalt);
+  border-color: var(--on-asphalt);
+  color: var(--asphalt);
 }
+
 .footer-bottom {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.75rem 1rem;
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--asphalt-2);
+  color: var(--on-asphalt-soft);
+  font-size: 0.88rem;
 }
 
 .footer-brands {
   flex-basis: 100%;
-  order: 3;
 }
 
 .to-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   min-height: 44px;
   padding: 0 1rem;
-  border: 2px solid var(--ink);
-  border-radius: 3px;
+  border: 1.5px solid var(--on-asphalt-soft);
+  border-radius: 9px;
   background: transparent;
-  color: var(--ink);
+  color: var(--on-asphalt);
   font:
-    600 1.05rem/1 'Inter',
+    600 0.95rem/1 'Inter',
     sans-serif;
   cursor: pointer;
 }
 
+.to-top-icon {
+  display: inline-grid;
+  transform: rotate(-90deg);
+}
+
 .to-top:hover {
-  background: var(--signal);
-  color: var(--signal-ink);
-  border-color: var(--signal-ink);
+  border-color: var(--signal);
+  color: var(--signal);
 }
 </style>

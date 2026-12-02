@@ -155,11 +155,40 @@ useHead({
 }
 
 .hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.3rem 0.8rem 0.3rem 0.65rem;
+  border: 1px solid rgb(245 197 24 / 55%);
+  border-radius: 999px;
+  background: rgb(13 15 18 / 55%);
   font-size: 0.9rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: #f5c518;
+}
+
+.hero-kicker::before {
+  content: '';
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: #f5c518;
+  box-shadow: 0 0 0 0 rgb(245 197 24 / 60%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-kicker::before {
+    animation: live 2.4s ease-out infinite;
+  }
+}
+
+@keyframes live {
+  70% {
+    box-shadow: 0 0 0 7px rgb(245 197 24 / 0%);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgb(245 197 24 / 0%);
+  }
 }
 
 .hero-title {

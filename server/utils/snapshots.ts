@@ -7,6 +7,7 @@
 import news from '../../data/news.json';
 import recallsEu from '../../data/recalls-eu.json';
 import recallsUs from '../../data/recalls-us.json';
+import { newsFirst } from '#shared/order';
 import type { NewsItem, NewsSnapshot, Recall, RecallSnapshot } from '#shared/types';
 
 export const NEWS = news as NewsSnapshot;
@@ -29,6 +30,12 @@ export function recallMeta(snapshot: RecallSnapshot) {
   };
 }
 
-export function byTopic(topic: NewsItem['topics'][number], limit: number): NewsItem[] {
-  return NEWS.items.filter((item) => item.topics.includes(topic)).slice(0, limit);
+export function byTopic(
+  topic: NewsItem['topics'][number],
+  limit: number,
+  lang: string,
+): NewsItem[] {
+  return newsFirst(NEWS.items, lang)
+    .filter((item) => item.topics.includes(topic))
+    .slice(0, limit);
 }

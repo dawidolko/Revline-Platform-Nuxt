@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0 (2026-12-02)
+
+- The Polish version is Polish: Polish headlines and recalls with a Polish text come first by default (a "Kolejność" switch restores newest first), English-only items keep their original text with an EN badge and `lang="en"`, and the recall registries' risk levels, notifying countries and NHTSA components are shown from a Polish dictionary.
+- Six more Polish publishers: Autokult, Onet Moto, Spider's Web Autoblog, Elektromobilni.pl, Motocaina and Francuskie.pl (headline and link only). Polish headlines in the snapshot went from about 100 to over 220.
+- A new look across every page: an asphalt masthead and footer under a lane marking, a PL/EN switch, live figures in every page banner, sliders for news topics, makes and recall makes, recall cards laid out as service bulletins, styled form controls and a route list of next steps.
+- New banners and content for the support and accessibility pages.
+
 ## 1.0.0 (2026-12-02)
 
 - A new front page: a road-photography hero with live figures and sparklines, a recall ticker, a live panel (today against a week ago, most recalled makes, status of the sources), news by make, garage and launch calendar teasers, how it works, FAQ, a support card and a closing call to action.

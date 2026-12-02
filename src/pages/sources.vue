@@ -13,11 +13,18 @@ import credits from '../../public/credits.json';
 
 definePageMeta({ layout: 'wide' });
 
-const { t, locale } = useI18n();
+const { t, te, locale } = useI18n();
 const { data } = await useFetch('/api/sources', { key: 'sources' });
 const status = computed(() =>
   Object.fromEntries((data.value?.feeds ?? []).map((feed) => [feed.id, feed])),
 );
+
+const facts = computed(() => [
+  { label: t('facts.publishers'), value: FEEDS.length },
+  { label: t('facts.polish'), value: FEEDS.filter((feed) => feed.lang === 'pl').length },
+  { label: t('facts.registries'), value: 2 },
+  { label: t('facts.photos'), value: credits.images.length },
+]);
 
 const sections = computed(() => [
   { id: 'feeds', label: t('sections.feeds') },
@@ -53,6 +60,7 @@ useSeo(() => ({
 <template>
   <div v-if="data">
     <PageBanner
+      :figures="facts"
       :photo="PHOTOS.sources.name"
       :position="PHOTOS.sources.position"
       :kicker="t('nav.sources')"
@@ -183,10 +191,21 @@ useSeo(() => ({
             <tbody>
               <tr v-for="image in credits.images" :key="image.file">
                 <th scope="row">
-                  <a rel="noopener noreferrer" :href="image.source">{{ image.title }}</a>
+                  <a
+                    rel="noopener noreferrer"
+                    :href="image.source"
+                    :lang="locale === 'en' ? undefined : 'en'"
+                    >{{ image.title }}</a
+                  >
                 </th>
                 <td>{{ image.author }}</td>
-                <td>{{ image.use }}</td>
+                <td>
+                  {{
+                    te(`sources.use.${termKey(image.use)}`)
+                      ? t(`sources.use.${termKey(image.use)}`)
+                      : image.use
+                  }}
+                </td>
                 <td>
                   <a rel="noopener noreferrer" :href="image.licenceUrl">{{ image.licence }}</a>
                 </td>

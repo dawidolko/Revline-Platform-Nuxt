@@ -91,11 +91,12 @@
       "topTitle": "Most recalled makes, 90 days",
       "noTop": "No recalls with a known make in this period.",
       "sourcesTitle": "Status of the sources",
-      "allSources": "All sources"
+      "allSources": "All sources",
+      "feedsOk": "{ok} of {total} publishers answered"
     },
     "byMake": {
       "title": "News by make",
-      "intro": "The makes with the most headlines right now, with the two newest from each.",
+      "intro": "The makes the publishers write about most right now, with the two newest headlines each.",
       "count": "no headlines | 1 headline | {n} headlines"
     },
     "garageTeaser": {
@@ -164,7 +165,15 @@
     "empty": "No headline matches these filters. Remove one of them or pick another topic.",
     "more": "Show more",
     "sourceLine": "RSS feeds of {feeds} publishers",
-    "whichSources": "Which publishers, and on what terms"
+    "whichSources": "Which publishers, and on what terms",
+    "order": "Order",
+    "orderReader": "Polish first",
+    "orderNewest": "Newest first",
+    "englishTitle": "Articles in English.",
+    "englishText": "Headlines stay as published and the articles open at the publishers.",
+    "topicsTitle": "Topics now",
+    "topicsIntro": "How many headlines each topic has and what is newest. A card turns on the topic filter.",
+    "topicShow": "Show: {topic}"
   },
   "recall": {
     "tag": "Recall",
@@ -178,9 +187,11 @@
     "noRemedy": "The registry gives no remedy. Read the notice on the official page.",
     "officialEu": "Notice on Safety Gate",
     "officialUs": "Notice on NHTSA",
-    "englishOnly": "Description available in English only.",
+    "englishOnly": "Description in English only: the registry publishes no other language.",
     "doNotDrive": "NHTSA advises not to drive this vehicle until it is repaired.",
-    "parkOutside": "NHTSA advises parking outside, away from buildings."
+    "parkOutside": "NHTSA advises parking outside, away from buildings.",
+    "usRegistry": "NHTSA (USA)",
+    "components": "Components"
   },
   "recalls": {
     "title": "Car recalls",
@@ -197,7 +208,12 @@
     "empty": "No recall matches these filters. Change the make or remove the search word.",
     "more": "Show more",
     "datasetName": "Vehicle recalls: EU Safety Gate and NHTSA",
-    "sourceLine": "Safety Gate: report {report} of {date}. NHTSA: file of {us}."
+    "sourceLine": "Safety Gate: report {report} of {date}. NHTSA: file of {us}.",
+    "orderReader": "Polish texts first",
+    "englishTitle": "NHTSA recalls (USA).",
+    "englishText": "The US registry publishes its texts in English only.",
+    "topMakes": "Makes with the most recalls",
+    "topMakesIntro": "Counted in the data from both registries. Each card leads to the make page with its recalls."
   },
   "garage": {
     "title": "Garage",
@@ -291,7 +307,8 @@
     "noRecalls": "No recalls for this make in the data from the last two years.",
     "allNews": "All news about this make",
     "allRecalls": "All recalls for this make",
-    "source": "publishers' RSS feeds, EU Safety Gate, NHTSA"
+    "source": "publishers' RSS feeds, EU Safety Gate, NHTSA",
+    "related": "Other makes in the news now"
   },
   "sources": {
     "title": "Data sources",
@@ -335,7 +352,20 @@
     "brandsTitle": "Brand names and logos",
     "brandsText": "Brand names and logos belong to their owners and are used only to identify the make. Revline is not affiliated with any of them. The logo drawings come from the simple-icons collection (CC0 1.0); a make without a drawing there is shown as text only.",
     "fontsTitle": "Fonts",
-    "fontsText": "Inter and Sora, both under the SIL Open Font License 1.1, hosted on this site."
+    "fontsText": "Inter and Sora, both under the SIL Open Font License 1.1, hosted on this site.",
+    "use": {
+      "front_page_hero": "Front page hero",
+      "garage_teaser": "Garage teaser",
+      "launch_calendar_teaser": "Launch calendar teaser",
+      "closing_call_to_action": "Closing call to action",
+      "make_pages_and_photo_strips": "Make pages and photo strips",
+      "recalls_page_header": "Recalls page header",
+      "news_page_header": "News page header",
+      "makes_page_header": "Makes page header",
+      "garage_page_hero": "Garage page hero",
+      "launch_calendar_header": "Launch calendar header",
+      "sources_page_header": "Sources page header"
+    }
   },
   "support": {
     "title": "Support Revline",
@@ -344,7 +374,24 @@
     "what": "Support buys the time to maintain the data jobs, add new sources and build more of the garage.",
     "free": "Everything on the site works without support and without an account.",
     "sponsors": "Support on GitHub Sponsors",
-    "patronite": "Support on Patronite"
+    "patronite": "Support on Patronite",
+    "figAds": "Ads",
+    "figTrackers": "Tracking scripts",
+    "figFeeds": "Sources in one place",
+    "figPrice": "Price for readers",
+    "figPriceValue": "€0",
+    "whatTitle": "What support pays for",
+    "use1Title": "Working sources",
+    "use1Text": "Feeds change their addresses and format. Someone has to notice and fix that before half the headlines disappear.",
+    "use2Title": "New Polish publishers",
+    "use2Text": "Every new source means reading the publisher terms and robots.txt and testing the parser.",
+    "use3Title": "Garage and recalls",
+    "use3Text": "Better matching of models and model years to recalls from both registries.",
+    "giveTitle": "Support",
+    "otherTitle": "Help without money",
+    "bug": "Report a bug or an accessibility problem",
+    "suggest": "Suggest a Polish motoring publisher",
+    "star": "Star the project on GitHub"
   },
   "a11y": {
     "title": "Accessibility",
@@ -375,7 +422,9 @@
     "license": "Code under the MIT licence. The data belongs to its sources.",
     "top": "Back to top",
     "language": "Language",
-    "brands": "Brand names and logos belong to their owners and are used only to identify the make. Revline is not affiliated with any of them."
+    "brands": "Brand names and logos belong to their owners and are used only to identify the make. Revline is not affiliated with any of them.",
+    "explore": "Explore",
+    "info": "About the service"
   },
   "error": {
     "title": "This page does not exist",
@@ -390,7 +439,8 @@
     "make": "Make"
   },
   "toc": {
-    "title": "On this page"
+    "title": "On this page",
+    "facts": "In the data"
   },
   "next": {
     "title": "Next steps",
@@ -425,5 +475,85 @@
     "images": "Image credits",
     "brands": "Brands and fonts",
     "refresh": "Refresh"
+  },
+  "terms": {
+    "level": {
+      "serious_risk": "Serious risk",
+      "high_risk": "High risk",
+      "medium_risk": "Medium risk",
+      "low_risk": "Low risk",
+      "other_risk_levels": "Other risk level"
+    },
+    "country": {
+      "united_kingdom_in_respect_of_northern_ireland": "United Kingdom (Northern Ireland)"
+    },
+    "component": {
+      "electrical_system": "Electrical System",
+      "back_over_prevention": "Back Over Prevention",
+      "air_bags": "Air Bags",
+      "power_train": "Power Train",
+      "exterior_lighting": "Exterior Lighting",
+      "structure": "Structure",
+      "seat_belts": "Seat Belts",
+      "service_brakes_hydraulic": "Service Brakes, Hydraulic",
+      "seats": "Seats",
+      "engine_and_engine_cooling": "Engine and Engine Cooling",
+      "equipment": "Equipment",
+      "visibility": "Visibility",
+      "suspension": "Suspension",
+      "steering": "Steering",
+      "fuel_system_gasoline": "Fuel System, Gasoline",
+      "tires": "Tires",
+      "electronic_stability_control_esc": "Electronic Stability Control (ESC)",
+      "wheels": "Wheels",
+      "forward_collision_avoidance": "Forward Collision Avoidance",
+      "latches_locks_linkages": "Latches/Locks/Linkages",
+      "engine": "Engine",
+      "parking_brake": "Parking Brake",
+      "equipment_adaptive_mobility": "Equipment Adaptive/Mobility",
+      "fuel_system_diesel": "Fuel System, Diesel",
+      "trailer_hitches": "Trailer Hitches",
+      "service_brakes": "Service Brakes",
+      "child_seat": "Child Seat",
+      "interior_lighting": "Interior Lighting",
+      "service_brakes_air": "Service Brakes, Air",
+      "lane_departure": "Lane Departure",
+      "service_brakes_electric": "Service Brakes, Electric",
+      "hybrid_propulsion_system": "Hybrid Propulsion System",
+      "fuel_system_other": "Fuel System, Other",
+      "communication": "Communication",
+      "traction_control_system": "Traction Control System",
+      "electric_propulsion_system": "Electric Propulsion System",
+      "vehicle_speed_control": "Vehicle Speed Control",
+      "unknown_or_other": "Unknown Or Other",
+      "tires_tread_ply": "Tires:tread/Ply",
+      "adaptive_cruise_control": "Adaptive Cruise Control",
+      "automatic_emergency_braking": "Automatic Emergency Braking"
+    }
+  },
+  "facts": {
+    "headlines": "Headlines, 14 days",
+    "polish": "Of which in Polish",
+    "feeds": "Feeds read",
+    "eu": "Safety Gate alerts",
+    "us": "NHTSA campaigns",
+    "report": "Latest EU report",
+    "makes": "Makes",
+    "withNews": "Makes with headlines",
+    "news": "Headlines",
+    "recalls": "Recalls",
+    "upcoming": "Announced dates",
+    "recent": "Recent launches",
+    "publishers": "Publishers",
+    "registries": "Recall registries",
+    "photos": "CC0 photos",
+    "cars": "Cars in the garage",
+    "updated": "Updated"
+  },
+  "carousel": {
+    "pause": "Pause automatic scrolling",
+    "previous": "Previous",
+    "next": "Next",
+    "hint": "{label}: scroll with the left and right arrow keys"
   }
 }

@@ -2,7 +2,7 @@
  * The numbers behind the front page widgets, computed from the committed
  * snapshots and nothing else: counts of headlines and recalls in rolling
  * windows that end at the snapshot time, the series drawn as sparklines, the
- * makes with the most recalls and the makes with the most headlines. Pure
+ * makes with the most recalls and the makes with the most headlines (ten, for the slider). Pure
  * functions, so the unit tests can run them on small fixtures.
  */
 
@@ -86,7 +86,7 @@ export function computeHomeStats(
   }
   const topNewsMakes = [...newsByMake]
     .sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]))
-    .slice(0, 6)
+    .slice(0, 10)
     .map(([slug, items]) => ({ slug, count: items.length, items: items.slice(0, 2) }));
 
   const in30 = recalls.filter((r) => recallTime(r) > end - 30 * DAY && recallTime(r) <= end);

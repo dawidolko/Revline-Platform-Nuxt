@@ -4,6 +4,7 @@
 -->
 <script setup lang="ts">
 import { photoFor } from '#shared/photos';
+import { newsFirst, recallsFirst } from '#shared/order';
 import type { NewsSnapshot, RecallSnapshot } from '#shared/types';
 
 import { SITE_URL } from '~/config/site';
@@ -15,7 +16,8 @@ const route = useRoute();
 const localePath = useLocalePath();
 const slug = computed(() => String(route.params.make ?? ''));
 const { data, error } = await useFetch(() => `/api/make/${slug.value}`, {
-  key: `make-${slug.value}`,
+  key: `make-${slug.value}-${locale.value}`,
+  query: { lang: locale.value },
 });
 if (error.value || !data.value) {
   throw createError({ statusCode: 404, statusMessage: 'Not found', fatal: true });
@@ -31,17 +33,31 @@ const sections = computed(() => [
 ]);
 const allNews = computed(() =>
   newsSnap.data.value
-    ? newsSnap.data.value.items.filter((item) => item.makes.includes(slug.value))
+    ? newsFirst(
+        newsSnap.data.value.items.filter((item) => item.makes.includes(slug.value)),
+        locale.value,
+      )
     : (data.value?.news ?? []),
 );
 const allRecalls = computed(() =>
   eu.data.value && us.data.value
-    ? [...eu.data.value.items, ...us.data.value.items]
-        .filter((recall) => recall.makes.includes(slug.value))
-        .sort((a, b) => b.date.localeCompare(a.date) || a.source.localeCompare(b.source))
+    ? recallsFirst(
+        [...eu.data.value.items, ...us.data.value.items]
+          .filter((recall) => recall.makes.includes(slug.value))
+          .sort((a, b) => b.date.localeCompare(a.date) || a.source.localeCompare(b.source)),
+        locale.value,
+      )
     : (data.value?.recalls ?? []),
 );
 const newsTotal = computed(() => data.value?.newsTotal ?? 0);
+const facts = computed(() => [
+  { label: t('facts.news'), value: data.value?.newsTotal ?? 0 },
+  {
+    label: t('facts.polish'),
+    value: (data.value?.news ?? []).filter((item) => item.lang === 'pl').length,
+  },
+  { label: t('facts.recalls'), value: data.value?.recallsTotal ?? 0 },
+]);
 const recallsTotal = computed(() => data.value?.recallsTotal ?? 0);
 const newsPager = usePagination(newsTotal, 'n', 10);
 const recallsPager = usePagination(recallsTotal, 'r', 10);
@@ -73,6 +89,7 @@ useSeo(() => ({
 <template>
   <div v-if="data">
     <PageBanner
+      :figures="facts"
       :photo="photo.name"
       :position="photo.position"
       :kicker="t('banner.make')"
@@ -139,6 +156,20 @@ useSeo(() => ({
         </p>
       </section>
 
+      <AppCarousel v-if="data.related.length" :label="t('make.related')" width="min(78%, 16rem)">
+        <template #head>
+          <h2 class="related-title">{{ t('make.related') }}</h2>
+        </template>
+        <li v-for="other in data.related" :key="other.slug">
+          <MakeCard
+            :slug="other.slug"
+            :name="other.name"
+            :to="localePath({ name: 'makes-make', params: { make: other.slug } })"
+            :lines="[t('makes.news', other.news)]"
+          />
+        </li>
+      </AppCarousel>
+
       <SourceNote :sources="t('make.source')" :updated="data.generatedAt" />
       <NextSteps current="make" />
     </PageShell>
@@ -165,7 +196,23 @@ useSeo(() => ({
 
 .make-list {
   display: grid;
-  gap: 1.5rem;
+  padding: 0.25rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line-soft);
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+}
+
+.make-list > * {
+  padding: 1rem 0;
+}
+
+.make-list > * + * {
+  border-top: 1px solid var(--line-soft);
+}
+
+.related-title {
+  font-size: 1.5rem;
 }
 
 .make-col {

@@ -5,6 +5,7 @@
   to the article that announced it.
 -->
 <script setup lang="ts">
+import { newsFirst } from '#shared/order';
 import { PHOTOS } from '#shared/photos';
 
 definePageMeta({ layout: 'wide' });
@@ -29,7 +30,13 @@ const sections = computed(() => [
 ]);
 const recentTotal = computed(() => data.value?.recent.length ?? 0);
 const pager = usePagination(recentTotal, '', 10);
-const recentShown = computed(() => pager.slice(data.value?.recent ?? []));
+const recent = computed(() => newsFirst(data.value?.recent ?? [], locale.value));
+const recentShown = computed(() => pager.slice(recent.value));
+const facts = computed(() => [
+  { label: t('facts.upcoming'), value: data.value?.upcoming.length ?? 0 },
+  { label: t('facts.recent'), value: recentTotal.value },
+  { label: t('facts.updated'), value: formatDateTime(data.value?.generatedAt, locale.value) },
+]);
 
 useSeo(() => ({ title: t('calendar.title'), description: t('calendar.description') }));
 </script>
@@ -37,6 +44,7 @@ useSeo(() => ({ title: t('calendar.title'), description: t('calendar.description
 <template>
   <div v-if="data">
     <PageBanner
+      :figures="facts"
       :photo="PHOTOS.calendar.name"
       :position="PHOTOS.calendar.position"
       :kicker="t('nav.calendar')"

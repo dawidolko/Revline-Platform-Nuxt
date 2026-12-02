@@ -85,12 +85,22 @@ const widest = (row: { now: number; before: number }) => Math.max(row.now, row.b
 
         <article class="card live-card">
           <h3>{{ t('home.live.sourcesTitle') }}</h3>
-          <ul class="source-status">
-            <li v-for="feed in feeds" :key="feed.id">
+          <p class="feeds-summary">
+            {{
+              t('home.live.feedsOk', {
+                ok: feeds.filter((feed) => feed.ok).length,
+                total: feeds.length,
+              })
+            }}
+          </p>
+          <ul class="feed-pills">
+            <li v-for="feed in feeds" :key="feed.id" :class="{ 'is-bad': !feed.ok }">
               <span class="dot" :class="feed.ok ? 'dot-ok' : 'dot-bad'" aria-hidden="true" />
-              <span>{{ feedName(feed.id) }}</span>
-              <span class="muted">{{ feed.ok ? t('sources.ok') : t('sources.failed') }}</span>
+              {{ feedName(feed.id)
+              }}<span class="sr-only">: {{ feed.ok ? t('sources.ok') : t('sources.failed') }}</span>
             </li>
+          </ul>
+          <ul class="source-status">
             <li>
               <span class="dot dot-ok" aria-hidden="true" />
               <span>EU Safety Gate</span>
@@ -214,8 +224,39 @@ const widest = (row: { now: number; before: number }) => Math.max(row.now, row.b
   text-decoration: underline;
 }
 
+.feeds-summary {
+  font-weight: 600;
+}
+
+.feed-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.feed-pills li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.15rem 0.55rem;
+  border: 1px solid var(--line-soft);
+  border-radius: 999px;
+  background: var(--surface-2);
+  font-size: 0.82rem;
+}
+
+.feed-pills .is-bad {
+  border-color: var(--recall-solid);
+  color: var(--recall);
+}
+
 .source-status {
   display: grid;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--line-soft);
   gap: 0.35rem;
   margin: 0;
   padding: 0;

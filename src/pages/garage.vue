@@ -39,6 +39,14 @@ const {
   us,
 } = useGarage();
 const news = useSnapshot<NewsSnapshot>('news.json', { auto: false });
+const facts = computed(() => [
+  { label: t('facts.cars'), value: cars.value.length },
+  {
+    label: t('facts.recalls'),
+    value: loaded.value ? Object.values(matches.value).flat().length : '–',
+  },
+]);
+
 const sections = computed(() => [
   { id: 'add', label: t('sections.add') },
   { id: 'cars', label: t('sections.cars') },
@@ -203,6 +211,7 @@ useSeo(() => ({ title: t('garage.title'), description: t('garage.description') }
 <template>
   <div>
     <PageBanner
+      :figures="facts"
       :photo="PHOTOS.garage.name"
       :position="PHOTOS.garage.position"
       :kicker="t('garage.hero.kicker')"

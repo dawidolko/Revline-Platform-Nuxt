@@ -9,15 +9,16 @@ import { safeHref } from '#shared/safe-url';
 const { t, locale } = useI18n();
 const { data } = await useFetch('/api/ticker', { key: 'ticker' });
 const paused = ref(false);
+const items = computed(() => (locale.value === 'en' ? data.value?.en : data.value?.pl) ?? []);
 </script>
 
 <template>
-  <section v-if="data && data.items.length" class="ticker" :aria-label="t('ticker.label')">
+  <section v-if="items.length" class="ticker" :aria-label="t('ticker.label')">
     <div class="ticker-inner wrap">
       <p class="ticker-title display">{{ t('ticker.title') }}</p>
       <div class="ticker-viewport">
         <ul class="ticker-track" :class="{ 'is-paused': paused }">
-          <li v-for="item in data.items" :key="item.id">
+          <li v-for="item in items" :key="item.id">
             <a
               rel="noopener noreferrer"
               :href="safeHref(item.url, '#', { allowHttp: true })"
@@ -25,13 +26,11 @@ const paused = ref(false);
               >{{ item.title }}</a
             >
             <span class="ticker-source">{{ feedName(item.source) }}</span>
+            <span v-if="item.lang !== locale" class="ticker-lang"
+              >EN<span class="sr-only">, {{ t('lang.en') }}</span></span
+            >
           </li>
-          <li
-            v-for="item in data.items"
-            :key="`copy-${item.id}`"
-            class="ticker-copy"
-            aria-hidden="true"
-          >
+          <li v-for="item in items" :key="`copy-${item.id}`" class="ticker-copy" aria-hidden="true">
             <a
               rel="noopener noreferrer"
               :href="safeHref(item.url, '#', { allowHttp: true })"
@@ -111,6 +110,15 @@ const paused = ref(false);
 
 .ticker-track a:focus-visible {
   outline-color: var(--signal-ink);
+}
+
+.ticker-lang {
+  padding: 0 0.3rem;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
 }
 
 .ticker-source {

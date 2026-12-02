@@ -7,7 +7,7 @@ import { PHOTOS } from '#shared/photos';
 
 definePageMeta({ layout: 'wide' });
 
-const { t } = useI18n();
+const { t, locale } = useI18n();
 const localePath = useLocalePath();
 const { data } = await useFetch('/api/makes', { key: 'makes' });
 const filter = ref('');
@@ -19,11 +19,25 @@ const sections = computed(() => [
 const popular = computed(() =>
   [...(data.value?.makes ?? [])]
     .sort((a, b) => b.news + b.recalls - (a.news + a.recalls))
-    .slice(0, 6),
+    .slice(0, 12),
 );
 const filtered = computed(() => {
   const words = filter.value.trim().toLowerCase();
   return (data.value?.makes ?? []).filter((make) => make.name.toLowerCase().includes(words));
+});
+const facts = computed(() => {
+  const makes = data.value?.makes ?? [];
+  return [
+    { label: t('facts.makes'), value: makes.length },
+    { label: t('facts.withNews'), value: makes.filter((make) => make.news > 0).length },
+    {
+      label: t('facts.recalls'),
+      value: formatNumber(
+        makes.reduce((sum, make) => sum + make.recalls, 0),
+        locale.value,
+      ),
+    },
+  ];
 });
 const total = computed(() => filtered.value.length);
 const pager = usePagination(total, '', 25);
@@ -35,6 +49,7 @@ useSeo(() => ({ title: t('makes.title'), description: t('makes.description') }))
 <template>
   <div v-if="data">
     <PageBanner
+      :figures="facts"
       :photo="PHOTOS.makes.name"
       :position="PHOTOS.makes.position"
       :kicker="t('banner.makes')"
@@ -45,20 +60,20 @@ useSeo(() => ({ title: t('makes.title'), description: t('makes.description') }))
     />
     <PageShell :sections="sections">
       <section id="popular" class="page-stack" aria-labelledby="popular-title">
-        <h2 id="popular-title">{{ t('makes.popular') }}</h2>
-        <p class="muted">{{ t('makes.popularIntro') }}</p>
-        <ul class="popular-grid">
-          <li v-for="make in popular" :key="make.slug" v-reveal class="card popular-card">
-            <MakePlate
+        <AppCarousel :label="t('makes.popular')" width="min(80%, 17rem)">
+          <template #head>
+            <h2 id="popular-title">{{ t('makes.popular') }}</h2>
+            <p class="muted">{{ t('makes.popularIntro') }}</p>
+          </template>
+          <li v-for="make in popular" :key="make.slug">
+            <MakeCard
               :slug="make.slug"
-              :label="make.name"
+              :name="make.name"
               :to="localePath({ name: 'makes-make', params: { make: make.slug } })"
+              :lines="[t('makes.news', make.news), t('makes.recalls', make.recalls)]"
             />
-            <p class="make-counts muted">
-              {{ t('makes.news', make.news) }}, {{ t('makes.recalls', make.recalls) }}
-            </p>
           </li>
-        </ul>
+        </AppCarousel>
       </section>
 
       <section id="all" class="page-stack" aria-labelledby="all-title">
@@ -99,33 +114,6 @@ useSeo(() => ({ title: t('makes.title'), description: t('makes.description') }))
 </template>
 
 <style scoped>
-.popular-grid {
-  display: grid;
-  gap: 1rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-@media (min-width: 600px) {
-  .popular-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (min-width: 1280px) {
-  .popular-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-.popular-card {
-  display: grid;
-  gap: 0.5rem;
-  justify-items: start;
-  padding: 1.25rem;
-}
-
 .filter-field {
   max-width: 24rem;
 }
@@ -141,8 +129,12 @@ useSeo(() => ({ title: t('makes.title'), description: t('makes.description') }))
 
 .make-wall li {
   display: grid;
-  gap: 0.4rem;
+  gap: 0.5rem;
   justify-items: start;
+  padding: 0.9rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
 }
 
 .make-counts {

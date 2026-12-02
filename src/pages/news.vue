@@ -4,10 +4,14 @@
   forty headlines are prerendered; the filters work on the full snapshot,
   which the browser loads from /data/news.json. Followed makes are kept in
   localStorage, and the filter state can come from the address (?topic=ev).
+  On the Polish version Polish headlines come first by default; English ones
+  follow under their own divider, each marked EN.
 -->
 <script setup lang="ts">
 import { PHOTOS } from '#shared/photos';
 
+import { newsFirst } from '#shared/order';
+import { safeHref } from '#shared/safe-url';
 import { MAKES, TOPICS } from '#shared/taxonomy';
 import type { NewsSnapshot } from '#shared/types';
 
@@ -15,7 +19,10 @@ definePageMeta({ layout: 'wide' });
 
 const { t, locale } = useI18n();
 const route = useRoute();
-const { data: first } = await useFetch('/api/news', { key: 'news' });
+const { data: first } = await useFetch('/api/news', {
+  key: `news-${locale.value}`,
+  query: { lang: locale.value },
+});
 const { data: full } = useSnapshot<NewsSnapshot>('news.json');
 const { state: followed } = useStoredState<string[]>('revline.makes', () => []);
 
@@ -24,6 +31,7 @@ const make = ref('');
 const language = ref('');
 const query = ref('');
 const onlyMine = ref(false);
+const order = ref<'reader' | 'newest'>('reader');
 
 onMounted(() => {
   const q = route.query;
@@ -38,7 +46,18 @@ const sections = computed(() => [
   { id: 'headlines', label: t('sections.headlines') },
 ]);
 
-const items = computed(() => full.value?.items ?? first.value?.items ?? []);
+const facts = computed(() => [
+  { label: t('facts.headlines'), value: formatNumber(first.value?.total ?? 0, locale.value) },
+  { label: t('facts.polish'), value: formatNumber(first.value?.totalPl ?? 0, locale.value) },
+  { label: t('facts.feeds'), value: first.value?.feedsOk ?? 0 },
+  { label: t('facts.updated'), value: formatDateTime(first.value?.generatedAt, locale.value) },
+]);
+
+const items = computed(() => {
+  const source = full.value?.items ?? first.value?.items ?? [];
+  return order.value === 'reader' ? newsFirst(source, locale.value) : source;
+});
+const readerOrder = computed(() => locale.value !== 'en' && order.value === 'reader');
 const filtering = computed(() =>
   Boolean(topic.value || make.value || language.value || query.value || onlyMine.value),
 );
@@ -59,18 +78,40 @@ const total = computed(() => (full.value ? filtered.value.length : (first.value?
 const pager = usePagination(total);
 const shown = computed(() => pager.slice(filtered.value));
 
-watch([topic, make, language, query, onlyMine], pager.reset);
+watch([topic, make, language, query, onlyMine, order], pager.reset);
 
 const days = computed(() => {
-  const groups: { day: string; items: typeof shown.value }[] = [];
+  const groups: {
+    key: string;
+    day: string;
+    lang: string;
+    other: boolean;
+    items: typeof shown.value;
+  }[] = [];
   for (const item of shown.value) {
     const day = dayKey(item.published);
     const last = groups[groups.length - 1];
-    if (last && last.day === day) last.items.push(item);
-    else groups.push({ day, items: [item] });
+    if (last && last.day === day && last.lang === item.lang) last.items.push(item);
+    else
+      groups.push({
+        key: `${item.lang}-${day}`,
+        day,
+        lang: item.lang,
+        other: readerOrder.value && item.lang !== 'pl' && (!last || last.lang === 'pl'),
+        items: [item],
+      });
   }
   return groups;
 });
+
+function showTopic(value: string) {
+  topic.value = value;
+  nextTick(() =>
+    document.getElementById('headlines')?.scrollIntoView({
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+    }),
+  );
+}
 
 function toggleFollow(slug: string) {
   followed.value = followed.value.includes(slug)
@@ -84,6 +125,7 @@ useSeo(() => ({ title: t('news.title'), description: t('news.description') }));
 <template>
   <div>
     <PageBanner
+      :figures="facts"
       :photo="PHOTOS.news.name"
       :position="PHOTOS.news.position"
       :kicker="t('banner.news')"
@@ -95,6 +137,44 @@ useSeo(() => ({ title: t('news.title'), description: t('news.description') }));
     <PageShell :sections="sections">
       <section id="filters" class="page-stack">
         <h2 class="sr-only">{{ t('sections.filters') }}</h2>
+        <AppCarousel
+          v-if="first?.topics.length"
+          :label="t('news.topicsTitle')"
+          width="min(84%, 19rem)"
+        >
+          <template #head>
+            <h3 class="slider-title">{{ t('news.topicsTitle') }}</h3>
+            <p class="muted">{{ t('news.topicsIntro') }}</p>
+          </template>
+          <li v-for="entry in first.topics" :key="entry.topic">
+            <article class="card topic-card" :class="`topic-${entry.topic}`">
+              <p class="topic-top">
+                <span class="topic-name">{{ t(`topics.${entry.topic}`) }}</span>
+                <span class="topic-count">{{ formatNumber(entry.count, locale) }}</span>
+              </p>
+              <ul class="topic-items">
+                <li v-for="item in entry.items" :key="item.id">
+                  <a
+                    rel="noopener noreferrer"
+                    :href="safeHref(item.url, '#', { allowHttp: true })"
+                    :lang="item.lang !== locale ? item.lang : undefined"
+                    >{{ item.title }}</a
+                  >
+                  <span class="topic-source"
+                    >{{ feedName(item.source) }}
+                    <span v-if="item.lang !== locale" class="lang-badge"
+                      >{{ item.lang.toUpperCase()
+                      }}<span class="sr-only">, {{ t(`lang.${item.lang}`) }}</span></span
+                    ></span
+                  >
+                </li>
+              </ul>
+              <button type="button" class="btn topic-btn" @click="showTopic(entry.topic)">
+                {{ t('news.topicShow', { topic: t(`topics.${entry.topic}`).toLowerCase() }) }}
+              </button>
+            </article>
+          </li>
+        </AppCarousel>
         <form class="filters panel" role="search" :aria-label="t('news.filters')" @submit.prevent>
           <div class="field">
             <label for="news-q">{{ t('news.search') }}</label>
@@ -124,6 +204,13 @@ useSeo(() => ({ title: t('news.title'), description: t('news.description') }));
               <option value="">{{ t('news.allLanguages') }}</option>
               <option value="pl">{{ t('lang.pl') }}</option>
               <option value="en">{{ t('lang.en') }}</option>
+            </select>
+          </div>
+          <div v-if="locale !== 'en'" class="field">
+            <label for="news-order">{{ t('news.order') }}</label>
+            <select id="news-order" v-model="order" class="input">
+              <option value="reader">{{ t('news.orderReader') }}</option>
+              <option value="newest">{{ t('news.orderNewest') }}</option>
             </select>
           </div>
           <div class="check">
@@ -166,17 +253,26 @@ useSeo(() => ({ title: t('news.title'), description: t('news.description') }));
 
         <p v-if="full && filtered.length === 0" class="empty">{{ t('news.empty') }}</p>
 
-        <section
-          v-for="group in days"
-          :key="group.day"
-          class="day"
-          :aria-labelledby="`day-${group.day}`"
-        >
-          <h3 :id="`day-${group.day}`" class="day-heading">{{ formatDate(group.day, locale) }}</h3>
-          <div class="day-list">
-            <NewsRow v-for="item in group.items" :key="item.id" :item="item" />
+        <template v-for="group in days" :key="group.key">
+          <div v-if="group.other" class="lang-divider">
+            <span class="lang-badge" aria-hidden="true">EN</span>
+            <p>
+              <strong>{{ t('news.englishTitle') }}</strong>
+              {{ t('news.englishText') }}
+            </p>
           </div>
-        </section>
+          <section class="day" :aria-labelledby="`day-${group.key}`">
+            <h3 :id="`day-${group.key}`" class="day-heading">
+              {{ formatDate(group.day, locale) }}
+              <span v-if="readerOrder && group.lang !== 'pl'" class="day-lang">{{
+                t('lang.en')
+              }}</span>
+            </h3>
+            <div class="day-list">
+              <NewsRow v-for="item in group.items" :key="item.id" :item="item" />
+            </div>
+          </section>
+        </template>
 
         <PaginationBar
           id="news-pager"
@@ -207,17 +303,100 @@ useSeo(() => ({ title: t('news.title'), description: t('news.description') }));
 .filters {
   display: grid;
   gap: 1rem;
-  padding: 1rem;
+  padding: 1.1rem 1.25rem;
 }
 
 @media (min-width: 820px) {
   .filters {
-    grid-template-columns: 2fr 1fr 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: end;
   }
   .check {
     grid-column: 1 / -1;
   }
+}
+
+@media (min-width: 1180px) {
+  .filters {
+    grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  }
+  .filters > .field:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+.slider-title {
+  font-size: 1.3rem;
+}
+
+.topic-card {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 0.9rem;
+  height: 100%;
+  padding: 1.1rem 1.2rem 1.2rem;
+  border-top: 4px solid var(--signal);
+}
+
+.topic-recall {
+  border-top-color: var(--recall-solid);
+}
+
+.topic-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.topic-name {
+  font:
+    800 1.15rem/1.2 'Sora',
+    sans-serif;
+}
+
+.topic-count {
+  font:
+    800 1.6rem/1 'Sora',
+    sans-serif;
+}
+
+.topic-items {
+  display: grid;
+  align-content: start;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.topic-items li {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.topic-items a {
+  text-decoration: none;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.topic-items a:hover {
+  text-decoration: underline;
+}
+
+.topic-source {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+
+.topic-btn {
+  justify-self: start;
+  min-height: 40px;
+  font-size: 0.9rem;
 }
 
 .follow {
@@ -239,30 +418,61 @@ useSeo(() => ({ title: t('news.title'), description: t('news.description') }));
   list-style: none;
 }
 
+.follow summary:hover {
+  color: var(--ink-soft);
+}
+
 .count {
   font-weight: 600;
 }
 
 .day {
   display: grid;
-  gap: 1.25rem;
+  gap: 0.75rem;
 }
 
 .day-heading {
-  font-size: 1.6rem;
-  padding-bottom: 0.35rem;
-  border-bottom: 3px solid var(--ink);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+  font-size: 1.3rem;
+}
+
+.day-lang {
+  font:
+    600 0.9rem/1 'Inter',
+    sans-serif;
+  color: var(--ink-soft);
 }
 
 .day-list {
   display: grid;
-  gap: 1.5rem;
+  padding: 0.25rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line-soft);
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+}
+
+.day-list > * {
+  padding: 1rem 0;
+}
+
+.day-list > * + * {
+  border-top: 1px solid var(--line-soft);
 }
 
 @media (min-width: 820px) {
   .day-list {
     grid-template-columns: 1fr 1fr;
-    gap: 1.75rem 2.5rem;
+    column-gap: 2.5rem;
+  }
+  .day-list > * + * {
+    border-top: 0;
+  }
+  .day-list > :nth-child(n + 3) {
+    border-top: 1px solid var(--line-soft);
   }
 }
 </style>

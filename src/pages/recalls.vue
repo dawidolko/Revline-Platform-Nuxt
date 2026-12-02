@@ -2,11 +2,14 @@
   Recalls from the EU Safety Gate (motor vehicle alerts, two years) and NHTSA
   (passenger car makes, two years), newest first. The first screen is
   prerendered; the filters by registry, make and search word work on the full
-  snapshots, which the browser loads from /data/ when the page opens.
+  snapshots, which the browser loads from /data/ when the page opens. On the
+  Polish version alerts with a Polish text (Safety Gate) come first by
+  default; NHTSA alerts, published in English only, follow under a divider.
 -->
 <script setup lang="ts">
 import { PHOTOS } from '#shared/photos';
 
+import { recallLang, recallsFirst } from '#shared/order';
 import { MAKES } from '#shared/taxonomy';
 import type { RecallSnapshot } from '#shared/types';
 import { SITE_URL } from '~/config/site';
@@ -15,13 +18,18 @@ definePageMeta({ layout: 'wide' });
 
 const { t, locale } = useI18n();
 const route = useRoute();
-const { data: first } = await useFetch('/api/recalls', { key: 'recalls' });
+const localePath = useLocalePath();
+const { data: first } = await useFetch('/api/recalls', {
+  key: `recalls-${locale.value}`,
+  query: { lang: locale.value },
+});
 const eu = useSnapshot<RecallSnapshot>('recalls-eu.json');
 const us = useSnapshot<RecallSnapshot>('recalls-us.json');
 
 const source = ref('');
 const make = ref('');
 const query = ref('');
+const order = ref<'reader' | 'newest'>('reader');
 
 onMounted(() => {
   const q = route.query;
@@ -34,13 +42,32 @@ const sections = computed(() => [
   { id: 'recalls', label: t('sections.recalls') },
 ]);
 
+const facts = computed(() => [
+  { label: t('facts.eu'), value: formatNumber(first.value?.eu.total ?? 0, locale.value) },
+  { label: t('facts.us'), value: formatNumber(first.value?.us.total ?? 0, locale.value) },
+  { label: t('facts.report'), value: formatDate(first.value?.eu.sourceUpdated, locale.value) },
+]);
+
 const loaded = computed(() => Boolean(eu.data.value && us.data.value));
-const all = computed(() =>
-  loaded.value
+const all = computed(() => {
+  const items = loaded.value
     ? [...(eu.data.value?.items ?? []), ...(us.data.value?.items ?? [])].sort(
         (a, b) => b.date.localeCompare(a.date) || a.source.localeCompare(b.source),
       )
-    : (first.value?.items ?? []),
+    : (first.value?.items ?? []);
+  return order.value === 'reader' ? recallsFirst(items, locale.value) : items;
+});
+const readerOrder = computed(() => locale.value !== 'en' && order.value === 'reader');
+const firstOther = computed(() =>
+  readerOrder.value
+    ? shown.value.findIndex(
+        (recall, index) =>
+          recallLang(recall) !== 'pl' &&
+          (index === 0
+            ? pager.from.value === 1 || recallLang(filtered.value[pager.from.value - 2]!) === 'pl'
+            : recallLang(shown.value[index - 1]!) === 'pl'),
+      )
+    : -1,
 );
 
 const filtered = computed(() => {
@@ -73,7 +100,7 @@ const total = computed(() =>
 const pager = usePagination(total);
 const shown = computed(() => pager.slice(filtered.value));
 
-watch([source, make, query], pager.reset);
+watch([source, make, query, order], pager.reset);
 
 useSeo(() => ({
   title: t('recalls.title'),
@@ -118,6 +145,7 @@ useSeo(() => ({
 <template>
   <div>
     <PageBanner
+      :figures="facts"
       :photo="PHOTOS.recalls.name"
       :position="PHOTOS.recalls.position"
       :kicker="t('banner.recalls')"
@@ -156,7 +184,36 @@ useSeo(() => ({
               </option>
             </select>
           </div>
+          <div v-if="locale !== 'en'" class="field">
+            <label for="recall-order">{{ t('news.order') }}</label>
+            <select id="recall-order" v-model="order" class="input">
+              <option value="reader">{{ t('recalls.orderReader') }}</option>
+              <option value="newest">{{ t('news.orderNewest') }}</option>
+            </select>
+          </div>
         </form>
+
+        <AppCarousel
+          v-if="first?.topMakes.length"
+          :label="t('recalls.topMakes')"
+          width="min(78%, 16rem)"
+        >
+          <template #head>
+            <h3 class="slider-title">{{ t('recalls.topMakes') }}</h3>
+            <p class="muted">{{ t('recalls.topMakesIntro') }}</p>
+          </template>
+          <li v-for="entry in first.topMakes" :key="entry.slug">
+            <MakeCard
+              :slug="entry.slug"
+              :name="entry.name"
+              :to="localePath({ name: 'makes-make', params: { make: entry.slug } })"
+              :lines="[
+                t('makes.recalls', entry.eu + entry.us),
+                `EU Safety Gate ${formatNumber(entry.eu, locale)}, NHTSA ${formatNumber(entry.us, locale)}`,
+              ]"
+            />
+          </li>
+        </AppCarousel>
 
         <p class="muted">
           {{ t('recalls.garageHint') }}
@@ -170,12 +227,16 @@ useSeo(() => ({
         <p v-if="loaded && filtered.length === 0" class="empty">{{ t('recalls.empty') }}</p>
 
         <div class="recall-grid">
-          <RecallCard
-            v-for="recall in shown"
-            :key="`${recall.source}-${recall.id}`"
-            :recall="recall"
-            :heading-level="3"
-          />
+          <template v-for="(recall, index) in shown" :key="`${recall.source}-${recall.id}`">
+            <div v-if="index === firstOther" class="lang-divider">
+              <span class="lang-badge" aria-hidden="true">EN</span>
+              <p>
+                <strong>{{ t('recalls.englishTitle') }}</strong>
+                {{ t('recalls.englishText') }}
+              </p>
+            </div>
+            <RecallCard :recall="recall" :heading-level="3" />
+          </template>
         </div>
 
         <PaginationBar
@@ -219,9 +280,22 @@ useSeo(() => ({
 
 @media (min-width: 820px) {
   .filters {
-    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: end;
   }
+}
+
+@media (min-width: 1180px) {
+  .filters {
+    grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  }
+  .filters > .field:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+.slider-title {
+  font-size: 1.3rem;
 }
 
 .count {
@@ -231,12 +305,5 @@ useSeo(() => ({
 .recall-grid {
   display: grid;
   gap: 1.25rem;
-}
-
-@media (min-width: 1080px) {
-  .recall-grid {
-    grid-template-columns: 1fr 1fr;
-    align-items: start;
-  }
 }
 </style>

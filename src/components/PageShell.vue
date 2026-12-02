@@ -142,9 +142,10 @@ onBeforeUnmount(() => observer?.disconnect());
 }
 
 .toc-mobile {
-  border: 2px solid var(--ink);
-  border-radius: 4px;
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
   background: var(--surface);
+  box-shadow: var(--shadow-card);
 }
 
 .toc-mobile summary {
@@ -169,10 +170,8 @@ onBeforeUnmount(() => observer?.disconnect());
 
 .toc-title {
   margin-bottom: 0.6rem;
-  font-size: 0.85rem;
+  font-size: 0.9rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: var(--ink-soft);
 }
 
@@ -200,6 +199,10 @@ onBeforeUnmount(() => observer?.disconnect());
   border-left-color: var(--signal);
   background: var(--surface);
   color: var(--ink);
+}
+
+.toc a[aria-current='location'] {
+  border-radius: 0 8px 8px 0;
 }
 
 .toc a[aria-current='location']::before {

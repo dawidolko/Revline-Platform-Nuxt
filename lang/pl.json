@@ -91,11 +91,12 @@
       "topTitle": "Najczęściej wycofywane marki, 90 dni",
       "noTop": "Brak wycofań ze znaną marką w tym okresie.",
       "sourcesTitle": "Stan źródeł",
-      "allSources": "Wszystkie źródła"
+      "allSources": "Wszystkie źródła",
+      "feedsOk": "Odpowiedziało {ok} z {total} serwisów"
     },
     "byMake": {
       "title": "Wiadomości według marki",
-      "intro": "Marki z największą liczbą nagłówków w tej chwili, po dwa najnowsze z każdej.",
+      "intro": "Marki, o których serwisy piszą teraz najwięcej, po dwa najnowsze nagłówki z każdej.",
       "count": "brak nagłówków | 1 nagłówek | {n} nagłówki | {n} nagłówków"
     },
     "garageTeaser": {
@@ -164,7 +165,15 @@
     "empty": "Żaden nagłówek nie pasuje do filtrów. Usuń jeden z nich albo wybierz inny temat.",
     "more": "Pokaż kolejne",
     "sourceLine": "kanały RSS {feeds} wydawców",
-    "whichSources": "Jakie serwisy i na jakich zasadach"
+    "whichSources": "Jakie serwisy i na jakich zasadach",
+    "order": "Kolejność",
+    "orderReader": "Najpierw po polsku",
+    "orderNewest": "Od najnowszych",
+    "englishTitle": "Artykuły po angielsku.",
+    "englishText": "Tytuły zostawiamy w oryginale, a artykuły otwierają się u zagranicznych wydawców.",
+    "topicsTitle": "Tematy teraz",
+    "topicsIntro": "Ile nagłówków ma każdy temat i co jest najnowsze. Karta włącza filtr tematu.",
+    "topicShow": "Pokaż: {topic}"
   },
   "recall": {
     "tag": "Wycofanie",
@@ -178,9 +187,11 @@
     "noRemedy": "Rejestr nie podał środków naprawczych. Sprawdź komunikat na oficjalnej stronie.",
     "officialEu": "Komunikat w Safety Gate",
     "officialUs": "Komunikat w NHTSA",
-    "englishOnly": "Opis dostępny tylko po angielsku.",
+    "englishOnly": "Opis w oryginale, po angielsku. NHTSA nie publikuje wersji polskiej.",
     "doNotDrive": "NHTSA zaleca, by nie jeździć tym autem do czasu naprawy.",
-    "parkOutside": "NHTSA zaleca parkowanie na zewnątrz, z dala od budynków."
+    "parkOutside": "NHTSA zaleca parkowanie na zewnątrz, z dala od budynków.",
+    "usRegistry": "NHTSA (USA)",
+    "components": "Podzespoły"
   },
   "recalls": {
     "title": "Wycofania aut",
@@ -197,7 +208,12 @@
     "empty": "Żadne wycofanie nie pasuje do filtrów. Zmień markę albo usuń szukane słowo.",
     "more": "Pokaż kolejne",
     "datasetName": "Wycofania samochodów: EU Safety Gate i NHTSA",
-    "sourceLine": "Safety Gate: raport {report} z {date}. NHTSA: plik z {us}."
+    "sourceLine": "Safety Gate: raport {report} z {date}. NHTSA: plik z {us}.",
+    "orderReader": "Najpierw opisy po polsku",
+    "englishTitle": "Wycofania NHTSA (USA).",
+    "englishText": "Amerykański rejestr publikuje opisy tylko po angielsku, więc pokazujemy je w oryginale, z polskimi etykietami.",
+    "topMakes": "Marki z największą liczbą wycofań",
+    "topMakesIntro": "Liczone w danych z obu rejestrów. Karta prowadzi do strony marki z jej wycofaniami."
   },
   "garage": {
     "title": "Garaż",
@@ -291,7 +307,8 @@
     "noRecalls": "Brak wycofań tej marki w danych z ostatnich dwóch lat.",
     "allNews": "Wszystkie wiadomości o tej marce",
     "allRecalls": "Wszystkie wycofania tej marki",
-    "source": "kanały RSS wydawców, EU Safety Gate, NHTSA"
+    "source": "kanały RSS wydawców, EU Safety Gate, NHTSA",
+    "related": "Inne marki, o których się teraz pisze"
   },
   "sources": {
     "title": "Źródła danych",
@@ -335,7 +352,20 @@
     "brandsTitle": "Nazwy i logotypy marek",
     "brandsText": "Nazwy i logotypy marek należą do ich właścicieli i służą wyłącznie do oznaczenia marki. Revline nie jest z żadną z nich powiązany. Rysunki logo pochodzą ze zbioru simple-icons (CC0 1.0); marka bez rysunku w tym zbiorze jest pokazana samym tekstem.",
     "fontsTitle": "Czcionki",
-    "fontsText": "Inter i Sora, obie na licencji SIL Open Font License 1.1, hostowane w tym serwisie."
+    "fontsText": "Inter i Sora, obie na licencji SIL Open Font License 1.1, hostowane w tym serwisie.",
+    "use": {
+      "front_page_hero": "Zdjęcie główne strony startowej",
+      "garage_teaser": "Zapowiedź garażu",
+      "launch_calendar_teaser": "Zapowiedź kalendarza premier",
+      "closing_call_to_action": "Zachęta na końcu strony głównej",
+      "make_pages_and_photo_strips": "Strony marek i pasy zdjęć",
+      "recalls_page_header": "Nagłówek strony wycofań",
+      "news_page_header": "Nagłówek strony wiadomości",
+      "makes_page_header": "Nagłówek strony marek",
+      "garage_page_hero": "Zdjęcie główne garażu",
+      "launch_calendar_header": "Nagłówek kalendarza premier",
+      "sources_page_header": "Nagłówek strony źródeł"
+    }
   },
   "support": {
     "title": "Wesprzyj Revline",
@@ -344,7 +374,24 @@
     "what": "Wsparcie pozwala poświęcić czas na utrzymanie zadań pobierających dane, dodawanie nowych źródeł i kolejne funkcje garażu.",
     "free": "Wszystko na stronie działa bez wsparcia i bez konta.",
     "sponsors": "Wesprzyj na GitHub Sponsors",
-    "patronite": "Wesprzyj na Patronite"
+    "patronite": "Wesprzyj na Patronite",
+    "figAds": "Reklamy",
+    "figTrackers": "Skrypty śledzące",
+    "figFeeds": "Źródła w jednym miejscu",
+    "figPrice": "Cena dla czytelnika",
+    "figPriceValue": "0 zł",
+    "whatTitle": "Na co idzie wsparcie",
+    "use1Title": "Działające źródła",
+    "use1Text": "Kanały RSS zmieniają adresy i format. Ktoś musi to zauważyć i naprawić, zanim zniknie połowa nagłówków.",
+    "use2Title": "Nowe polskie serwisy",
+    "use2Text": "Każde nowe źródło to sprawdzenie warunków wydawcy, robots.txt i testy parsera.",
+    "use3Title": "Garaż i wycofania",
+    "use3Text": "Lepsze dopasowanie modeli i roczników do wycofań z obu rejestrów.",
+    "giveTitle": "Wesprzyj",
+    "otherTitle": "Pomoc bez pieniędzy",
+    "bug": "Zgłoś błąd albo problem z dostępnością",
+    "suggest": "Zaproponuj polski serwis motoryzacyjny",
+    "star": "Zostaw gwiazdkę na GitHubie"
   },
   "a11y": {
     "title": "Dostępność",
@@ -375,7 +422,9 @@
     "license": "Kod na licencji MIT. Dane należą do ich źródeł.",
     "top": "Wróć na górę",
     "language": "Język",
-    "brands": "Nazwy i logotypy marek należą do ich właścicieli i służą wyłącznie do oznaczenia marki. Revline nie jest z żadną z nich powiązany."
+    "brands": "Nazwy i logotypy marek należą do ich właścicieli i służą wyłącznie do oznaczenia marki. Revline nie jest z żadną z nich powiązany.",
+    "explore": "Przeglądaj",
+    "info": "O serwisie"
   },
   "error": {
     "title": "Nie ma takiej strony",
@@ -390,7 +439,8 @@
     "make": "Marka"
   },
   "toc": {
-    "title": "Na tej stronie"
+    "title": "Na tej stronie",
+    "facts": "W danych"
   },
   "next": {
     "title": "Dalej",
@@ -425,5 +475,85 @@
     "images": "Autorzy zdjęć",
     "brands": "Marki i czcionki",
     "refresh": "Odświeżanie"
+  },
+  "terms": {
+    "level": {
+      "serious_risk": "Poważne ryzyko",
+      "high_risk": "Wysokie ryzyko",
+      "medium_risk": "Średnie ryzyko",
+      "low_risk": "Niskie ryzyko",
+      "other_risk_levels": "Inny poziom ryzyka"
+    },
+    "country": {
+      "united_kingdom_in_respect_of_northern_ireland": "Wielka Brytania (Irlandia Północna)"
+    },
+    "component": {
+      "electrical_system": "Instalacja elektryczna",
+      "back_over_prevention": "Kamera cofania i ochrona przy cofaniu",
+      "air_bags": "Poduszki powietrzne",
+      "power_train": "Układ napędowy",
+      "exterior_lighting": "Oświetlenie zewnętrzne",
+      "structure": "Konstrukcja nadwozia",
+      "seat_belts": "Pasy bezpieczeństwa",
+      "service_brakes_hydraulic": "Hamulce, układ hydrauliczny",
+      "seats": "Fotele",
+      "engine_and_engine_cooling": "Silnik i jego chłodzenie",
+      "equipment": "Wyposażenie",
+      "visibility": "Widoczność: szyby, lusterka, wycieraczki",
+      "suspension": "Zawieszenie",
+      "steering": "Układ kierowniczy",
+      "fuel_system_gasoline": "Układ paliwowy, benzyna",
+      "tires": "Opony",
+      "electronic_stability_control_esc": "Układ stabilizacji toru jazdy (ESC)",
+      "wheels": "Koła",
+      "forward_collision_avoidance": "Układ zapobiegania zderzeniom z przodu",
+      "latches_locks_linkages": "Zamki, zatrzaski i cięgna",
+      "engine": "Silnik",
+      "parking_brake": "Hamulec postojowy",
+      "equipment_adaptive_mobility": "Wyposażenie dla osób z niepełnosprawnościami",
+      "fuel_system_diesel": "Układ paliwowy, diesel",
+      "trailer_hitches": "Haki holownicze",
+      "service_brakes": "Hamulce",
+      "child_seat": "Foteliki dziecięce",
+      "interior_lighting": "Oświetlenie wnętrza",
+      "service_brakes_air": "Hamulce, układ pneumatyczny",
+      "lane_departure": "Asystent pasa ruchu",
+      "service_brakes_electric": "Hamulce, układ elektryczny",
+      "hybrid_propulsion_system": "Napęd hybrydowy",
+      "fuel_system_other": "Układ paliwowy, inne paliwa",
+      "communication": "Łączność",
+      "traction_control_system": "Kontrola trakcji",
+      "electric_propulsion_system": "Napęd elektryczny",
+      "vehicle_speed_control": "Tempomat i kontrola prędkości",
+      "unknown_or_other": "Inne lub nieznane",
+      "tires_tread_ply": "Opony",
+      "adaptive_cruise_control": "Aktywny tempomat",
+      "automatic_emergency_braking": "Automatyczne hamowanie awaryjne"
+    }
+  },
+  "facts": {
+    "headlines": "Nagłówki z 14 dni",
+    "polish": "W tym po polsku",
+    "feeds": "Serwisy odczytane",
+    "eu": "Ostrzeżenia Safety Gate",
+    "us": "Akcje NHTSA",
+    "report": "Ostatni raport UE",
+    "makes": "Marki",
+    "withNews": "Marki z nagłówkami",
+    "news": "Nagłówki",
+    "recalls": "Wycofania",
+    "upcoming": "Zapowiedziane terminy",
+    "recent": "Ostatnie premiery",
+    "publishers": "Wydawcy",
+    "registries": "Rejestry wycofań",
+    "photos": "Zdjęcia CC0",
+    "cars": "Auta w garażu",
+    "updated": "Aktualizacja"
+  },
+  "carousel": {
+    "pause": "Zatrzymaj automatyczne przewijanie",
+    "previous": "Poprzednie",
+    "next": "Następne",
+    "hint": "{label}: przewijaj strzałkami w lewo i w prawo"
   }
 }

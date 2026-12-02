@@ -1,7 +1,11 @@
 /*
  * Presentation helpers for recalls: the title (make and models), a compact
- * model-year range, and the text in the reader's language with English as the
- * fallback, since NHTSA publishes in English only.
+ * model-year range, the text in the reader's language with English as the
+ * fallback (NHTSA publishes in English only), and the keys that turn the
+ * registries' enumerated English values (risk level, notifying country, NHTSA
+ * component) into entries of the language files. Country names come from
+ * Intl.DisplayNames, so they follow the reader's locale without a list of our
+ * own.
  */
 
 import type { Lang, LocalText, Recall, RecallModel } from '#shared/types';
@@ -50,4 +54,72 @@ export function recallText(recall: Recall, locale: string): { text: LocalText; l
     text: recall.text.en ?? (recall.text.pl as LocalText),
     lang: recall.text.en ? 'en' : 'pl',
   };
+}
+
+export function termKey(value: string): string {
+  return value
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '_')
+    .replace(/^_|_$/g, '');
+}
+
+const COUNTRY_CODES: Record<string, string> = {
+  austria: 'AT',
+  belgium: 'BE',
+  bulgaria: 'BG',
+  croatia: 'HR',
+  cyprus: 'CY',
+  czechia: 'CZ',
+  czech_republic: 'CZ',
+  denmark: 'DK',
+  estonia: 'EE',
+  finland: 'FI',
+  france: 'FR',
+  germany: 'DE',
+  greece: 'GR',
+  hungary: 'HU',
+  iceland: 'IS',
+  ireland: 'IE',
+  italy: 'IT',
+  latvia: 'LV',
+  liechtenstein: 'LI',
+  lithuania: 'LT',
+  luxembourg: 'LU',
+  malta: 'MT',
+  netherlands: 'NL',
+  the_netherlands: 'NL',
+  norway: 'NO',
+  poland: 'PL',
+  portugal: 'PT',
+  romania: 'RO',
+  slovakia: 'SK',
+  slovenia: 'SI',
+  spain: 'ES',
+  sweden: 'SE',
+  united_kingdom: 'GB',
+};
+
+export function countryLabel(name: string, locale: string): string | null {
+  const code = COUNTRY_CODES[termKey(name)];
+  if (!code) return null;
+  try {
+    return (
+      new Intl.DisplayNames([locale === 'en' ? 'en-GB' : 'pl-PL'], { type: 'region' }).of(code) ??
+      null
+    );
+  } catch {
+    return null;
+  }
+}
+
+export function componentGroups(recall: Recall): string[] {
+  const raw = recall.component ?? recall.text.en?.product ?? '';
+  return [
+    ...new Set(
+      raw
+        .split(';')
+        .map((part) => part.split(':')[0]?.trim() ?? '')
+        .filter(Boolean),
+    ),
+  ];
 }

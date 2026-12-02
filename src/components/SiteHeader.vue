@@ -1,8 +1,9 @@
 <!--
-  The masthead: the ticker, the Revline wordmark, the main navigation with the
-  garage badge, the language link and the theme switch. The navigation wraps
-  on narrow screens instead of hiding behind a menu, so it works without
-  JavaScript and with one tap.
+  The masthead on an asphalt band: the ticker, the Revline wordmark, the main
+  navigation with the garage badge, a PL/EN switch and the theme switch, and a
+  dashed lane marking under it. Below 720 px the navigation moves into a
+  drawer (a modal dialog: focus stays inside, Escape and a route change
+  close it).
 -->
 <script setup lang="ts">
 const { t, locale } = useI18n();
@@ -54,21 +55,51 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
     <NewsTicker />
     <div class="masthead wrap">
       <NuxtLink :to="localePath('index')" class="wordmark">
+        <span class="wordmark-mark" aria-hidden="true"><AppIcon name="road" :size="22" /></span>
         <span class="wordmark-name">Revline</span>
         <span class="wordmark-tag">{{ t('app.tagline') }}</span>
       </NuxtLink>
+      <nav class="main-nav" :aria-label="t('nav.label')">
+        <ul>
+          <li v-for="link in links" :key="link.to">
+            <NuxtLink :to="link.to" class="nav-link">
+              {{ link.label }}
+              <span v-if="link.badge && unseen.length" class="nav-badge">
+                {{ unseen.length
+                }}<span class="sr-only">{{ t('garage.badge', unseen.length) }}</span>
+              </span>
+            </NuxtLink>
+          </li>
+        </ul>
+      </nav>
       <div class="masthead-tools">
-        <button type="button" class="menu-btn" aria-haspopup="dialog" @click="openMenu">
-          {{ t('nav.menu') }}
-        </button>
-        <NuxtLink :to="switchLocalePath(other)" :hreflang="other" :lang="other" class="lang-link">
-          {{ other === 'en' ? 'English' : 'Polski' }}
-        </NuxtLink>
+        <p class="lang-switch">
+          <span class="sr-only">{{ t('footer.language') }}:</span>
+          <template v-for="code in ['pl', 'en']" :key="code">
+            <span v-if="code === locale" class="lang-current" aria-current="true">{{
+              code.toUpperCase()
+            }}</span>
+            <NuxtLink
+              v-else
+              :to="switchLocalePath(code as 'pl' | 'en')"
+              :hreflang="code"
+              :lang="code"
+              >{{ code.toUpperCase()
+              }}<span class="sr-only">, {{ code === 'en' ? 'English' : 'Polski' }}</span></NuxtLink
+            >
+          </template>
+        </p>
         <ThemeToggle />
+        <button type="button" class="menu-btn" aria-haspopup="dialog" @click="openMenu">
+          <AppIcon name="menu" :size="20" />
+          <span class="menu-label">{{ t('nav.menu') }}</span>
+        </button>
       </div>
     </div>
+    <div class="lane" aria-hidden="true" />
     <dialog ref="menu" class="drawer" :aria-label="t('nav.label')" @click="backdropClose">
       <button type="button" class="menu-btn drawer-close" @click="closeMenu">
+        <AppIcon name="close" :size="20" />
         {{ t('nav.close') }}
       </button>
       <ul>
@@ -87,110 +118,116 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
         </li>
       </ul>
     </dialog>
-    <nav class="main-nav" :aria-label="t('nav.label')">
-      <ul class="wrap">
-        <li v-for="link in links" :key="link.to">
-          <NuxtLink :to="link.to" class="nav-link">
-            {{ link.label }}
-            <span v-if="link.badge && unseen.length" class="nav-badge">
-              {{ unseen.length }}<span class="sr-only">{{ t('garage.badge', unseen.length) }}</span>
-            </span>
-          </NuxtLink>
-        </li>
-      </ul>
-    </nav>
   </header>
 </template>
 
 <style scoped>
 .site-header {
-  background: var(--surface);
-  border-bottom: 3px solid var(--ink);
+  background: var(--asphalt);
+  color: var(--on-asphalt);
+}
+
+.site-header :focus-visible {
+  outline-color: var(--signal);
 }
 
 .masthead {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding-top: 1rem;
-  padding-bottom: 0.5rem;
+  gap: 1rem 1.5rem;
+  min-height: 72px;
 }
 
 .wordmark {
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  column-gap: 1rem;
+  align-items: center;
+  gap: 0.6rem;
+  min-width: 0;
   text-decoration: none;
-  color: var(--ink);
+  color: var(--on-asphalt);
+}
+
+.wordmark-mark {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border-radius: 8px;
+  background: var(--signal);
+  color: var(--signal-ink);
 }
 
 .wordmark-name {
   font:
-    800 clamp(1.9rem, 4vw, 2.6rem) / 1 'Sora',
+    800 1.75rem/1 'Sora',
     sans-serif;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
 }
 
 .wordmark-tag {
-  color: var(--ink-soft);
-  font-size: 0.95rem;
+  display: none;
+  max-width: 17rem;
+  padding-left: 0.75rem;
+  border-left: 1px solid var(--asphalt-2);
+  color: var(--on-asphalt-soft);
+  font-size: 0.85rem;
+  line-height: 1.3;
 }
 
-.masthead-tools {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
+@media (min-width: 1360px) {
+  .wordmark-tag {
+    display: block;
+  }
 }
 
-.lang-link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 0 0.5rem;
-  font-weight: 600;
-}
-
-:deep(.icon-btn) {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border: 2px solid var(--ink);
-  border-radius: 3px;
-  background: transparent;
-  color: var(--ink);
-  cursor: pointer;
+.main-nav {
+  flex: 1;
 }
 
 .main-nav ul {
   display: flex;
   flex-wrap: wrap;
-  gap: 0 1.5rem;
-  margin: 0 auto;
+  justify-content: flex-end;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
   list-style: none;
 }
 
 .nav-link {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
   min-height: 44px;
+  padding: 0 0.8rem;
+  border-radius: 8px;
   font:
-    600 1.05rem/1 'Inter',
+    600 0.98rem/1 'Inter',
     sans-serif;
   text-decoration: none;
-  color: var(--ink);
-  border-bottom: 4px solid transparent;
+  color: var(--on-asphalt);
+  transition: background-color 150ms ease;
 }
 
 .nav-link:hover {
-  border-bottom-color: var(--line);
+  background: var(--asphalt-2);
 }
 
 .nav-link.router-link-active {
-  border-bottom-color: var(--signal);
+  background: var(--asphalt-2);
+}
+
+.nav-link.router-link-active::after {
+  content: '';
+  position: absolute;
+  left: 0.8rem;
+  right: 0.8rem;
+  bottom: 6px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--signal);
 }
 
 .nav-badge {
@@ -203,19 +240,81 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
   background: var(--recall-solid);
   color: #fff;
   font:
-    600 0.85rem/1 'Inter',
+    700 0.8rem/1 'Inter',
     sans-serif;
+}
+
+.masthead-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+.lang-switch {
+  display: flex;
+  padding: 3px;
+  border-radius: 9px;
+  background: var(--asphalt-2);
+}
+
+.lang-switch a,
+.lang-current {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 38px;
+  border-radius: 6px;
+  font:
+    700 0.85rem/1 'Inter',
+    sans-serif;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  color: var(--on-asphalt-soft);
+}
+
+.lang-switch a:hover {
+  color: var(--on-asphalt);
+}
+
+.lang-current {
+  background: var(--on-asphalt);
+  color: var(--asphalt);
+}
+
+:deep(.icon-btn) {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1.5px solid var(--asphalt-2);
+  border-radius: 9px;
+  background: var(--asphalt-2);
+  color: var(--on-asphalt);
+  cursor: pointer;
+  transition: border-color 150ms ease;
+}
+
+:deep(.icon-btn:hover) {
+  border-color: var(--signal);
+}
+
+.lane {
+  height: 4px;
+  background: repeating-linear-gradient(90deg, var(--signal) 0 28px, transparent 28px 46px)
+    var(--asphalt);
 }
 
 .menu-btn {
   display: none;
   align-items: center;
+  gap: 0.45rem;
   min-height: 44px;
   padding: 0 0.9rem;
-  border: 2px solid var(--ink);
-  border-radius: 3px;
+  border: 1.5px solid var(--on-asphalt-soft);
+  border-radius: 9px;
   background: transparent;
-  color: var(--ink);
+  color: var(--on-asphalt);
   font:
     600 1rem/1 'Inter',
     sans-serif;
@@ -230,15 +329,15 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
   height: 100dvh;
   max-height: 100dvh;
   margin: 0;
-  padding: 1rem;
+  padding: 1rem 1.25rem;
   border: 0;
-  border-left: 3px solid var(--ink);
-  background: var(--surface);
-  color: var(--ink);
+  border-left: 4px solid var(--signal);
+  background: var(--asphalt);
+  color: var(--on-asphalt);
 }
 
 .drawer::backdrop {
-  background: rgb(0 0 0 / 55%);
+  background: rgb(0 0 0 / 60%);
 }
 
 .drawer ul {
@@ -255,46 +354,66 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
 .drawer-link {
   display: flex;
   align-items: center;
-  min-height: 52px;
-  border-bottom: 1px solid var(--line);
+  min-height: 56px;
+  border-bottom: 1px solid var(--asphalt-2);
   font:
-    600 1.3rem/1 'Inter',
+    700 1.3rem/1 'Sora',
     sans-serif;
-  color: var(--ink);
+  color: var(--on-asphalt);
   text-decoration: none;
 }
 
 .drawer-link.router-link-active {
-  border-bottom: 4px solid var(--signal);
+  color: var(--signal);
 }
 
-@media (min-width: 720px) {
+.drawer :focus-visible {
+  outline-color: var(--signal);
+}
+
+@media (min-width: 900px) {
   .drawer {
     display: none;
   }
 }
 
-@media (max-width: 719px) {
+@media (max-width: 899px) {
   .menu-btn:not(.drawer-close) {
     display: inline-flex;
-  }
-  .lang-link {
-    display: none;
   }
   .main-nav {
     display: none;
   }
 }
 
-@media (max-width: 599px) {
-  .wordmark-tag {
+@media (max-width: 480px) {
+  .masthead {
+    gap: 0.5rem;
+  }
+  .lang-switch {
     display: none;
   }
-  .main-nav ul {
-    gap: 0 1rem;
+  .menu-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
   }
-  .nav-link {
-    font-size: 1.12rem;
+  .wordmark-name {
+    font-size: 1.5rem;
+  }
+  .wordmark-mark {
+    width: 32px;
+    height: 32px;
+  }
+  .lang-switch a,
+  .lang-current {
+    min-width: 36px;
+  }
+  .menu-btn {
+    padding: 0 0.65rem;
   }
 }
 </style>
