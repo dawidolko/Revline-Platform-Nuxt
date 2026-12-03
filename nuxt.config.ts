@@ -41,14 +41,14 @@ export default defineNuxtConfig({
         { rel: 'manifest', href: '/site.webmanifest' },
         {
           rel: 'preload',
-          href: '/fonts/inter-latin-wght-normal.woff2',
+          href: '/fonts/archivo-latin-wght.woff2',
           as: 'font',
           type: 'font/woff2',
           crossorigin: '',
         },
         {
           rel: 'preload',
-          href: '/fonts/sora-latin-800-normal.woff2',
+          href: '/fonts/saira-wide-latin.woff2',
           as: 'font',
           type: 'font/woff2',
           crossorigin: '',

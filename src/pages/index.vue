@@ -376,7 +376,7 @@ const topicLists = computed(() =>
   background: var(--signal);
   color: var(--signal-ink);
   font:
-    800 1.2rem/1 'Sora',
+    800 1.2rem/1 var(--font-display),
     sans-serif;
 }
 
@@ -558,7 +558,7 @@ const topicLists = computed(() =>
 
 .recall-mini-title {
   font:
-    800 1.02rem/1.25 'Sora',
+    800 1.02rem/1.25 var(--font-display),
     sans-serif;
   overflow-wrap: anywhere;
 }

@@ -25,7 +25,10 @@ onMounted(() => {
   const started = performance.now();
   const step = (now: number) => {
     const progress = Math.min((now - started) / 700, 1);
-    shown.value = String(Math.round(target * (1 - (1 - progress) ** 3)));
+    shown.value = String(Math.round(target * (1 - (1 - progress) ** 3))).padStart(
+      String(target).length,
+      '0',
+    );
     if (progress < 1) requestAnimationFrame(step);
   };
   requestAnimationFrame(step);
@@ -34,15 +37,21 @@ onMounted(() => {
 
 <template>
   <li class="tile">
+    <span class="tacho" aria-hidden="true" />
     <p class="tile-label">{{ label }}</p>
     <p class="tile-value">
       <MakeLogo v-if="slug" :slug="slug" :size="26" class="tile-logo" />
-      <span>{{ shown }}</span>
+      <OdoValue :value="shown" />
     </p>
     <p class="tile-note">{{ note }}</p>
     <Sparkline v-if="series" :values="series" :summary="seriesSummary ?? ''" />
     <span v-else-if="ratio !== undefined" class="gauge" aria-hidden="true"
-      ><span class="gauge-fill" :style="{ width: `${Math.round(ratio * 100)}%` }"
+      ><span
+        class="gauge-fill"
+        :style="{
+          width: `${Math.round(ratio * 100)}%`,
+          '--fill': Math.max(1, Math.round(ratio * 100)),
+        }"
     /></span>
     <p class="tile-time">
       <time :datetime="asOf">{{ asOfLabel }}</time>
@@ -55,12 +64,16 @@ onMounted(() => {
   display: grid;
   gap: 0.35rem;
   align-content: start;
-  padding: 0.9rem 1rem;
-  border-top: 3px solid #f5c518;
-  border-radius: 4px;
-  background: rgb(18 20 23 / 0.9);
+  padding: 0 1rem 0.9rem;
+  border-radius: 0 0 var(--radius-card) var(--radius-card);
+  background: rgb(18 20 23 / 0.9) var(--grain);
   color: #fff;
   list-style: none;
+}
+
+.tacho {
+  margin: 0 -1rem 0.45rem;
+  border-top: 3px solid #f5c518;
 }
 
 .tile-label {
@@ -74,9 +87,9 @@ onMounted(() => {
   align-items: center;
   gap: 0.5rem;
   font:
-    800 clamp(1.7rem, 4vw, 2.3rem) / 1.05 'Sora',
+    800 clamp(1.6rem, 3.6vw, 2.1rem) / 1.05 var(--font-display),
     sans-serif;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01em;
 }
 
 .tile-logo {
@@ -93,13 +106,22 @@ onMounted(() => {
   display: block;
   height: 0.5rem;
   border-radius: 2px;
-  background: #3a4048;
+  background: repeating-linear-gradient(
+    90deg,
+    #3a4048 0 calc(10% - 2px),
+    transparent calc(10% - 2px) 10%
+  );
 }
 
 .gauge-fill {
   display: block;
   height: 100%;
   border-radius: 2px;
-  background: #f5c518;
+  background: repeating-linear-gradient(
+    90deg,
+    #f5c518 0 calc(10% - 2px),
+    transparent calc(10% - 2px) 10%
+  );
+  background-size: calc(100% * 100 / var(--fill, 100)) 100%;
 }
 </style>

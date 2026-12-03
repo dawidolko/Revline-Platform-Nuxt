@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0 (2026-12-03)
+
+- A pit-garage identity in every detail: Saira cut wide for headings, plates and figures, Archivo for text; figures set as odometer drums under a tachometer scale with a red line; page heads close on a tyre-tread strip; asphalt grain on dark panels; page kickers set as number plates.
+- Garage: the add-car form is laid out again: no truncated make list, labels and fields on one line, a live plate preview with the submit button aligned to the fields, helper text in its own row, and no empty space at the bottom of the card.
+- Dark theme: native date pickers show a light icon on dark fields (the extra colour inversion is gone).
+- One control height (44 px) and one radius for inputs, selects, buttons and the header group (language, theme, menu); square slider arrows with hover and active states; a custom checkbox; every disclosure arrow has its own padding.
+- Recall filters use wider columns, so the order select is never cut off.
+
 ## 1.1.0 (2026-12-02)
 
 - The Polish version is Polish: Polish headlines and recalls with a Polish text come first by default (a "Kolejność" switch restores newest first), English-only items keep their original text with an EN badge and `lang="en"`, and the recall registries' risk levels, notifying countries and NHTSA components are shown from a Polish dictionary.

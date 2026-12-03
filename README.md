@@ -59,7 +59,7 @@ Revline gathers motoring headlines from many publishers into one feed and lets y
 
 ## Design
 
-A motoring magazine set in Inter (text) and Sora (headings and numbers) on photography of the road at night. Signal yellow (road marking) carries the fresh-news ticker and focus; recall red is used only for recalls; makes appear as EU number plates with their logos. Light and dark themes, responsive from 320 px, motion only as short fades and slides that stop when the reader prefers reduced motion.
+The pit garage: Saira, cut wide, for headings, number plates and figures (odometer drums under a tachometer scale with a red line) and Archivo for text, on asphalt and concrete with photography of the road at night. Signal yellow (road marking) carries the fresh-news ticker and focus; recall red is used only for recalls; makes appear as EU number plates with their logos. Light and dark themes, responsive from 320 px, motion only as short fades and slides that stop when the reader prefers reduced motion.
 
 Images are CC0 and listed with their authors in `public/credits.json` and on the Sources page. Brand names and logos belong to their owners and are used only to identify the make; Revline is not affiliated with any of them.
 

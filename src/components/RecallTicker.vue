@@ -89,7 +89,7 @@ const paused = ref(false);
   align-items: center;
   gap: 0.4rem;
   font:
-    800 0.95rem/1 'Sora',
+    800 0.95rem/1 var(--font-display),
     sans-serif;
   text-transform: uppercase;
   letter-spacing: 0.04em;

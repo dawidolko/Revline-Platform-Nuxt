@@ -178,7 +178,7 @@ const serious = computed(() => /serious/i.test(props.recall.level ?? ''));
 
 .recall-date {
   font:
-    700 1.02rem/1.25 'Inter',
+    700 1.02rem/1.25 var(--font-text),
     sans-serif;
   color: var(--ink);
 }
@@ -195,7 +195,7 @@ const serious = computed(() => /serious/i.test(props.recall.level ?? ''));
 }
 
 .recall-title {
-  font-family: 'Sora', sans-serif;
+  font-family: var(--font-display), sans-serif;
   font-weight: 800;
   font-size: clamp(1.2rem, 2.2vw, 1.45rem);
   line-height: 1.2;
@@ -295,7 +295,6 @@ const serious = computed(() => /serious/i.test(props.recall.level ?? ''));
 }
 
 .recall-remedy summary {
-  display: list-item;
   min-height: 32px;
   padding-top: 0.2rem;
   font-weight: 600;

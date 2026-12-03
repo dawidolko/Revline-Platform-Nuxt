@@ -287,7 +287,7 @@ useSeo(() => ({
 
 @media (min-width: 1180px) {
   .filters {
-    grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
   }
   .filters > .field:first-child {
     grid-column: 1 / -1;

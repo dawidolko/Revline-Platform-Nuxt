@@ -67,7 +67,7 @@ const heading = computed(() => `h${props.headingLevel ?? 3}`);
 }
 
 .news-title {
-  font-family: 'Inter', sans-serif;
+  font-family: var(--font-text), sans-serif;
   font-weight: 700;
   font-size: 1.2rem;
   line-height: 1.25;
@@ -90,7 +90,7 @@ const heading = computed(() => `h${props.headingLevel ?? 3}`);
 }
 
 .news-big .news-title {
-  font-family: 'Sora', sans-serif;
+  font-family: var(--font-display), sans-serif;
   font-weight: 800;
   font-size: clamp(1.9rem, 4.2vw, 3.1rem);
   line-height: 1.05;

@@ -117,7 +117,7 @@ const sections = ['news', 'recalls', 'garage', 'calendar', 'makes'] as const;
   align-items: center;
   gap: 0.55rem;
   font:
-    800 1.6rem/1 'Sora',
+    800 1.6rem/1 var(--font-display),
     sans-serif;
   letter-spacing: -0.03em;
 }
@@ -224,7 +224,7 @@ const sections = ['news', 'recalls', 'garage', 'calendar', 'makes'] as const;
   background: transparent;
   color: var(--on-asphalt);
   font:
-    600 0.95rem/1 'Inter',
+    600 0.95rem/1 var(--font-text),
     sans-serif;
   cursor: pointer;
 }

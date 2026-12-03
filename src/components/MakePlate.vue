@@ -59,7 +59,7 @@ const isToggle = computed(() => props.pressed !== undefined);
   color: #111418;
   text-decoration: none;
   font:
-    800 1rem/1 'Inter',
+    800 1rem/1 var(--font-text),
     sans-serif;
   text-transform: uppercase;
   letter-spacing: 0.06em;

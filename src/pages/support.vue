@@ -116,7 +116,7 @@ useSeo(() => ({ title: t('support.title'), description: t('support.description')
   background: var(--asphalt);
   color: var(--signal);
   font:
-    800 1.1rem/1 'Sora',
+    800 1.1rem/1 var(--font-display),
     sans-serif;
 }
 

@@ -125,7 +125,7 @@ const keys = computed(() => RELATED[props.current] ?? RELATED.news ?? []);
 
 .next-name {
   font:
-    800 1.08rem/1.2 'Sora',
+    800 1.08rem/1.2 var(--font-display),
     sans-serif;
 }
 

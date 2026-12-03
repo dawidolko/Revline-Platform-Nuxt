@@ -274,7 +274,9 @@
     "serviceSaved": "Service date saved for {car}.",
     "serviceCleared": "Service date cleared for {car}.",
     "showFewer": "Show fewer",
-    "showAll": "Show all {n} recalls"
+    "showAll": "Show all {n} recalls",
+    "preview": "Plate preview",
+    "previewEmpty": "MAKE MODEL YEAR"
   },
   "calendar": {
     "title": "Launch calendar",

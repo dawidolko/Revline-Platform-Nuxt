@@ -274,7 +274,9 @@
     "serviceSaved": "Zapisano datę przeglądu dla {car}.",
     "serviceCleared": "Usunięto datę przeglądu dla {car}.",
     "showFewer": "Pokaż mniej",
-    "showAll": "Pokaż wszystkie wycofania ({n})"
+    "showAll": "Pokaż wszystkie wycofania ({n})",
+    "preview": "Podgląd tablicy",
+    "previewEmpty": "MARKA MODEL ROK"
   },
   "calendar": {
     "title": "Kalendarz premier",

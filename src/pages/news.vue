@@ -352,13 +352,13 @@ useSeo(() => ({ title: t('news.title'), description: t('news.description') }));
 
 .topic-name {
   font:
-    800 1.15rem/1.2 'Sora',
+    800 1.15rem/1.2 var(--font-display),
     sans-serif;
 }
 
 .topic-count {
   font:
-    800 1.6rem/1 'Sora',
+    800 1.6rem/1 var(--font-display),
     sans-serif;
 }
 
@@ -406,7 +406,6 @@ useSeo(() => ({ title: t('news.title'), description: t('news.description') }));
 
 .follow summary {
   font-weight: 600;
-  cursor: pointer;
   min-height: 32px;
 }
 
@@ -442,7 +441,7 @@ useSeo(() => ({ title: t('news.title'), description: t('news.description') }));
 
 .day-lang {
   font:
-    600 0.9rem/1 'Inter',
+    600 0.9rem/1 var(--font-text),
     sans-serif;
   color: var(--ink-soft);
 }

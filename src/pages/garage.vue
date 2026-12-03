@@ -151,6 +151,13 @@ const modelOptions = computed(() => {
   return [...names].sort().slice(0, 300);
 });
 
+const previewLabel = computed(() => {
+  const parts = [make.value ? makeName(make.value) : '', model.value.trim(), year.value || '']
+    .filter(Boolean)
+    .join(' ');
+  return parts || t('garage.previewEmpty');
+});
+
 function submit() {
   error.value = '';
   const name = model.value.trim();
@@ -231,7 +238,7 @@ useSeo(() => ({ title: t('garage.title'), description: t('garage.description') }
             {{ t('garage.hero.recallsLoading') }}
           </p>
           <template v-else>
-            <p class="widget-value">{{ totalMatches }}</p>
+            <p class="widget-value"><OdoValue :value="totalMatches" /></p>
             <p class="widget-text">{{ t('garage.hero.recallsCount', totalMatches) }}</p>
             <p v-if="latestMatch" class="widget-text">
               <time :datetime="latestMatch.recall.date">{{
@@ -277,7 +284,7 @@ useSeo(() => ({ title: t('garage.title'), description: t('garage.description') }
         <form class="add panel" novalidate @submit.prevent="submit">
           <h2 class="add-title">{{ t('garage.addTitle') }}</h2>
           <div class="add-fields">
-            <div class="field">
+            <div class="field field-make">
               <label for="car-make">{{ t('garage.make') }}</label>
               <select
                 id="car-make"
@@ -292,7 +299,7 @@ useSeo(() => ({ title: t('garage.title'), description: t('garage.description') }
                 </option>
               </select>
             </div>
-            <div class="field">
+            <div class="field field-model">
               <label for="car-model">{{ t('garage.model') }}</label>
               <input
                 id="car-model"
@@ -305,9 +312,8 @@ useSeo(() => ({ title: t('garage.title'), description: t('garage.description') }
               <datalist id="car-models">
                 <option v-for="name in modelOptions" :key="name" :value="name" />
               </datalist>
-              <p id="car-model-hint" class="hint muted">{{ t('garage.modelHint') }}</p>
             </div>
-            <div class="field">
+            <div class="field field-year">
               <label for="car-year">{{ t('garage.year') }}</label>
               <input
                 id="car-year"
@@ -320,15 +326,22 @@ useSeo(() => ({ title: t('garage.title'), description: t('garage.description') }
                 aria-describedby="car-error"
               />
             </div>
-            <div class="field">
+            <div class="field field-service">
               <label for="car-service">{{ t('garage.service') }}</label>
               <input id="car-service" v-model="service" class="input" type="date" />
             </div>
-            <div class="add-submit">
-              <button type="submit" class="btn btn-signal">{{ t('garage.add') }}</button>
-            </div>
           </div>
-          <p id="car-error" class="form-error" role="alert">{{ error }}</p>
+          <div class="add-notes">
+            <p id="car-model-hint" class="hint muted">{{ t('garage.modelHint') }}</p>
+            <p id="car-error" class="form-error" role="alert">{{ error }}</p>
+          </div>
+          <div class="add-side">
+            <p class="add-preview-label muted" aria-hidden="true">{{ t('garage.preview') }}</p>
+            <div class="add-preview" aria-hidden="true">
+              <MakePlate :slug="make || undefined" :label="previewLabel" band="PL" />
+            </div>
+            <button type="submit" class="btn btn-signal add-submit">{{ t('garage.add') }}</button>
+          </div>
         </form>
       </section>
 
@@ -441,33 +454,85 @@ useSeo(() => ({ title: t('garage.title'), description: t('garage.description') }
 <style scoped>
 .add {
   display: grid;
+  grid-template-areas: 'title' 'fields' 'notes' 'side';
   gap: 1rem;
   padding: 1.25rem;
+  container-type: inline-size;
 }
 
 .add-title {
-  font-size: 1.6rem;
+  grid-area: title;
+  font-size: 1.5rem;
 }
 
 .add-fields {
+  grid-area: fields;
   display: grid;
   gap: 1rem;
+  min-width: 0;
 }
 
-@media (min-width: 600px) {
+.add-notes {
+  grid-area: notes;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.add-side {
+  grid-area: side;
+}
+
+@container (min-width: 30rem) {
   .add-fields {
-    grid-template-columns: 1fr 1fr;
-    align-items: start;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-@media (min-width: 1280px) {
-  .add-fields {
-    grid-template-columns: 1fr 1.3fr 0.8fr 1fr auto;
+@media (min-width: 820px) {
+  .add {
+    grid-template-columns: minmax(0, 1fr) 15.5rem;
+    grid-template-areas: 'title title' 'fields side' 'notes notes';
+    gap: 1rem 1.5rem;
+    padding: 1.5rem;
   }
-  .add-submit {
-    padding-top: 1.85rem;
+  .add-side {
+    align-self: end;
   }
+}
+
+.add-side {
+  display: grid;
+  align-content: end;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-radius: var(--radius-card);
+  background: var(--asphalt) var(--grain);
+  color: var(--on-asphalt);
+}
+
+.add-preview-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--on-asphalt-soft);
+}
+
+.add-preview {
+  display: flex;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.add-preview :deep(.plate) {
+  max-width: 100%;
+}
+
+.add-preview :deep(.plate-text) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.add-submit {
+  width: 100%;
 }
 
 .hint {
@@ -477,7 +542,10 @@ useSeo(() => ({ title: t('garage.title'), description: t('garage.description') }
 .form-error {
   color: var(--recall);
   font-weight: 600;
-  min-height: 1.5em;
+}
+
+.form-error:empty {
+  display: none;
 }
 
 .car {
@@ -485,6 +553,7 @@ useSeo(() => ({ title: t('garage.title'), description: t('garage.description') }
   gap: 1rem;
   padding-top: 1.5rem;
   border-top: 6px solid var(--ink);
+  border-image: repeating-linear-gradient(115deg, var(--tread) 0 5px, transparent 5px 11px) 6;
 }
 
 .car-head {
@@ -546,14 +615,14 @@ useSeo(() => ({ title: t('garage.title'), description: t('garage.description') }
   align-content: start;
   padding: 0.9rem 1rem;
   border-top: 3px solid #f5c518;
-  border-radius: 4px;
-  background: rgb(18 20 23 / 0.9);
+  border-radius: 0 0 var(--radius-card) var(--radius-card);
+  background: rgb(18 20 23 / 0.9) var(--grain);
   color: #fff;
 }
 
 .widget h2 {
   font:
-    600 0.9rem/1.2 'Inter',
+    600 0.9rem/1.2 var(--font-text),
     sans-serif;
   letter-spacing: 0;
   color: #d3d8dd;
@@ -561,7 +630,7 @@ useSeo(() => ({ title: t('garage.title'), description: t('garage.description') }
 
 .widget-value {
   font:
-    800 2.3rem/1 'Sora',
+    800 2rem/1 var(--font-display),
     sans-serif;
 }
 
@@ -606,6 +675,6 @@ useSeo(() => ({ title: t('garage.title'), description: t('garage.description') }
 }
 
 .service .input {
-  width: auto;
+  width: 11.5rem;
 }
 </style>

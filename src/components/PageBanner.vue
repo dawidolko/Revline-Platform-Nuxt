@@ -33,7 +33,10 @@ const { t, locale } = useI18n();
     <div class="banner-scrim" aria-hidden="true" />
     <div class="wrap banner-body" :class="{ 'has-figures': figures?.length }">
       <div class="banner-text">
-        <p v-if="kicker" class="banner-kicker">{{ kicker }}</p>
+        <p v-if="kicker" class="banner-kicker">
+          <span class="banner-kicker-band" aria-hidden="true">PL</span
+          ><span class="banner-kicker-text">{{ kicker }}</span>
+        </p>
         <h1 class="banner-title">{{ title }}</h1>
         <p v-if="lede" class="banner-lede">{{ lede }}</p>
         <p v-if="source" class="banner-meta">
@@ -47,8 +50,9 @@ const { t, locale } = useI18n();
       </div>
       <dl v-if="figures?.length" class="banner-figures" :aria-label="t('toc.facts')">
         <div v-for="figure in figures" :key="figure.label" class="figure">
+          <span class="tacho" aria-hidden="true" />
           <dt>{{ figure.label }}</dt>
-          <dd>{{ figure.value }}</dd>
+          <dd><OdoValue :value="figure.value" /></dd>
         </div>
       </dl>
     </div>
@@ -114,10 +118,24 @@ const { t, locale } = useI18n();
   display: grid;
   align-content: start;
   gap: 0.2rem;
-  padding: 0.75rem 0.9rem;
+  padding: 0 0.9rem 0.75rem;
+  border-radius: 0 0 var(--radius-card) var(--radius-card);
+  background: rgb(13 15 18 / 78%) var(--grain);
+}
+
+.figure:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.figure dd :deep(.odo-text) {
+  display: block;
+  font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+  line-height: 1.2;
+}
+
+.figure .tacho {
+  margin: 0 -0.9rem 0.4rem;
   border-top: 3px solid #f5c518;
-  border-radius: 4px 4px 10px 10px;
-  background: rgb(13 15 18 / 72%);
 }
 
 .figure dt {
@@ -129,7 +147,7 @@ const { t, locale } = useI18n();
 .figure dd {
   margin: 0;
   font:
-    800 clamp(1.2rem, 2.4vw, 1.55rem) / 1.15 'Sora',
+    800 clamp(1.2rem, 2.4vw, 1.55rem) / 1.15 var(--font-display),
     sans-serif;
   font-variant-numeric: tabular-nums;
   color: #fff;
@@ -143,14 +161,33 @@ const { t, locale } = useI18n();
 }
 
 .banner-kicker {
+  display: inline-flex;
+  align-items: stretch;
   justify-self: start;
-  padding: 0.25rem 0.75rem;
-  border: 1px solid rgb(245 197 24 / 55%);
-  border-radius: 999px;
-  background: rgb(13 15 18 / 55%);
-  font-weight: 700;
-  font-size: 0.88rem;
-  color: #f5c518;
+  overflow: hidden;
+  border: 2px solid #111418;
+  border-radius: 5px;
+  background: #fff;
+  color: #111418;
+  font:
+    700 0.95rem/1 var(--font-display),
+    sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.banner-kicker-band {
+  display: flex;
+  align-items: flex-end;
+  padding: 0.5rem 0.3rem 0.2rem;
+  background: var(--plate-blue);
+  color: #fff;
+  font:
+    600 0.6rem/1 var(--font-text),
+    sans-serif;
+}
+
+.banner-kicker-text {
+  padding: 0.45rem 0.7rem 0.4rem 0.6rem;
 }
 
 .banner-title {

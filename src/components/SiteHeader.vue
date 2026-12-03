@@ -123,7 +123,7 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
 
 <style scoped>
 .site-header {
-  background: var(--asphalt);
+  background: var(--asphalt) var(--grain);
   color: var(--on-asphalt);
 }
 
@@ -153,16 +153,16 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
   width: 36px;
   height: 36px;
   flex: none;
-  border-radius: 8px;
+  border-radius: var(--radius-control);
   background: var(--signal);
   color: var(--signal-ink);
 }
 
 .wordmark-name {
   font:
-    800 1.75rem/1 'Sora',
+    800 1.6rem/1 var(--font-display),
     sans-serif;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.02em;
 }
 
 .wordmark-tag {
@@ -200,11 +200,11 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  min-height: 44px;
+  min-height: var(--control-h);
   padding: 0 0.8rem;
-  border-radius: 8px;
+  border-radius: var(--radius-control);
   font:
-    600 0.98rem/1 'Inter',
+    600 0.98rem/1 var(--font-text),
     sans-serif;
   text-decoration: none;
   color: var(--on-asphalt);
@@ -240,7 +240,7 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
   background: var(--recall-solid);
   color: #fff;
   font:
-    700 0.8rem/1 'Inter',
+    700 0.8rem/1 var(--font-text),
     sans-serif;
 }
 
@@ -253,20 +253,27 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
 
 .lang-switch {
   display: flex;
+  height: var(--control-h);
+  margin: 0;
   padding: 3px;
-  border-radius: 9px;
+  border: 1.5px solid #3a414a;
+  border-radius: var(--radius-control);
   background: var(--asphalt-2);
+}
+
+.lang-switch:hover {
+  border-color: var(--signal);
 }
 
 .lang-switch a,
 .lang-current {
   display: grid;
   place-items: center;
-  min-width: 44px;
-  min-height: 38px;
-  border-radius: 6px;
+  min-width: 40px;
+  height: 100%;
+  border-radius: 3px;
   font:
-    700 0.85rem/1 'Inter',
+    700 0.85rem/1 var(--font-text),
     sans-serif;
   letter-spacing: 0.04em;
   text-decoration: none;
@@ -275,22 +282,23 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
 
 .lang-switch a:hover {
   color: var(--on-asphalt);
+  background: #2c323a;
 }
 
 .lang-current {
-  background: var(--on-asphalt);
-  color: var(--asphalt);
+  background: var(--signal);
+  color: var(--signal-ink);
 }
 
 :deep(.icon-btn) {
   display: grid;
   place-items: center;
-  width: 44px;
-  height: 44px;
-  border: 1.5px solid var(--asphalt-2);
-  border-radius: 9px;
+  width: var(--control-h);
+  height: var(--control-h);
+  border: 1.5px solid #3a414a;
+  border-radius: var(--radius-control);
   background: var(--asphalt-2);
-  color: var(--on-asphalt);
+  color: var(--signal);
   cursor: pointer;
   transition: border-color 150ms ease;
 }
@@ -299,24 +307,32 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
   border-color: var(--signal);
 }
 
+:deep(.icon-btn:active) {
+  background: #2c323a;
+}
+
 .lane {
   height: 4px;
   background: repeating-linear-gradient(90deg, var(--signal) 0 28px, transparent 28px 46px)
     var(--asphalt);
 }
 
+.menu-btn:hover {
+  border-color: var(--signal);
+}
+
 .menu-btn {
   display: none;
   align-items: center;
   gap: 0.45rem;
-  min-height: 44px;
+  height: var(--control-h);
   padding: 0 0.9rem;
-  border: 1.5px solid var(--on-asphalt-soft);
-  border-radius: 9px;
-  background: transparent;
+  border: 1.5px solid #3a414a;
+  border-radius: var(--radius-control);
+  background: var(--asphalt-2);
   color: var(--on-asphalt);
   font:
-    600 1rem/1 'Inter',
+    600 1rem/1 var(--font-text),
     sans-serif;
   cursor: pointer;
 }
@@ -357,7 +373,7 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
   min-height: 56px;
   border-bottom: 1px solid var(--asphalt-2);
   font:
-    700 1.3rem/1 'Sora',
+    700 1.3rem/1 var(--font-display),
     sans-serif;
   color: var(--on-asphalt);
   text-decoration: none;

@@ -200,7 +200,7 @@ const widest = (row: { now: number; before: number }) => Math.max(row.now, row.b
 .bar-line strong,
 .top-list strong {
   text-align: right;
-  font-family: 'Sora', sans-serif;
+  font-family: var(--font-display), sans-serif;
 }
 
 .top-list {

@@ -143,16 +143,38 @@ onBeforeUnmount(() => observer?.disconnect());
 
 .toc-mobile {
   border: 1px solid var(--line-soft);
-  border-radius: 10px;
+  border-radius: var(--radius-card);
   background: var(--surface);
   box-shadow: var(--shadow-card);
 }
 
 .toc-mobile summary {
-  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: var(--control-h);
   padding: 0.7rem 1rem;
   font-weight: 700;
+  list-style: none;
   cursor: pointer;
+}
+
+.toc-mobile summary::before {
+  display: none;
+}
+
+.toc-mobile summary::after {
+  content: '';
+  flex: none;
+  width: 14px;
+  height: 14px;
+  background: var(--chevron) center / 14px no-repeat;
+  transition: transform 150ms ease;
+}
+
+.toc-mobile[open] summary::after {
+  transform: rotate(180deg);
 }
 
 .toc-mobile ul,

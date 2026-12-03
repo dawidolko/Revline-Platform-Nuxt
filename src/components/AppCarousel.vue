@@ -150,8 +150,8 @@ onBeforeUnmount(() => {
   place-items: center;
   width: 44px;
   height: 44px;
-  border: 1.5px solid var(--ink);
-  border-radius: 50%;
+  border: 1.5px solid var(--ink-soft);
+  border-radius: var(--radius-control);
   background: var(--surface);
   color: var(--ink);
   cursor: pointer;
@@ -165,8 +165,13 @@ onBeforeUnmount(() => {
   color: var(--bg);
 }
 
+.carousel-btn:active:not(:disabled) {
+  background: var(--ink-soft);
+}
+
 .carousel-btn:disabled {
   opacity: 0.35;
+  cursor: default;
 }
 
 .flip {
@@ -189,6 +194,11 @@ onBeforeUnmount(() => {
   scroll-padding-inline: 0.1rem;
   scrollbar-width: thin;
   scrollbar-color: var(--line) transparent;
+  mask-image: linear-gradient(90deg, #000 calc(100% - 3rem), transparent);
+}
+
+.carousel-track > :deep(li:last-child) {
+  margin-right: 3rem;
 }
 
 .carousel-track:focus-visible {

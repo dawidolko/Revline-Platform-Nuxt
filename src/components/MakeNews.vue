@@ -102,7 +102,7 @@ const localePath = useLocalePath();
   border-radius: 6px;
   background: var(--surface);
   font:
-    800 0.95rem/1 'Sora',
+    800 0.95rem/1 var(--font-display),
     sans-serif;
 }
 
