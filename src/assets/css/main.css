@@ -634,6 +634,12 @@ button:disabled {
   scroll-margin-top: 1.5rem;
 }
 
+@media (min-width: 1080px) {
+  [id] {
+    scroll-margin-top: 4.5rem;
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;

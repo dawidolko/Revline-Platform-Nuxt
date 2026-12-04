@@ -1,7 +1,8 @@
 <!--
-  The frame of a long inner page: a sticky "On this page" list on desktop
-  that follows the reader (scroll-spy), a collapsible bar on small screens,
-  and the page content beside it. The list links to the section ids, marks the
+  The frame of a long inner page: a sticky "On this page" strip on desktop,
+  drawn as a lane of asphalt with the current section marked by a signal-yellow
+  road line, that follows the reader (scroll-spy), a collapsible bar on small
+  screens, and the page content at full width below it. The list links to the section ids, marks the
   current section with aria-current="location", slides an indicator between
   entries, and updates the address hash as the reader scrolls. Section ids get
   a scroll margin so a jump lands below the sticky header.
@@ -112,33 +113,12 @@ onBeforeUnmount(() => observer?.disconnect());
   padding-bottom: 4rem;
 }
 
-@media (min-width: 1080px) {
-  .shell {
-    grid-template-columns: 13.5rem minmax(0, 1fr);
-    gap: 3rem;
-  }
-}
-
 .shell-main {
   min-width: 0;
 }
 
 .toc-desktop {
   display: none;
-}
-
-@media (min-width: 1080px) {
-  .toc {
-    position: sticky;
-    top: 1.25rem;
-    align-self: start;
-  }
-  .toc-mobile {
-    display: none;
-  }
-  .toc-desktop {
-    display: block;
-  }
 }
 
 .toc-mobile {
@@ -242,6 +222,71 @@ onBeforeUnmount(() => observer?.disconnect());
 @keyframes toc-in {
   from {
     transform: scaleY(0);
+  }
+}
+@media (min-width: 1080px) {
+  .shell {
+    padding-top: 0;
+  }
+
+  .toc {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    align-self: start;
+    background: var(--asphalt);
+    box-shadow: 0 0 0 100vmax var(--asphalt);
+    clip-path: inset(0 -100vmax);
+  }
+
+  .toc-mobile {
+    display: none;
+  }
+
+  .toc-desktop {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .toc-desktop .toc-title {
+    margin: 0;
+    color: var(--on-asphalt-soft);
+    white-space: nowrap;
+  }
+
+  .toc-desktop ul {
+    display: flex;
+    gap: 0.25rem;
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+
+  .toc-desktop a {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 0.9rem;
+    border-left: 0;
+    border-bottom: 3px solid transparent;
+    color: var(--on-asphalt-soft);
+    white-space: nowrap;
+  }
+
+  .toc-desktop a:hover {
+    color: var(--on-asphalt);
+    background: var(--asphalt-2);
+  }
+
+  .toc-desktop a[aria-current='location'] {
+    color: var(--on-asphalt);
+    background: transparent;
+    border-radius: 0;
+    border-bottom-color: var(--signal);
+  }
+
+  .toc-desktop a[aria-current='location']::before {
+    display: none;
   }
 }
 </style>
