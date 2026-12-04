@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Inner pages: the "On this page" sidebar becomes a sticky lane of asphalt across the page, the current section marked by a signal-yellow road line, so feeds, recall cards and the garage get the full width. Jumps to a section land below the strip.
+- Garage form checked again at 390, 600, 860, 1024 and 1440 px in both themes: the make list, the date picker and the helper text stay as rebuilt in 1.2.0.
+
 ## 1.2.0 (2026-12-03)
 
 - A pit-garage identity in every detail: Saira cut wide for headings, plates and figures, Archivo for text; figures set as odometer drums under a tachometer scale with a red line; page heads close on a tyre-tread strip; asphalt grain on dark panels; page kickers set as number plates.
