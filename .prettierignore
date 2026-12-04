@@ -8,3 +8,5 @@ public/a11y
 public/fonts
 docs/readme
 .github/FUNDING.yml
+# Search Console verification file: Google checks its exact content.
+google*.html
