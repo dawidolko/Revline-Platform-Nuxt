@@ -120,12 +120,18 @@ function toggleFollow(slug: string) {
     : [...followed.value, slug].sort();
 }
 
-useSeo(() => ({ title: t('news.title'), description: t('news.description') }));
+const trail = useTrail(() => [{ name: t('nav.news'), to: '/news/' }]);
+useSeo(() => ({
+  title: t('news.metaTitle'),
+  description: t('news.description'),
+  breadcrumbs: trail.value,
+}));
 </script>
 
 <template>
   <div>
     <PageBanner
+      :crumbs="trail"
       :figures="facts"
       :photo="PHOTOS.news.name"
       :position="PHOTOS.news.position"

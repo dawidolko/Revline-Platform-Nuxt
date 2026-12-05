@@ -1,7 +1,8 @@
 /*
  * Formatting helpers shared by the pages. Dates are always shown in the
  * Europe/Warsaw time zone, so the prerendered HTML and the browser agree and a
- * page never changes its dates while it hydrates.
+ * page never changes its dates while it hydrates. fitLength picks the first,
+ * longest wording of a title or description that fits the search snippet.
  */
 
 import { FEED_BY_ID } from '#shared/sources';
@@ -81,4 +82,13 @@ export function withSlash(path: string): string {
   const [pathname, rest] = path.split(/(?=[?#])/);
   const clean = pathname?.endsWith('/') ? pathname : `${pathname}/`;
   return `${clean}${rest ?? ''}`;
+}
+
+export function fitLength(candidates: string[], min: number, max: number): string {
+  return (
+    candidates.find((text) => text.length >= min && text.length <= max) ??
+    candidates.find((text) => text.length <= max) ??
+    candidates.at(-1) ??
+    ''
+  );
 }

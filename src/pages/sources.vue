@@ -34,8 +34,10 @@ const sections = computed(() => [
   { id: 'refresh', label: t('sections.refresh') },
 ]);
 
+const trail = useTrail(() => [{ name: t('nav.sources'), to: '/sources/' }]);
 useSeo(() => ({
-  title: t('sources.title'),
+  title: t('sources.metaTitle'),
+  breadcrumbs: trail.value,
   description: t('sources.description'),
   jsonLd: [
     {
@@ -60,6 +62,7 @@ useSeo(() => ({
 <template>
   <div v-if="data">
     <PageBanner
+      :crumbs="trail"
       :figures="facts"
       :photo="PHOTOS.sources.name"
       :position="PHOTOS.sources.position"

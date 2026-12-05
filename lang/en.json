@@ -44,7 +44,7 @@
   },
   "home": {
     "title": "motoring news and car recalls",
-    "description": "Headlines from Polish and international motoring publishers in one place, filtered by make, plus EU Safety Gate and NHTSA recalls for your model.",
+    "description": "Headlines from Polish and international motoring publishers in one place, filtered by make, plus EU Safety Gate and NHTSA recalls for your model. Check yours.",
     "h1": "Motoring news and recalls",
     "allNews": "All news",
     "recalls": "Recalls",
@@ -142,11 +142,12 @@
     "cta": {
       "title": "Is your car on the list?",
       "text": "Add it to the garage in half a minute and see every EU and NHTSA recall that matches it."
-    }
+    },
+    "metaTitle": "Motoring news and car recalls in one place"
   },
   "news": {
     "title": "News",
-    "description": "Headlines from the last two weeks from Polish and international motoring publishers, filtered by make, topic and language.",
+    "description": "Headlines from the last two weeks from Polish and international motoring publishers, filtered by make, topic and source. Pick a make and read the latest news.",
     "intro": "Headlines from the last two weeks. Revline shows the title, a short lead where the publisher allows it, and the link. You read the article at its publisher.",
     "filters": "News filters",
     "search": "Search the headlines",
@@ -173,7 +174,8 @@
     "englishText": "Headlines stay as published and the articles open at the publishers.",
     "topicsTitle": "Topics now",
     "topicsIntro": "How many headlines each topic has and what is newest. A card turns on the topic filter.",
-    "topicShow": "Show: {topic}"
+    "topicShow": "Show: {topic}",
+    "metaTitle": "Motoring news from Poland and around the world"
   },
   "recall": {
     "tag": "Recall",
@@ -195,7 +197,7 @@
   },
   "recalls": {
     "title": "Car recalls",
-    "description": "Vehicle recalls from the EU Safety Gate and the US NHTSA over the last two years: the hazard, the remedy and the models.",
+    "description": "Vehicle recalls from the EU Safety Gate and the US NHTSA over the last two years: the hazard, the remedy and the models affected. Check if your car is listed.",
     "intro": "Motor vehicle alerts from the EU Safety Gate and NHTSA recall campaigns from the last two years. A red sign always means a recall.",
     "filters": "Recall filters",
     "search": "Search a model, a defect or a number",
@@ -213,11 +215,12 @@
     "englishTitle": "NHTSA recalls (USA).",
     "englishText": "The US registry publishes its texts in English only.",
     "topMakes": "Makes with the most recalls",
-    "topMakesIntro": "Counted in the data from both registries. Each card leads to the make page with its recalls."
+    "topMakesIntro": "Counted in the data from both registries. Each card leads to the make page with its recalls.",
+    "metaTitle": "Car recalls from the EU Safety Gate and NHTSA"
   },
   "garage": {
     "title": "Garage",
-    "description": "Save your cars in the browser, with no account, and see whether an EU Safety Gate or NHTSA recall concerns them.",
+    "description": "Save your cars in the browser, with no account and nothing sent anywhere, and see whether an EU Safety Gate or NHTSA recall concerns them. Add your car now.",
     "intro": "Save your cars and Revline shows the recalls that concern them. The garage stays in this browser, with no account.",
     "noscript": "The garage runs in the browser and needs JavaScript. You can still browse every recall on the Recalls page.",
     "addTitle": "Add a car",
@@ -276,20 +279,22 @@
     "showFewer": "Show fewer",
     "showAll": "Show all {n} recalls",
     "preview": "Plate preview",
-    "previewEmpty": "MAKE MODEL YEAR"
+    "previewEmpty": "MAKE MODEL YEAR",
+    "metaTitle": "My garage: check whether your car has a recall"
   },
   "calendar": {
     "title": "Launch calendar",
-    "description": "Announced premieres and market launches of new cars, read from the headlines of motoring publishers.",
+    "description": "Announced premieres and market launches of new cars, read from the headlines of Polish and international motoring publishers. See what is coming to market soon.",
     "intro": "Premieres and market launches the publishers write about. Dates are read from the headlines, so every entry leads to the article that announced it.",
     "upcoming": "Announced dates",
     "none": "No headline from the last two weeks gives a future premiere date.",
     "recent": "Recently revealed",
-    "source": "headlines from the publishers' RSS feeds"
+    "source": "headlines from the publishers' RSS feeds",
+    "metaTitle": "Launch calendar of new cars and premieres"
   },
   "makes": {
     "title": "Makes",
-    "description": "Every make in Revline with its number of headlines and recalls in the current data.",
+    "description": "Every car make in Revline with its number of headlines and recalls in the current data from motoring publishers, Safety Gate and NHTSA. Pick your make to start.",
     "intro": "Pick a make to see its news and its recalls in one place.",
     "news": "no headlines | 1 headline | {n} headlines",
     "recalls": "no recalls | 1 recall | {n} recalls",
@@ -297,11 +302,11 @@
     "popular": "Most active makes",
     "popularIntro": "The makes with the most headlines and recalls in the current data.",
     "all": "All makes",
-    "filter": "Find a make"
+    "filter": "Find a make",
+    "metaTitle": "Car makes: news and recalls for every brand"
   },
   "make": {
     "title": "{make}: news and recalls",
-    "description": "Headlines about {make} from Polish and international publishers, and {make} recalls from the EU Safety Gate and NHTSA.",
     "follow": "Follow in the news",
     "news": "No news | 1 story | {n} stories",
     "recalls": "No recalls | 1 recall | {n} recalls",
@@ -310,12 +315,18 @@
     "allNews": "All news about this make",
     "allRecalls": "All recalls for this make",
     "source": "publishers' RSS feeds, EU Safety Gate, NHTSA",
-    "related": "Other makes in the news now"
+    "related": "Other makes in the news now",
+    "metaTitle1": "{make}: motoring news and car recalls in one place",
+    "metaTitle2": "{make}: latest motoring news and car recalls",
+    "metaTitle3": "{make}: motoring news and car recalls",
+    "description1": "Headlines about {make} from Polish and international motoring publishers, and {make} recalls from the EU Safety Gate and NHTSA. Follow the make and check your car.",
+    "description2": "Headlines about {make} from Polish and international publishers, and {make} recalls from the EU Safety Gate and NHTSA. Follow the make and check your car.",
+    "description3": "{make} headlines from Polish and international publishers and {make} recalls from Safety Gate and NHTSA. Follow the make and check your car."
   },
   "sources": {
     "tableLabel": "Table: {name}",
     "title": "Data sources",
-    "description": "Where Revline gets its headlines and recalls, what it shows from each source, and on what terms.",
+    "description": "Where Revline gets its headlines and car recalls, what it shows from each publisher and register, on what terms and when each last refreshed. See the sources.",
     "intro": "Revline reads the public RSS feeds of publishers and two official recall registries. Each source was checked against its own terms.",
     "feeds": "Motoring publishers",
     "feedsCaption": "RSS feeds, what Revline shows from each, and the result of the last read",
@@ -368,11 +379,12 @@
       "garage_page_hero": "Garage page hero",
       "launch_calendar_header": "Launch calendar header",
       "sources_page_header": "Sources page header"
-    }
+    },
+    "metaTitle": "Data sources: publishers, Safety Gate, NHTSA"
   },
   "support": {
     "title": "Support Revline",
-    "description": "Revline is free, without ads and without tracking. You can support its development through GitHub Sponsors.",
+    "description": "Revline is free, without ads and without tracking, and its headlines and recalls refresh on their own. You can support its development through GitHub Sponsors.",
     "intro": "Revline is free, without ads and without tracking. It will stay that way.",
     "what": "Support buys the time to maintain the data jobs, add new sources and build more of the garage.",
     "free": "Everything on the site works without support and without an account.",
@@ -394,11 +406,12 @@
     "otherTitle": "Help without money",
     "bug": "Report a bug or an accessibility problem",
     "suggest": "Suggest a Polish motoring publisher",
-    "star": "Star the project on GitHub"
+    "star": "Star the project on GitHub",
+    "metaTitle": "Support free motoring news and car recalls"
   },
   "a11y": {
     "title": "Accessibility",
-    "description": "Revline's accessibility statement: the WCAG 2.2 AA standard, how it is checked and what is not perfect yet.",
+    "description": "Revline's accessibility statement: the WCAG 2.2 AA standard, what works, how it is checked and what is not perfect yet. Report anything that blocks you.",
     "intro": "Revline aims to meet WCAG 2.2 at level AA in both themes, light and dark.",
     "doneTitle": "What we do",
     "done1": "Every page has one top-level heading, landmarks and a link to skip the navigation.",
@@ -414,7 +427,8 @@
     "limit3": "The garage needs JavaScript.",
     "contactTitle": "Report a problem",
     "contact": "If something does not work with a screen reader or the keyboard, report it in the",
-    "issues": "GitHub issues"
+    "issues": "GitHub issues",
+    "metaTitle": "Accessibility statement: WCAG 2.2 AA, testing"
   },
   "footer": {
     "about": "Revline gathers motoring headlines and official vehicle recalls. Articles belong to their publishers and you read them there. No ads and no tracking.",
@@ -558,5 +572,9 @@
     "previous": "Previous",
     "next": "Next",
     "hint": "{label}: scroll with the left and right arrow keys"
+  },
+  "breadcrumb": {
+    "label": "Breadcrumb",
+    "home": "Home"
   }
 }

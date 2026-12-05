@@ -3,10 +3,11 @@
   ticker, a live panel, then the magazine cover (lead story, next stories and
   the recalls column), headlines by make, the garage and launch calendar
   teasers, the reader's makes, three topic lists, how it works, a short FAQ, a
-  support card and a closing call to action.
+  support card and a closing call to action. The head carries WebSite, Person,
+  WebApplication and an FAQPage built from the same visible questions.
 -->
 <script setup lang="ts">
-import { SITE_NAME, SITE_URL } from '~/config/site';
+import { AUTHOR_NAME, AUTHOR_URL, SITE_NAME, SITE_URL } from '~/config/site';
 import { PHOTOS } from '#shared/photos';
 import {
   EU_RECALL_HOSTS as EU_HOSTS,
@@ -24,17 +25,29 @@ const { data } = await useFetch('/api/home', {
 });
 const { state: followed } = useStoredState<string[]>('revline.makes', () => []);
 
+const FAQ = [1, 2, 3, 4, 5];
+const AUTHOR = {
+  '@type': 'Person',
+  '@id': `${AUTHOR_URL}/#person`,
+  name: AUTHOR_NAME,
+  url: AUTHOR_URL,
+  jobTitle: 'Fullstack / AI Developer',
+  sameAs: ['https://github.com/dawidolko'],
+};
+
 useSeo(() => ({
-  title: `${SITE_NAME}: ${t('home.title')}`,
+  title: t('home.metaTitle'),
   description: t('home.description'),
   jsonLd: [
     {
       '@type': 'WebSite',
       name: SITE_NAME,
-      url: `${SITE_URL}/`,
-      inLanguage: ['pl-PL', 'en-GB'],
+      url: `${SITE_URL}${locale.value === 'en' ? '/en/' : '/'}`,
+      inLanguage: locale.value === 'en' ? 'en-GB' : 'pl-PL',
       description: t('home.description'),
+      publisher: { '@id': AUTHOR['@id'] },
     },
+    AUTHOR,
     {
       '@type': 'WebApplication',
       name: SITE_NAME,
@@ -43,11 +56,19 @@ useSeo(() => ({
       operatingSystem: 'Any',
       isAccessibleForFree: true,
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'PLN' },
-      author: { '@type': 'Person', name: 'Dawid Olko', url: 'https://dawidolko.pl' },
+      author: { '@id': AUTHOR['@id'] },
+    },
+    {
+      '@type': 'FAQPage',
+      inLanguage: locale.value === 'en' ? 'en-GB' : 'pl-PL',
+      mainEntity: FAQ.map((n) => ({
+        '@type': 'Question',
+        name: t(`home.faq.q${n}`),
+        acceptedAnswer: { '@type': 'Answer', text: t(`home.faq.a${n}`) },
+      })),
     },
   ],
 }));
-
 const topicLists = computed(() =>
   data.value
     ? ([
@@ -250,7 +271,7 @@ const topicLists = computed(() =>
         <h2 id="faq-title">{{ t('home.faq.title') }}</h2>
       </div>
       <div class="faq">
-        <details v-for="n in 5" :key="n" class="card faq-item">
+        <details v-for="n in FAQ" :key="n" class="card faq-item">
           <summary>{{ t(`home.faq.q${n}`) }}</summary>
           <p>{{ t(`home.faq.a${n}`) }}</p>
         </details>

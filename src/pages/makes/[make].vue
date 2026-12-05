@@ -7,7 +7,7 @@ import { photoFor } from '#shared/photos';
 import { newsFirst, recallsFirst } from '#shared/order';
 import type { NewsSnapshot, RecallSnapshot } from '#shared/types';
 
-import { SITE_URL } from '~/config/site';
+import { SITE_NAME, SITE_URL } from '~/config/site';
 
 definePageMeta({ layout: 'wide' });
 
@@ -71,9 +71,30 @@ function toggle() {
     : [...followed.value, slug.value].sort();
 }
 
+const makeLabel = computed(() => data.value?.make.name ?? '');
+const trail = useTrail(() => [
+  { name: t('nav.makes'), to: '/makes/' },
+  { name: makeLabel.value, to: `/makes/${slug.value}/` },
+]);
+const metaTitle = computed(() =>
+  fitLength(
+    [1, 2, 3].map((n) => `${t(`make.metaTitle${n}`, { make: makeLabel.value })} | ${SITE_NAME}`),
+    50,
+    60,
+  ),
+);
+const metaDescription = computed(() =>
+  fitLength(
+    [1, 2, 3].map((n) => t(`make.description${n}`, { make: makeLabel.value })),
+    140,
+    160,
+  ),
+);
+
 useSeo(() => ({
-  title: t('make.title', { make: data.value?.make.name ?? '' }),
-  description: t('make.description', { make: data.value?.make.name ?? '' }),
+  title: metaTitle.value,
+  description: metaDescription.value,
+  breadcrumbs: trail.value,
   jsonLd: [
     {
       '@type': 'CollectionPage',
@@ -89,6 +110,7 @@ useSeo(() => ({
 <template>
   <div v-if="data">
     <PageBanner
+      :crumbs="trail"
       :figures="facts"
       :photo="photo.name"
       :position="photo.position"

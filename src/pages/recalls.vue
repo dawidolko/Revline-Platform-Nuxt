@@ -102,8 +102,10 @@ const shown = computed(() => pager.slice(filtered.value));
 
 watch([source, make, query, order], pager.reset);
 
+const trail = useTrail(() => [{ name: t('nav.recalls'), to: '/recalls/' }]);
 useSeo(() => ({
-  title: t('recalls.title'),
+  title: t('recalls.metaTitle'),
+  breadcrumbs: trail.value,
   description: t('recalls.description'),
   jsonLd: [
     {
@@ -145,6 +147,7 @@ useSeo(() => ({
 <template>
   <div>
     <PageBanner
+      :crumbs="trail"
       :figures="facts"
       :photo="PHOTOS.recalls.name"
       :position="PHOTOS.recalls.position"

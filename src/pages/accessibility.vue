@@ -9,12 +9,18 @@ import { REPO_URL } from '~/config/site';
 definePageMeta({ layout: 'wide' });
 
 const { t } = useI18n();
-useSeo(() => ({ title: t('a11y.title'), description: t('a11y.description') }));
+const trail = useTrail(() => [{ name: t('nav.accessibility'), to: '/accessibility/' }]);
+useSeo(() => ({
+  title: t('a11y.metaTitle'),
+  description: t('a11y.description'),
+  breadcrumbs: trail.value,
+}));
 </script>
 
 <template>
   <div>
     <PageBanner
+      :crumbs="trail"
       photo="window-mountains"
       position="50% 50%"
       :kicker="t('nav.accessibility')"

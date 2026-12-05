@@ -19,12 +19,18 @@ const figures = computed(() => [
   { label: t('support.figPrice'), value: t('support.figPriceValue') },
 ]);
 const uses = ['use1', 'use2', 'use3'] as const;
-useSeo(() => ({ title: t('support.title'), description: t('support.description') }));
+const trail = useTrail(() => [{ name: t('nav.support'), to: '/support/' }]);
+useSeo(() => ({
+  title: t('support.metaTitle'),
+  description: t('support.description'),
+  breadcrumbs: trail.value,
+}));
 </script>
 
 <template>
   <div>
     <PageBanner
+      :crumbs="trail"
       photo="evening-drive"
       position="50% 55%"
       :kicker="t('nav.support')"

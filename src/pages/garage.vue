@@ -212,12 +212,18 @@ function liveDate(value: string) {
   return day && month && yearPart ? formatDate(`${yearPart}-${month}-${day}`, locale.value) : value;
 }
 
-useSeo(() => ({ title: t('garage.title'), description: t('garage.description') }));
+const trail = useTrail(() => [{ name: t('nav.garage'), to: '/garage/' }]);
+useSeo(() => ({
+  title: t('garage.metaTitle'),
+  description: t('garage.description'),
+  breadcrumbs: trail.value,
+}));
 </script>
 
 <template>
   <div>
     <PageBanner
+      :crumbs="trail"
       :figures="facts"
       :photo="PHOTOS.garage.name"
       :position="PHOTOS.garage.position"

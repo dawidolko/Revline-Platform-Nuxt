@@ -1,13 +1,16 @@
 <!--
   The photo banner that opens a page: a licensed photograph behind a dark
-  scrim, a kicker line, the one h1, a lead sentence and room for actions or
+  scrim, the breadcrumb trail, a kicker line, the one h1, a lead sentence and room for actions or
   widgets in the default slot, and a row of live figures from the page's data
   beside the text. The scrim keeps white text above 4.5:1 on any part of the
   photo, and the banner has a fixed minimum height so nothing moves while the
   picture loads.
 -->
 <script setup lang="ts">
+import type { Crumb } from '~/composables/useTrail';
+
 defineProps<{
+  crumbs?: Crumb[];
   photo: string;
   position?: string;
   kicker?: string;
@@ -33,6 +36,16 @@ const { t, locale } = useI18n();
     <div class="banner-scrim" aria-hidden="true" />
     <div class="wrap banner-body" :class="{ 'has-figures': figures?.length }">
       <div class="banner-text">
+        <nav v-if="crumbs && crumbs.length > 1" class="crumbs" :aria-label="t('breadcrumb.label')">
+          <ol>
+            <li v-for="(crumb, index) in crumbs" :key="crumb.path">
+              <NuxtLink v-if="index < crumbs.length - 1" :to="crumb.path">{{
+                crumb.name
+              }}</NuxtLink>
+              <span v-else aria-current="page">{{ crumb.name }}</span>
+            </li>
+          </ol>
+        </nav>
         <p v-if="kicker" class="banner-kicker">
           <span class="banner-kicker-band" aria-hidden="true">PL</span
           ><span class="banner-kicker-text">{{ kicker }}</span>
@@ -158,6 +171,40 @@ const { t, locale } = useI18n();
   .banner-body {
     min-height: 19rem;
   }
+}
+
+.crumbs {
+  font-size: 0.9rem;
+  color: #cfd5db;
+}
+
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.crumbs li + li::before {
+  content: '/';
+  margin-right: 0.5rem;
+  color: #9aa3ab;
+}
+
+.crumbs a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.crumbs a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.crumbs [aria-current='page'] {
+  color: #e6e9ec;
 }
 
 .banner-kicker {
