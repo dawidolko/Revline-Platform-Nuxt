@@ -2,16 +2,36 @@
  * Per-page head tags: the title, the description, the canonical address with
  * its trailing slash, hreflang links to both languages and x-default, Open
  * Graph and Twitter cards with the shared 1200x630 image, the html lang, and
- * any JSON-LD the page passes in.
+ * one JSON-LD @graph with the items the page passes in plus a BreadcrumbList
+ * built from the same trail as the visible breadcrumb. The graph goes through
+ * serializeJsonLd, so no value can close the script element.
  */
 
+import { serializeJsonLd } from '#shared/json-ld';
 import { SITE_NAME, SITE_URL } from '~/config/site';
+import type { Crumb } from './useTrail';
 
 export interface SeoInput {
   title: string;
   description: string;
   jsonLd?: Record<string, unknown>[];
+  breadcrumbs?: Crumb[];
   noindex?: boolean;
+}
+
+function breadcrumbList(trail: Crumb[] | undefined): Record<string, unknown>[] {
+  if (!trail || trail.length < 2) return [];
+  return [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: trail.map((crumb, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: crumb.name,
+        item: `${SITE_URL}${crumb.path}`,
+      })),
+    },
+  ];
 }
 
 export function useSeo(input: SeoInput | (() => SeoInput)) {
@@ -27,6 +47,7 @@ export function useSeo(input: SeoInput | (() => SeoInput)) {
     const canonical = `${SITE_URL}${withSlash(route.path)}`;
     const fullTitle = data.title.includes(SITE_NAME) ? data.title : `${data.title} | ${SITE_NAME}`;
     const image = `${SITE_URL}/og-default.png`;
+    const graph = [...(data.jsonLd ?? []), ...breadcrumbList(data.breadcrumbs)];
     return {
       title: fullTitle,
       htmlAttrs: { lang: locale.value },
@@ -63,14 +84,15 @@ export function useSeo(input: SeoInput | (() => SeoInput)) {
         { name: 'twitter:description', content: data.description, key: 'twitter:description' },
         { name: 'twitter:image', content: image, key: 'twitter:image' },
       ],
-      script: (data.jsonLd ?? []).map((entry, index) => ({
-        type: 'application/ld+json',
-        key: `ld-${index}`,
-        innerHTML: JSON.stringify({ '@context': 'https://schema.org', ...entry }).replace(
-          /</g,
-          '\\u003c',
-        ),
-      })),
+      script: graph.length
+        ? [
+            {
+              type: 'application/ld+json',
+              key: 'ld',
+              innerHTML: serializeJsonLd({ '@context': 'https://schema.org', '@graph': graph }),
+            },
+          ]
+        : [],
     };
   });
 }
