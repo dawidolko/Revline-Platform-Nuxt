@@ -43,12 +43,18 @@ const total = computed(() => filtered.value.length);
 const pager = usePagination(total, '', 25);
 const shown = computed(() => pager.slice(filtered.value));
 watch(filter, pager.reset);
-useSeo(() => ({ title: t('makes.title'), description: t('makes.description') }));
+const trail = useTrail(() => [{ name: t('nav.makes'), to: '/makes/' }]);
+useSeo(() => ({
+  title: t('makes.metaTitle'),
+  description: t('makes.description'),
+  breadcrumbs: trail.value,
+}));
 </script>
 
 <template>
   <div v-if="data">
     <PageBanner
+      :crumbs="trail"
       :figures="facts"
       :photo="PHOTOS.makes.name"
       :position="PHOTOS.makes.position"

@@ -38,12 +38,18 @@ const facts = computed(() => [
   { label: t('facts.updated'), value: formatDateTime(data.value?.generatedAt, locale.value) },
 ]);
 
-useSeo(() => ({ title: t('calendar.title'), description: t('calendar.description') }));
+const trail = useTrail(() => [{ name: t('nav.calendar'), to: '/calendar/' }]);
+useSeo(() => ({
+  title: t('calendar.metaTitle'),
+  description: t('calendar.description'),
+  breadcrumbs: trail.value,
+}));
 </script>
 
 <template>
   <div v-if="data">
     <PageBanner
+      :crumbs="trail"
       :figures="facts"
       :photo="PHOTOS.calendar.name"
       :position="PHOTOS.calendar.position"

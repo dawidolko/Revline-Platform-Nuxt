@@ -44,7 +44,7 @@
   },
   "home": {
     "title": "wiadomości motoryzacyjne i wycofania aut",
-    "description": "Nagłówki z polskich i zagranicznych serwisów motoryzacyjnych w jednym miejscu, filtrowane po markach, oraz wycofania aut z EU Safety Gate i NHTSA dla twojego modelu.",
+    "description": "Nagłówki z polskich i zagranicznych serwisów motoryzacyjnych w jednym miejscu, po markach, oraz wycofania aut z EU Safety Gate i NHTSA. Sprawdź swoje auto.",
     "h1": "Wiadomości motoryzacyjne i wycofania",
     "allNews": "Wszystkie wiadomości",
     "recalls": "Wycofania",
@@ -142,11 +142,12 @@
     "cta": {
       "title": "Czy twoje auto jest na liście?",
       "text": "Dodaj je do garażu w pół minuty i zobacz każde pasujące wycofanie z UE i NHTSA."
-    }
+    },
+    "metaTitle": "Wiadomości motoryzacyjne i wycofania aut w Polsce"
   },
   "news": {
     "title": "Wiadomości",
-    "description": "Nagłówki z ostatnich dwóch tygodni z polskich i zagranicznych serwisów motoryzacyjnych, z filtrami marki, tematu i języka.",
+    "description": "Nagłówki z ostatnich dwóch tygodni z polskich i zagranicznych serwisów motoryzacyjnych, z filtrami marki, tematu i źródła. Wybierz markę i czytaj najnowsze.",
     "intro": "Nagłówki z ostatnich dwóch tygodni. Revline pokazuje tytuł, krótki wstęp tam, gdzie wydawca na to pozwala, i link. Artykuł czytasz u wydawcy.",
     "filters": "Filtry wiadomości",
     "search": "Szukaj w nagłówkach",
@@ -173,7 +174,8 @@
     "englishText": "Tytuły zostawiamy w oryginale, a artykuły otwierają się u zagranicznych wydawców.",
     "topicsTitle": "Tematy teraz",
     "topicsIntro": "Ile nagłówków ma każdy temat i co jest najnowsze. Karta włącza filtr tematu.",
-    "topicShow": "Pokaż: {topic}"
+    "topicShow": "Pokaż: {topic}",
+    "metaTitle": "Wiadomości motoryzacyjne z Polski i ze świata"
   },
   "recall": {
     "tag": "Wycofanie",
@@ -195,7 +197,7 @@
   },
   "recalls": {
     "title": "Wycofania aut",
-    "description": "Wycofania samochodów z unijnego systemu Safety Gate i amerykańskiej NHTSA z ostatnich dwóch lat: zagrożenie, środki naprawcze i modele.",
+    "description": "Wycofania samochodów z unijnego systemu Safety Gate i amerykańskiej NHTSA z ostatnich dwóch lat: zagrożenie, środek zaradczy i modele. Sprawdź swoje auto.",
     "intro": "Ostrzeżenia o pojazdach z unijnego systemu Safety Gate i akcje przywoławcze NHTSA z ostatnich dwóch lat. Czerwony znak zawsze oznacza wycofanie.",
     "filters": "Filtry wycofań",
     "search": "Szukaj modelu, usterki albo numeru",
@@ -213,11 +215,12 @@
     "englishTitle": "Wycofania NHTSA (USA).",
     "englishText": "Amerykański rejestr publikuje opisy tylko po angielsku, więc pokazujemy je w oryginale, z polskimi etykietami.",
     "topMakes": "Marki z największą liczbą wycofań",
-    "topMakesIntro": "Liczone w danych z obu rejestrów. Karta prowadzi do strony marki z jej wycofaniami."
+    "topMakesIntro": "Liczone w danych z obu rejestrów. Karta prowadzi do strony marki z jej wycofaniami.",
+    "metaTitle": "Wycofania aut: Safety Gate UE i NHTSA w USA"
   },
   "garage": {
     "title": "Garaż",
-    "description": "Zapisz swoje auta w przeglądarce, bez konta, i sprawdź, czy dotyczy ich wycofanie z EU Safety Gate albo NHTSA.",
+    "description": "Zapisz swoje auta w przeglądarce, bez konta i bez wysyłania danych, i sprawdź, czy dotyczy ich wycofanie z EU Safety Gate albo NHTSA. Dodaj auto do garażu.",
     "intro": "Zapisz swoje auta, a Revline pokaże wycofania, które ich dotyczą. Garaż zostaje w tej przeglądarce, bez konta.",
     "noscript": "Garaż działa w przeglądarce i potrzebuje włączonego JavaScriptu. Listę wycofań możesz przejrzeć na stronie Wycofania.",
     "addTitle": "Dodaj auto",
@@ -276,20 +279,22 @@
     "showFewer": "Pokaż mniej",
     "showAll": "Pokaż wszystkie wycofania ({n})",
     "preview": "Podgląd tablicy",
-    "previewEmpty": "MARKA MODEL ROK"
+    "previewEmpty": "MARKA MODEL ROK",
+    "metaTitle": "Mój garaż: sprawdź, czy twoje auto ma wycofanie"
   },
   "calendar": {
     "title": "Kalendarz premier",
-    "description": "Zapowiedziane premiery i wejścia na rynek nowych aut, odczytane z nagłówków serwisów motoryzacyjnych.",
+    "description": "Zapowiedziane premiery i wejścia na rynek nowych aut, odczytane z nagłówków polskich i zagranicznych serwisów motoryzacyjnych. Sprawdź, co wkrótce zadebiutuje.",
     "intro": "Premiery i wejścia na rynek, o których piszą serwisy. Daty odczytujemy z nagłówków, więc każda pozycja prowadzi do artykułu, który ją podał.",
     "upcoming": "Zapowiedziane terminy",
     "none": "Żaden nagłówek z ostatnich dwóch tygodni nie podaje przyszłej daty premiery.",
     "recent": "Ostatnio pokazane",
-    "source": "nagłówki z kanałów RSS wydawców"
+    "source": "nagłówki z kanałów RSS wydawców",
+    "metaTitle": "Kalendarz premier i debiutów nowych samochodów"
   },
   "makes": {
     "title": "Marki",
-    "description": "Wszystkie marki w Revline z liczbą nagłówków i wycofań w aktualnych danych.",
+    "description": "Wszystkie marki samochodów w Revline z liczbą nagłówków i wycofań w aktualnych danych z serwisów motoryzacyjnych, Safety Gate i NHTSA. Wybierz swoją markę.",
     "intro": "Wybierz markę, żeby zobaczyć jej wiadomości i wycofania w jednym miejscu.",
     "news": "brak nagłówków | 1 nagłówek | {n} nagłówki | {n} nagłówków",
     "recalls": "brak wycofań | 1 wycofanie | {n} wycofania | {n} wycofań",
@@ -297,11 +302,11 @@
     "popular": "Najaktywniejsze marki",
     "popularIntro": "Marki z największą liczbą nagłówków i wycofań w obecnych danych.",
     "all": "Wszystkie marki",
-    "filter": "Znajdź markę"
+    "filter": "Znajdź markę",
+    "metaTitle": "Marki samochodów: wiadomości i wycofania"
   },
   "make": {
     "title": "{make}: wiadomości i wycofania",
-    "description": "Nagłówki o marce {make} z polskich i zagranicznych serwisów oraz wycofania {make} z EU Safety Gate i NHTSA.",
     "follow": "Obserwuj w wiadomościach",
     "news": "Brak wiadomości | 1 wiadomość | {n} wiadomości | {n} wiadomości",
     "recalls": "Brak wycofań | 1 wycofanie | {n} wycofania | {n} wycofań",
@@ -310,12 +315,18 @@
     "allNews": "Wszystkie wiadomości o tej marce",
     "allRecalls": "Wszystkie wycofania tej marki",
     "source": "kanały RSS wydawców, EU Safety Gate, NHTSA",
-    "related": "Inne marki, o których się teraz pisze"
+    "related": "Inne marki, o których się teraz pisze",
+    "metaTitle1": "{make}: wiadomości motoryzacyjne i wycofania aut",
+    "metaTitle2": "{make}: wiadomości motoryzacyjne i wycofania",
+    "metaTitle3": "{make}: wiadomości i wycofania samochodów",
+    "description1": "Nagłówki o marce {make} z polskich i zagranicznych serwisów motoryzacyjnych oraz wycofania {make} z EU Safety Gate i NHTSA. Obserwuj markę i sprawdź swoje auto.",
+    "description2": "Nagłówki o marce {make} z polskich i zagranicznych serwisów oraz wycofania {make} z EU Safety Gate i NHTSA. Obserwuj markę i sprawdź swoje auto.",
+    "description3": "Nagłówki o {make} z polskich i zagranicznych serwisów oraz wycofania {make} z Safety Gate i NHTSA. Obserwuj markę i sprawdź swoje auto."
   },
   "sources": {
     "tableLabel": "Tabela: {name}",
     "title": "Źródła danych",
-    "description": "Skąd Revline bierze nagłówki i wycofania, co pokazuje z każdego źródła i na jakich zasadach.",
+    "description": "Skąd Revline bierze nagłówki i wycofania aut, co pokazuje z każdego serwisu i rejestru, na jakich zasadach i kiedy były ostatnio odświeżone. Sprawdź źródła.",
     "intro": "Revline zbiera dane z publicznych kanałów RSS wydawców i z dwóch urzędowych rejestrów wycofań. Każde źródło sprawdziliśmy pod kątem jego warunków.",
     "feeds": "Serwisy motoryzacyjne",
     "feedsCaption": "Kanały RSS, co z nich pokazujemy i wynik ostatniego odczytu",
@@ -368,11 +379,12 @@
       "garage_page_hero": "Zdjęcie główne garażu",
       "launch_calendar_header": "Nagłówek kalendarza premier",
       "sources_page_header": "Nagłówek strony źródeł"
-    }
+    },
+    "metaTitle": "Źródła danych: serwisy moto, Safety Gate, NHTSA"
   },
   "support": {
     "title": "Wesprzyj Revline",
-    "description": "Revline jest darmowy, bez reklam i bez śledzenia. Możesz wesprzeć jego rozwój przez GitHub Sponsors.",
+    "description": "Revline jest darmowy, bez reklam i bez śledzenia, a nagłówki i wycofania odświeżają się same. Możesz wesprzeć go przez GitHub Sponsors. Wesprzyj projekt.",
     "intro": "Revline jest darmowy, bez reklam i bez śledzenia. Tak zostanie.",
     "what": "Wsparcie pozwala poświęcić czas na utrzymanie zadań pobierających dane, dodawanie nowych źródeł i kolejne funkcje garażu.",
     "free": "Wszystko na stronie działa bez wsparcia i bez konta.",
@@ -394,11 +406,12 @@
     "otherTitle": "Pomoc bez pieniędzy",
     "bug": "Zgłoś błąd albo problem z dostępnością",
     "suggest": "Zaproponuj polski serwis motoryzacyjny",
-    "star": "Zostaw gwiazdkę na GitHubie"
+    "star": "Zostaw gwiazdkę na GitHubie",
+    "metaTitle": "Wesprzyj darmowe wiadomości i wycofania aut"
   },
   "a11y": {
     "title": "Dostępność",
-    "description": "Deklaracja dostępności Revline: standard WCAG 2.2 AA, jak go sprawdzamy i co jeszcze nie jest idealne.",
+    "description": "Deklaracja dostępności Revline: standard WCAG 2.2 AA, co już działa, jak to sprawdzamy i co jeszcze nie jest idealne. Zgłoś problem z dostępnością.",
     "intro": "Revline ma spełniać WCAG 2.2 na poziomie AA w obu motywach, jasnym i ciemnym.",
     "doneTitle": "Co robimy",
     "done1": "Każda strona ma jeden nagłówek pierwszego stopnia, punkty orientacyjne i link do pominięcia nawigacji.",
@@ -414,7 +427,8 @@
     "limit3": "Garaż wymaga JavaScriptu.",
     "contactTitle": "Zgłoś problem",
     "contact": "Jeśli coś nie działa z czytnikiem ekranu albo klawiaturą, zgłoś to w",
-    "issues": "zgłoszeniach na GitHubie"
+    "issues": "zgłoszeniach na GitHubie",
+    "metaTitle": "Deklaracja dostępności: WCAG 2.2 AA i testy"
   },
   "footer": {
     "about": "Revline zbiera nagłówki motoryzacyjne i urzędowe wycofania aut. Artykuły należą do wydawców i czytasz je u nich. Bez reklam i bez śledzenia.",
@@ -558,5 +572,9 @@
     "previous": "Poprzednie",
     "next": "Następne",
     "hint": "{label}: przewijaj strzałkami w lewo i w prawo"
+  },
+  "breadcrumb": {
+    "label": "Ścieżka nawigacji",
+    "home": "Strona główna"
   }
 }
