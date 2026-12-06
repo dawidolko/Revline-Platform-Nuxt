@@ -126,7 +126,7 @@ Pushes to `main` run the quality gates and publish to GitHub Pages; `refresh-dat
 
 ## Support
 
-Revline is free and has no ads. You can support it through [GitHub Sponsors](https://github.com/sponsors/dawidolko).
+Revline is free and has no ads. You can support it through [GitHub Sponsors](https://github.com/sponsors/dawidolko) or [Buy Coffee](https://buycoffee.to/dawidolko).
 
 ## License
 

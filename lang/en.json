@@ -388,8 +388,6 @@
     "intro": "Revline is free, without ads and without tracking. It will stay that way.",
     "what": "Support buys the time to maintain the data jobs, add new sources and build more of the garage.",
     "free": "Everything on the site works without support and without an account.",
-    "sponsors": "Support on GitHub Sponsors",
-    "patronite": "Support on Patronite",
     "figAds": "Ads",
     "figTrackers": "Tracking scripts",
     "figFeeds": "Sources in one place",
@@ -407,7 +405,8 @@
     "bug": "Report a bug or an accessibility problem",
     "suggest": "Suggest a Polish motoring publisher",
     "star": "Star the project on GitHub",
-    "metaTitle": "Support free motoring news and car recalls"
+    "metaTitle": "Support free motoring news and car recalls",
+    "newTab": "(opens in a new tab)"
   },
   "a11y": {
     "title": "Accessibility",
@@ -441,7 +440,9 @@
     "language": "Language",
     "brands": "Brand names and logos belong to their owners and are used only to identify the make. Revline is not affiliated with any of them.",
     "explore": "Explore",
-    "info": "About the service"
+    "info": "About the service",
+    "supportPitch": "Like it? Support Revline's development.",
+    "install": "Install app"
   },
   "error": {
     "title": "This page does not exist",

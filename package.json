@@ -16,7 +16,7 @@
   },
   "scripts": {
     "dev": "nuxt dev",
-    "build": "nuxt generate && node .tools/scripts/add-redirects.mjs && node .tools/scripts/add-csp.mjs",
+    "build": "nuxt generate && node .tools/scripts/add-redirects.mjs && node .tools/scripts/add-csp.mjs && node .tools/scripts/stamp-sw.mjs .output/public",
     "preview": "npx --yes serve@14.2.4 .output/public -l 3000",
     "postinstall": "nuxt prepare",
     "fetch:news": "node scripts/fetch/news.ts",

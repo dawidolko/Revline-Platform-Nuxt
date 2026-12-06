@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Support: GitHub Sponsors and Buy Coffee (buycoffee.to) as two equal buttons with their marks in the footer, on the front page and on the support page, both opening in a new tab; `.github/FUNDING.yml` carries both.
+- Revline can be installed as an app: a manifest per language with a maskable icon, a service worker that keeps pages and data network-first (offline falls back to the last copy) and caches only hashed build files, a notice with a reload button when a new version is deployed, and an "Install app" button in the footer that appears only where the browser offers installation (with a Share hint on iOS).
 - Search: titles of 50 to 60 and descriptions of 140 to 160 characters on every page in both languages, the make pages picking the longest wording that fits; a visible breadcrumb in every inner banner with a matching BreadcrumbList; WebSite, Person and an FAQPage built from the visible questions on the front page; a lastmod per page in the sitemap from the data it shows.
 - Every JSON-LD block goes through one serializer that escapes `<`, `>`, `&`, U+2028 and U+2029, and the post-build CSP step inserts its tags literally, so `$&` or `$'` in a value stays as written. `npm run test:seo` checks the built heads, JSON-LD and sitemap and runs in `verify`.
 - Inner pages: the "On this page" sidebar becomes a sticky lane of asphalt across the page, the current section marked by a signal-yellow road line, so feeds, recall cards and the garage get the full width. Jumps to a section land below the strip.

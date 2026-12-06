@@ -685,3 +685,53 @@ button:disabled {
     transform: translateY(1px);
   }
 }
+
+.pwa-toast {
+  position: fixed;
+  z-index: 60;
+  inset-inline: 1rem;
+  bottom: 1rem;
+  max-width: 32rem;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0.75rem 0.75rem 1rem;
+  border-left: 6px solid var(--signal);
+  border-radius: var(--radius-card);
+  background: var(--asphalt);
+  color: var(--on-asphalt);
+  box-shadow: var(--shadow-card);
+  font-size: 0.95rem;
+}
+
+.pwa-toast p {
+  flex: 1;
+  margin: 0;
+}
+
+.pwa-toast button {
+  flex: none;
+  min-width: var(--control-h);
+  min-height: var(--control-h);
+  border: 1.5px solid var(--on-asphalt-soft);
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--on-asphalt);
+  font:
+    700 0.95rem/1 var(--font-text),
+    sans-serif;
+  cursor: pointer;
+}
+
+.pwa-toast .pwa-toast-action {
+  padding: 0 1rem;
+  border-color: var(--signal);
+  background: var(--signal);
+  color: var(--signal-ink);
+}
+
+.pwa-toast :focus-visible {
+  outline: 3px solid var(--signal);
+  outline-offset: 2px;
+}

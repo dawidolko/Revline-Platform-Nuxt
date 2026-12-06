@@ -63,8 +63,8 @@ const sections = ['news', 'recalls', 'garage', 'calendar', 'makes'] as const;
       </nav>
       <div class="footer-support">
         <p class="footer-heading">{{ t('footer.support') }}</p>
-        <p class="footer-support-text">{{ t('support.free') }}</p>
-        <SupportLinks buttons />
+        <p class="footer-support-text">{{ t('footer.supportPitch') }}</p>
+        <SupportLinks on-dark />
         <NuxtLink :to="localePath('support')" class="footer-more">{{ t('nav.support') }}</NuxtLink>
       </div>
     </div>
@@ -74,10 +74,25 @@ const sections = ['news', 'recalls', 'garage', 'calendar', 'makes'] as const;
         <a rel="noopener noreferrer" :href="AUTHOR_URL">{{ AUTHOR_NAME }}</a>.
         {{ t('footer.license') }}
       </p>
-      <button type="button" class="to-top" @click="toTop">
-        <span class="to-top-icon" aria-hidden="true"><AppIcon name="arrow" :size="18" /></span>
-        {{ t('footer.top') }}
-      </button>
+      <div class="footer-actions">
+        <button type="button" class="install-app" data-pwa-install>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+            <path
+              d="M12 3v12m-5-5 5 5 5-5M5 20h14"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          {{ t('footer.install') }}
+        </button>
+        <button type="button" class="to-top" @click="toTop">
+          <span class="to-top-icon" aria-hidden="true"><AppIcon name="arrow" :size="18" /></span>
+          {{ t('footer.top') }}
+        </button>
+      </div>
       <p class="footer-brands">{{ t('footer.brands') }}</p>
     </div>
   </footer>
@@ -190,12 +205,6 @@ const sections = ['news', 'recalls', 'garage', 'calendar', 'makes'] as const;
   padding: 0.3rem 0;
 }
 
-.site-footer :deep(.btn-signal:hover) {
-  background: var(--on-asphalt);
-  border-color: var(--on-asphalt);
-  color: var(--asphalt);
-}
-
 .footer-bottom {
   display: flex;
   flex-wrap: wrap;
@@ -213,7 +222,8 @@ const sections = ['news', 'recalls', 'garage', 'calendar', 'makes'] as const;
   flex-basis: 100%;
 }
 
-.to-top {
+.to-top,
+.install-app {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
@@ -229,12 +239,27 @@ const sections = ['news', 'recalls', 'garage', 'calendar', 'makes'] as const;
   cursor: pointer;
 }
 
+.footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.install-app {
+  display: none;
+}
+
+html[data-pwa] .install-app {
+  display: inline-flex;
+}
+
 .to-top-icon {
   display: inline-grid;
   transform: rotate(-90deg);
 }
 
-.to-top:hover {
+.to-top:hover,
+.install-app:hover {
   border-color: var(--signal);
   color: var(--signal);
 }

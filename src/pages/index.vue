@@ -285,7 +285,7 @@ const topicLists = computed(() =>
             <h2 id="support-title">{{ t('home.support.title') }}</h2>
             <p>{{ t('home.support.text') }}</p>
           </div>
-          <SupportLinks buttons />
+          <SupportLinks />
         </div>
       </div>
     </section>

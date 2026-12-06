@@ -1,0 +1,24 @@
+{
+  "id": "/",
+  "name": "Revline: wiadomości i wycofania aut",
+  "short_name": "Revline",
+  "description": "Wiadomości motoryzacyjne z wielu serwisów w jednym miejscu oraz wycofania aut z UE i NHTSA.",
+  "lang": "pl-PL",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#16191d",
+  "theme_color": "#16191d",
+  "categories": ["news", "lifestyle"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

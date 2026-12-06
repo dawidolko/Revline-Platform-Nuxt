@@ -38,7 +38,6 @@ export default defineNuxtConfig({
         { rel: 'icon', href: '/favicon.ico', sizes: '32x32' },
         { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' },
         { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
-        { rel: 'manifest', href: '/site.webmanifest' },
         {
           rel: 'preload',
           href: '/fonts/archivo-latin-wght.woff2',
@@ -61,6 +60,7 @@ export default defineNuxtConfig({
             "(function(){document.documentElement.classList.add('js');try{var t=localStorage.getItem('revline.theme');if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})()",
         },
         { key: 'a11y-panel', src: '/a11y/a11y-panel.js', defer: true, 'data-accent': A11Y_ACCENT },
+        { key: 'pwa', src: '/pwa.js', defer: true },
       ],
     },
   },

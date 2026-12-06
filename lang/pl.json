@@ -388,8 +388,6 @@
     "intro": "Revline jest darmowy, bez reklam i bez śledzenia. Tak zostanie.",
     "what": "Wsparcie pozwala poświęcić czas na utrzymanie zadań pobierających dane, dodawanie nowych źródeł i kolejne funkcje garażu.",
     "free": "Wszystko na stronie działa bez wsparcia i bez konta.",
-    "sponsors": "Wesprzyj na GitHub Sponsors",
-    "patronite": "Wesprzyj na Patronite",
     "figAds": "Reklamy",
     "figTrackers": "Skrypty śledzące",
     "figFeeds": "Źródła w jednym miejscu",
@@ -407,7 +405,8 @@
     "bug": "Zgłoś błąd albo problem z dostępnością",
     "suggest": "Zaproponuj polski serwis motoryzacyjny",
     "star": "Zostaw gwiazdkę na GitHubie",
-    "metaTitle": "Wesprzyj darmowe wiadomości i wycofania aut"
+    "metaTitle": "Wesprzyj darmowe wiadomości i wycofania aut",
+    "newTab": "(otwiera się w nowej karcie)"
   },
   "a11y": {
     "title": "Dostępność",
@@ -441,7 +440,9 @@
     "language": "Język",
     "brands": "Nazwy i logotypy marek należą do ich właścicieli i służą wyłącznie do oznaczenia marki. Revline nie jest z żadną z nich powiązany.",
     "explore": "Przeglądaj",
-    "info": "O serwisie"
+    "info": "O serwisie",
+    "supportPitch": "Podoba Ci się? Wesprzyj rozwój Revline.",
+    "install": "Zainstaluj aplikację"
   },
   "error": {
     "title": "Nie ma takiej strony",

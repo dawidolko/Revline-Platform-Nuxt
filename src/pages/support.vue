@@ -54,7 +54,7 @@ useSeo(() => ({
       <aside class="support-card" aria-labelledby="support-give">
         <h2 id="support-give">{{ t('support.giveTitle') }}</h2>
         <p>{{ t('support.free') }}</p>
-        <SupportLinks buttons />
+        <SupportLinks />
         <h3 class="other-title">{{ t('support.otherTitle') }}</h3>
         <ul class="other">
           <li>
