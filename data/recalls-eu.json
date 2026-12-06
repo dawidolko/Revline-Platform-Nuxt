@@ -1,9 +1,71 @@
 {
- "generatedAt": "2026-12-01T17:11:30.818Z",
+ "generatedAt": "2026-12-06T17:53:21.604Z",
  "source": "eu",
- "sourceUpdated": "2026-11-27",
- "lastReport": "Report-2026-47",
+ "sourceUpdated": "2026-12-04",
+ "lastReport": "Report-2026-48",
  "items": [
+  {
+   "id": "SR/03464/26",
+   "source": "eu",
+   "date": "2026-12-02",
+   "makes": [
+    "genesis"
+   ],
+   "brand": "Genesis",
+   "models": [
+    {
+     "name": "G80, G90, GV80"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Passenger car",
+     "hazard": "The union nuts on the fuel rail are not sufficiently tightened to the specified torque, which can result in fuel leakage, increasing the risk of fire. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Importer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 27/10/2026",
+     "riskType": "Fire"
+    },
+    "pl": {
+     "product": "Samochód osobowy",
+     "hazard": "Nakrętki związkowe na szynie paliwowej nie są wystarczająco dokręcone do określonego momentu obrotowego, co może spowodować wyciek paliwa, zwiększając ryzyko pożaru. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Importer\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 27/10/2026",
+     "riskType": "Pożar"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119851",
+   "level": "Serious risk",
+   "country": "Germany",
+   "production": "10.03.2020 - 11.08.2025"
+  },
+  {
+   "id": "SR/03347/26",
+   "source": "eu",
+   "date": "2026-12-01",
+   "makes": [],
+   "brand": "Ricon",
+   "models": [
+    {
+     "name": "R1209, R1209-E, R1209-L, R17740"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Vehicle part/transfer aid",
+     "hazard": "The transfer aid (located under the vehicle seat) may move unintentionally under load because the gearbox is not locked. This could cause injuries to the users. The product does not comply with the General Product Safety Regulation.",
+     "remedy": "Type of economic operator taking notified measure(s): Exporter\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 06/11/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Część pojazdu/pomoc na przeniesienie",
+     "hazard": "Urządzenie wspomagające przenoszenie (znajdujące się pod siedzeniem pojazdu) może poruszać się w sposób niezamierzony pod obciążeniem, ponieważ skrzynia biegów nie jest zablokowana. Może to spowodować obrażenia u użytkowników. Produkt nie jest zgodny z rozporządzeniem w sprawie ogólnego bezpieczeństwa produktów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Eksporter\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 06/11/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119688",
+   "level": "Serious risk",
+   "country": "Germany",
+   "production": "1.1.2004 - 31.05.2024"
+  },
   {
    "id": "SR/01938/26",
    "source": "eu",
