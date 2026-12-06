@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T19:15:05.508Z",
+ "generatedAt": "2026-12-06T00:58:55.253Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -70,7 +70,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 142
+   "count": 141
   },
   {
    "id": "motor1",
@@ -90,6 +90,229 @@
  ],
  "items": [
   {
+   "id": "956fadcaaf51",
+   "title": "BMW Wins in 32% BEV Share European Market — October EV Sales Update",
+   "url": "https://cleantechnica.com/2026/12/05/bmw-wins-in-32-bev-share-european-market-october-ev-sales-update/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-06T00:43:16.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "BEVs remain in high demand in Europe, with pure electrics reaching a record 32% share last month thanks to 358,000 fully electric passenger cars being registered in Europe. That is a 53%(!) increase…"
+  },
+  {
+   "id": "e83a3a8535c4",
+   "title": "Wilbur Wright Trained The First Military Pilots At America's Oldest Airport",
+   "url": "https://www.jalopnik.com/2332667/first-military-pilots-trained-at-americas-oldest-airport/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-06T00:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "The Wright brothers are known for their legendary contributions to flying. However, they also trained the nation's first military pilots. Here's the story."
+  },
+  {
+   "id": "1b9700f8f6ee",
+   "title": "5 Vehicles That Are Better Rated In GPM (Gallons Per Mile) Instead Of MPG",
+   "url": "https://www.jalopnik.com/2330493/vehicles-consume-gpm-gallons-per-mile-not-miles-per-gallon/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-05T23:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Yes, gas is expensive these days, but spare a thought for the vehicles that are so thirsty they can't even cover a single mile on a full gallon of fuel."
+  },
+  {
+   "id": "7debfbf234c3",
+   "title": "600 Miles In Ram's TRX Revealed What The First Drive Couldn't",
+   "url": "https://www.carscoops.com/2335787/2027-ram-trx-review/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-05T23:00:00.000Z",
+   "makes": [
+    "ram"
+   ],
+   "topics": [
+    "launch",
+    "test"
+   ],
+   "lead": "Between a brief first drive and longer-term review, we've had a chance to put the 2027 Ram TRX through its paces, and have been left largely impressed."
+  },
+  {
+   "id": "1bc98dcc5602",
+   "title": "Porsche Penske Motorsport targets IMSA GTP title return with revised 2027 lineup",
+   "url": "https://www.motorsport.com/imsa/news/porsche-penske-motorsport-targets-imsa-gtp-title-return-with-revised-2027-lineup/10880844/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-05T22:18:35.000Z",
+   "makes": [
+    "cadillac",
+    "porsche"
+   ],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "65080a34a75c",
+   "title": "Xpeng puts a bullish price on its consumer humanoid robots",
+   "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-05T22:16:15.000Z",
+   "makes": [
+    "xpeng"
+   ],
+   "topics": [],
+   "lead": "XPeng chairman and CEO He Xiaopeng is bullish about the prospects of his new humanoid robots, predicting the company’s profits from robot sales would surpaass those of its automotive business in the…"
+  },
+  {
+   "id": "5348b8be8bff",
+   "title": "Women Are Half As Likely As Men To Buy EVs, And The Reasons Why Is Depressing",
+   "url": "https://www.jalopnik.com/2334961/women-half-likely-men-ev-buying/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-05T22:05:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Going purely on stereotypes, you'd think women would be more interested in electric vehicles than men."
+  },
+  {
+   "id": "836c49c8221b",
+   "title": "Jalopnik Readers Have Lots Of Pets Named After Cars",
+   "url": "https://www.jalopnik.com/2331444/do-your-pets-have-car-related-names-reader-answers/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-05T21:45:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "We asked for your car-related pet names, and the responses were purrfect."
+  },
+  {
+   "id": "4370f62eb160",
+   "title": "9 Unsettling Ways AI Is Warping The Dealership Experience",
+   "url": "https://www.jalopnik.com/2331935/unsettling-ways-ai-warps-dealership-experience/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-05T21:45:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Who among us doesn't enjoy being fleeced at a car dealership? AI is here to help you part with your money even faster, but in, like, a really personalized way."
+  },
+  {
+   "id": "8080a891dce9",
+   "title": "How Does Google Maps Know The Speed Limit (And Can You Trust It)?",
+   "url": "https://www.jalopnik.com/2332505/how-google-maps-knows-speed-limit/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-05T21:05:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Does Google have some sort of magic that lets it know what the speed limit is, all around the world? The answer is considerably more mundane."
+  },
+  {
+   "id": "93aca2832db8",
+   "title": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
+   "url": "https://electrek.co/2026/12/05/forbidden-fruit-buick-hybrid-minivan-gets-738-hp-250-mile-electric-only-range/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-05T21:02:41.000Z",
+   "makes": [
+    "buick"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Buick opened the order books for the all-new GL8 ENCASA plug-in hybrid minivan at China’s Auto Guangzhou this week, and its 738 hp, long-range PHEV powertrain is a painful reminder of all the nice…"
+  },
+  {
+   "id": "b4744419cec2",
+   "title": "Low Gear In An Automatic Car: When You Actually Need It",
+   "url": "https://www.carscoops.com/2331704/how-and-when-to-use-low-gear-automatic-car/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-05T21:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Many drivers never need to shift an automatic car past Drive. But certain circumstances make it worth shifting into Low gear, L, 1, or whatever it's labeled."
+  },
+  {
+   "id": "0b530db687a5",
+   "title": "Od 1 stycznia nowe kary dla kierowców. Jeden dzień kosztuje 1980 zł",
+   "url": "https://motoryzacja.interia.pl/porady/news-od-1-stycznia-nowe-kary-dla-kierowcow-jeden-dzien-kosztuje-1,nId,23583750",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-05T20:35:05.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "0a793a2b2b70",
+   "title": "These Are The Most Common Complaints From Rivian Owners",
+   "url": "https://www.jalopnik.com/2332493/rivian-owners-common-complaints/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-05T20:25:00.000Z",
+   "makes": [
+    "rivian"
+   ],
+   "topics": [],
+   "lead": "Rivian hasn't been in business for long, but it's made a name for itself. Not all of its reputation is positive, though, and these are owners' main complaints."
+  },
+  {
+   "id": "041e02990952",
+   "title": "I Now Accidentally Own An Ultra-Rare Yamaha RX50 Midnight Special",
+   "url": "https://www.jalopnik.com/2334730/ultra-rare-yamaha-rx50-midnight-special/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-05T20:05:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "I'm honestly just excited to have this tiny, unique bike to cruise around the farm fields next riding season."
+  },
+  {
+   "id": "f2726600c7b6",
+   "title": "Najwięksi przegrani najnowszego raportu TUV 2027. Te samochody lepiej sprawdź dwa razy",
+   "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/ktore-samochody-sa-najbardziej-awaryjne-najwieksi-przegrani-raportu-tuv-2027/7rklp8l",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-05T20:01:00.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": [
+    "test"
+   ]
+  },
+  {
+   "id": "e731bd522fcb",
+   "title": "V6 Vs. Turbo 4-Cylinder: Which Engine Makes More Sense For Reliability?",
+   "url": "https://www.carscoops.com/2331223/v6-vs-turbocharged-four-cylinder-engine-reliability/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-05T20:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Small turbo engines can make more power than a naturally aspirated V6. But does boosting an engine that hard take a toll on its reliability?"
+  },
+  {
+   "id": "b6b5ad538a64",
+   "title": "Not All Off-Road Packages Are Created Equal - Here's What Matters",
+   "url": "https://www.jalopnik.com/2332400/off-road-packages-essentials-not-created-equal-no-compromise/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-05T19:05:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Off-road packages are common, but not every set of upgrades is equally useful. These are the features that make a difference when it comes to off-roading."
+  },
+  {
    "id": "5c598557f865",
    "title": "Rozebrali nową Ładę Azimut. Jak rosyjski jest ten samochód? Nie tak, jak obiecuje producent",
    "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/lada-azimut-zaskakuje-po-rozbiorce-pod-rosyjskim-nadwoziem-chinskie-czesci/3mzzhc0",
@@ -108,6 +331,17 @@
    "published": "2026-12-05T19:02:00.000Z",
    "makes": [],
    "topics": []
+  },
+  {
+   "id": "ad5f7773fb69",
+   "title": "5.7L Hemi Reliability: Avoid These Years",
+   "url": "https://www.carscoops.com/2331206/5-7-dodge-hemi-v8-engine-problematic-years/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-05T19:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Don't get stuck with a costly engine repair. See which 5.7L Hemi model years to avoid, what causes the dreaded \"Hemi tick,\" and the safest years to buy."
   },
   {
    "id": "39130c95d5c6",
@@ -131,6 +365,17 @@
     "launch",
     "motorsport"
    ]
+  },
+  {
+   "id": "00d57d8e17c4",
+   "title": "Here Are 7 Questions You're Likely To Receive At A Traffic Stop",
+   "url": "https://www.jalopnik.com/2332088/questions-likely-to-receive-during-traffic-stop/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-05T18:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "When police come up to your window after pulling you over, they often have questions to ask you. Rest assured, they're not just making conversation."
   },
   {
    "id": "9ec67fe31055",
@@ -11316,265 +11561,6 @@
    "lang": "pl",
    "published": "2026-11-30T13:39:00.000Z",
    "makes": [],
-   "topics": []
-  },
-  {
-   "id": "9d9dd03c104f",
-   "title": "Zebrał 68 punktów karnych w minutę. Wszystko nagrały kamery",
-   "url": "https://moto.wp.pl/zebral-68-punktow-karnych-w-minute-wszystko-nagraly-kamery-7356600544540832a",
-   "source": "wp-moto",
-   "lang": "pl",
-   "published": "2026-11-30T13:37:27.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "2077b7845d6b",
-   "title": "Cyber Monday 2026 Green Deals: EVs, e-bikes, power stations, tools, and so much more",
-   "url": "https://electrek.co/2026/11/30/cyber-monday-2026-green-deals-evs-e-bikes-power-stations-tools-more/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-11-30T13:25:20.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ],
-   "lead": "We’re at the end of the month, and Amazon’s Cyber Monday Sale is going strong, which means you’ve got a short while longer to jump on November’s collection of the best Green Deal prices of the year…"
-  },
-  {
-   "id": "a3d3e2b2be4a",
-   "title": "George Russell inspects 'fidget spinner' Mercedes damage as Qatar GP \"sums up our season\"",
-   "url": "https://www.motorsport.com/f1/news/like-a-fidget-spinner-george-russell-reveals-staggering-lap-2-damage-after-saying-qatar-gp-sums-up-/10879413/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-11-30T13:25:01.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": [
-    "test",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "274b78808106",
-   "title": "At $6,950, Is This 1982 Dodge Challenger A Classic Contender?",
-   "url": "https://www.jalopnik.com/2329915/1982-dodge-challenger-for-sale-6950/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-11-30T13:25:00.000Z",
-   "makes": [
-    "dodge",
-    "mitsubishi"
-   ],
-   "topics": [],
-   "lead": "A rebadged Mitsubishi Galant Lambda wearing one of Dodge's most famous nameplates. Is this Challenger worth nearly $7k?"
-  },
-  {
-   "id": "8bb9e2055717",
-   "title": "The seismic repercussions of Marc Marquez’s MotoGP retirement",
-   "url": "https://www.motorsport.com/motogp/news/el-seismo-que-desencadena-la-retirada-de-marc-marquez/10879403/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-11-30T13:01:14.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "7ccf0f10ecd8",
-   "title": "Nissan Confirms Primera EV And Arizon SUV For Latin America In 2027",
-   "url": "https://www.motor1.com/news/817216/nissan-arizon-primera-latin-america/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-11-30T12:59:37.000Z",
-   "makes": [
-    "nissan"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "46e7b7288e42",
-   "title": "Toto Wolff gives Kimi Antonelli green light to race Nordschleife with Max Verstappen",
-   "url": "https://www.motorsport.com/f1/news/toto-wolff-gives-kimi-antonelli-green-light-to-race-nordschleife-with-max-verstappen/10879367/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-11-30T12:46:58.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "21d9f70a6bfe",
-   "title": "802 kWh battery, 447 mile range, and 20 more on order – Scania R45 rolls on",
-   "url": "https://electrek.co/2026/11/30/802-kwh-battery-447-mile-range-and-20-more-on-order-scania-r45-rolls-on/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-11-30T12:38:58.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "With nearly 200 km more range than the Euro-spec Tesla Semi , it’s no wonder Swedish shippers EcoLink and Jula Logistics are doubling down on the Scania R45. The two companies are adding another 20…"
-  },
-  {
-   "id": "74d2a6dd459b",
-   "title": "Toyota Highlander 9X. Pierwsza z takim napędem",
-   "url": "https://moto.wp.pl/toyota-highlander-9x-pierwsza-z-takim-napedem-7356588794648736a",
-   "source": "wp-moto",
-   "lang": "pl",
-   "published": "2026-11-30T12:38:19.000Z",
-   "makes": [
-    "toyota"
-   ],
-   "topics": [
-    "launch",
-    "ev"
-   ]
-  },
-  {
-   "id": "7b1d1165d01c",
-   "title": "BMW X5M EV Could Have 900 HP, But The V8 Version Lives On",
-   "url": "https://www.carscoops.com/2330527/bmw-x5m-spy-shots-v8/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-11-30T12:31:57.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": [
-    "test",
-    "ev"
-   ],
-   "lead": "BMW's next X5M has been spied testing in prototype form, and reports say buyers will get the choice between an EV and a 4.4-liter V8"
-  },
-  {
-   "id": "92a6d7d0ef4d",
-   "title": "Najdłuższy OPP w Polsce ruszy o północy. Na A1 mandaty sypały się lawinowo",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-najdluzszy-opp-w-polsce-ruszy-o-polnocy-na-a1-mandaty-sypaly,nId,23581166",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-11-30T12:30:38.000Z",
-   "makes": [],
-   "topics": [
-    "test"
-   ]
-  },
-  {
-   "id": "7c43f4026ab0",
-   "title": "The Oldsmobile Cutlass: A Tragic Drop From Its Best To Worst Sales Years",
-   "url": "https://www.jalopnik.com/2328631/oldsmobile-cutlass-tragic-drop-best-to-worst-sales/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-11-30T12:25:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "In the late 1970s and early 1980s, the Oldsmobile Cutlass in its many forms was America's bestselling car. Then its sales fell like a rock, never to rebound."
-  },
-  {
-   "id": "c2b03d66c989",
-   "title": "Lewis Hamilton claims Ferrari is up to 40bhp down as Frederic Vasseur reveals 2027 rethink",
-   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-claims-ferrari-is-up-to-40-bhp-down-as-frederic-vasseur-reveals-2027-rethink/10879354/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-11-30T12:13:03.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "dc22f4ae7590",
-   "title": "Ryzyko pożaru w Volkswagenach z linii ID, odc. 2137. Akcja na poziomie Unii Europejskiej, ale, ciekawostka, nie dotyczy Polski",
-   "url": "https://elektrowoz.pl/porady/ryzyko-pozaru-w-volkswagenach-z-linii-id-odc-2137-akcja-na-poziomie-unii-europejskiej-ale-ciekawostka-nie-dotyczy-polski/",
-   "source": "elektrowoz",
-   "lang": "pl",
-   "published": "2026-11-30T12:05:28.000Z",
-   "makes": [
-    "volkswagen"
-   ],
-   "topics": [
-    "recall"
-   ],
-   "lead": "Komisja Europejska ogłosiła alert związany z akcją przywoławczą Volkswagenów ID., w tym VW ID.3, ID.4, ID.7, ID. Buzz People (osobowy) i..."
-  },
-  {
-   "id": "774ba3f371f7",
-   "title": "Distracted Driving's Final Boss Caught With 7 Screens On His Dashboard",
-   "url": "https://www.carscoops.com/2330465/distracted-driving-final-boss-caught-7-screens-dashboard/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-11-30T12:00:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "Australian police stopped a minivan whose cockpit looked like a mobile command center, and one of the screens was showing something it shouldn't."
-  },
-  {
-   "id": "fac64475d96d",
-   "title": "Porsche Reunites Its Iconic 911 GT1 Race Cars After 30 Years",
-   "url": "https://www.motor1.com/news/817208/porsche-911-gt1-reunion-evolution/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-11-30T11:58:00.000Z",
-   "makes": [
-    "porsche"
-   ],
-   "topics": []
-  },
-  {
-   "id": "6ab6651e58ad",
-   "title": "Nowe znaki już w grudniu. Poznaliśmy lokalizację pierwszych miejsc",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-nowe-znaki-juz-w-grudniu-poznalismy-lokalizacje-pierwszych-m,nId,23581106",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-11-30T11:35:20.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "4dcc0cd5315d",
-   "title": "Fred Vasseur hits back at Ferrari team orders questions: “Nothing happened today”",
-   "url": "https://www.motorsport.com/f1/news/fred-vasseur-hits-back-at-ferrari-team-orders-questions-nothing-happened-today/10879345/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-11-30T11:35:03.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": []
-  },
-  {
-   "id": "f92abfd15dfa",
-   "title": "Kierowcy dostają fałszywe wezwania do zapłaty. GITD alarmuje",
-   "url": "https://moto.wp.pl/kierowcy-dostaja-falszywe-wezwania-do-zaplaty-gitd-alarmuje-7356569137035424a",
-   "source": "wp-moto",
-   "lang": "pl",
-   "published": "2026-11-30T11:28:36.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "97ca9a452585",
-   "title": "Alfa Romeo o jedną trzecią taniej. Auto pochodzi z Polski",
-   "url": "https://autoblog.spidersweb.pl/alfa-romeo-o-jedna-trzecia-taniej-auto-pochodzi-z-polski",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-11-30T11:17:00.000Z",
-   "makes": [
-    "alfa-romeo"
-   ],
    "topics": []
   }
  ]
