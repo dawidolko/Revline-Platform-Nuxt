@@ -577,5 +577,12 @@
   "breadcrumb": {
     "label": "Ścieżka nawigacji",
     "home": "Strona główna"
+  },
+  "navSupport": {
+    "label": "Wesprzyj",
+    "title": "Wesprzyj projekt",
+    "pitch": "Podoba Ci się? Wesprzyj rozwój",
+    "sponsorsNote": "co miesiąc lub jednorazowo",
+    "coffeeNote": "jednorazowo, BLIK lub kartą"
   }
 }

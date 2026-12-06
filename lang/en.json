@@ -577,5 +577,12 @@
   "breadcrumb": {
     "label": "Breadcrumb",
     "home": "Home"
+  },
+  "navSupport": {
+    "label": "Support",
+    "title": "Support the project",
+    "pitch": "Like it? Support development",
+    "sponsorsNote": "monthly or one-time",
+    "coffeeNote": "one-time, BLIK or card"
   }
 }

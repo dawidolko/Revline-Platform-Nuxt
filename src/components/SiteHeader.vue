@@ -1,9 +1,9 @@
 <!--
   The masthead on an asphalt band: the ticker, the Revline wordmark, the main
-  navigation with the garage badge, a PL/EN switch and the theme switch, and a
-  dashed lane marking under it. Below 720 px the navigation moves into a
-  drawer (a modal dialog: focus stays inside, Escape and a route change
-  close it).
+  navigation with the garage badge, the support pill, a PL/EN switch and the
+  theme switch, and a dashed lane marking under it. Up to 999 px the
+  navigation moves into a drawer (a modal dialog: focus stays inside, Escape
+  and a route change close it) that ends with the two support options.
 -->
 <script setup lang="ts">
 const { t, locale } = useI18n();
@@ -73,6 +73,7 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
         </ul>
       </nav>
       <div class="masthead-tools">
+        <NavSupport />
         <p class="lang-switch">
           <span class="sr-only">{{ t('footer.language') }}:</span>
           <template v-for="code in ['pl', 'en']" :key="code">
@@ -117,6 +118,7 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
           </NuxtLink>
         </li>
       </ul>
+      <NavSupport menu />
     </dialog>
   </header>
 </template>
@@ -176,8 +178,12 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
 }
 
 @media (min-width: 1360px) {
+  .masthead {
+    column-gap: 1rem;
+  }
   .wordmark-tag {
     display: block;
+    max-width: 13.5rem;
   }
 }
 
@@ -228,6 +234,16 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
   height: 3px;
   border-radius: 2px;
   background: var(--signal);
+}
+
+@media (min-width: 1360px) {
+  .nav-link {
+    padding: 0 0.65rem;
+  }
+  .nav-link.router-link-active::after {
+    left: 0.65rem;
+    right: 0.65rem;
+  }
 }
 
 .nav-badge {
@@ -387,13 +403,13 @@ const other = computed(() => (locale.value === 'pl' ? 'en' : 'pl'));
   outline-color: var(--signal);
 }
 
-@media (min-width: 900px) {
+@media (min-width: 1000px) {
   .drawer {
     display: none;
   }
 }
 
-@media (max-width: 899px) {
+@media (max-width: 999px) {
   .menu-btn:not(.drawer-close) {
     display: inline-flex;
   }

@@ -2,6 +2,8 @@
   The footer on the same asphalt as the masthead, under a lane marking: what
   Revline is and is not, the main sections, the pages about the service, the
   support links, the author, the brand notice and a back-to-top button.
+  Below 1360 px the footer ends with room for the floating support and
+  accessibility buttons, so they never cover its last row.
 -->
 <script setup lang="ts">
 import { AUTHOR_NAME, AUTHOR_URL, REPO_URL } from '~/config/site';
@@ -103,6 +105,12 @@ const sections = ['news', 'recalls', 'garage', 'calendar', 'makes'] as const;
   background: var(--asphalt);
   color: var(--on-asphalt);
   padding-bottom: 1.5rem;
+}
+
+@media (max-width: 1360px) {
+  .site-footer {
+    padding-bottom: 8rem;
+  }
 }
 
 .site-footer :focus-visible {

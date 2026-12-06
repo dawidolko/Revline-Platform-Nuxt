@@ -8,7 +8,14 @@ import withNuxt from './.nuxt/eslint.config.mjs';
 
 export default withNuxt(
   {
-    ignores: ['.output/**', 'dist/**', 'data/**', 'public/a11y/**', 'node_modules/**'],
+    ignores: [
+      '.output/**',
+      'dist/**',
+      'data/**',
+      'public/a11y/**',
+      'public/support/**',
+      'node_modules/**',
+    ],
   },
   {
     rules: {

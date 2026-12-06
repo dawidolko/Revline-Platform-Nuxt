@@ -689,8 +689,8 @@ button:disabled {
 .pwa-toast {
   position: fixed;
   z-index: 60;
-  inset-inline: 1rem;
-  bottom: 1rem;
+  inset-inline: 76px 16px;
+  bottom: 16px;
   max-width: 32rem;
   margin-inline: auto;
   display: flex;
