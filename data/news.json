@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T00:58:55.253Z",
+ "generatedAt": "2026-12-06T08:51:39.367Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -70,7 +70,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 141
+   "count": 139
   },
   {
    "id": "motor1",
@@ -89,6 +89,210 @@
   }
  ],
  "items": [
+  {
+   "id": "42c0769a0905",
+   "title": "How Isack Hadjar raised his game in F1: 'Watching the other guys drive made me hungry'",
+   "url": "https://www.motorsport.com/f1/news/how-isack-hadjar-raised-his-game-in-f1-watching-the-other-guys-drive-made-me-hungry/10880849/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-06T08:42:56.000Z",
+   "makes": [],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "5e209b06685c",
+   "title": "Od wtorku rewolucja na stacjach paliw. Benzyna i olej napędowy po tyle",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-od-wtorku-rewolucja-na-stacjach-paliw-benzyna-i-olej-napedow,nId,23583491",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-06T08:35:04.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "2002d5c744b7",
+   "title": "Takiego autobusu Solaris jeszcze nie miał. To zupełnie nowy model",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/polski-solaris-szykuje-zupelnie-nowy-autobus-oto-internova/hwnd84y",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-06T08:32:53.000Z",
+   "makes": [],
+   "topics": [
+    "launch"
+   ]
+  },
+  {
+   "id": "4c5e1cb625f8",
+   "title": "Te tablice miały specjalne przeznaczenie. Trafiały na wybrane auta",
+   "url": "https://autoblog.spidersweb.pl/czarne-tablice-rejestracyjne-wgt",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-06T08:27:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "5a38de7cf0a3",
+   "title": "Will Max Verstappen help Isack Hadjar to his first F1 victory?",
+   "url": "https://www.motorsport.com/f1/news/will-max-verstappen-help-isack-hadjar-to-his-first-f1-win-beating-mclaren-is-the-main-target/10880846/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-06T08:19:26.000Z",
+   "makes": [],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "936837610a02",
+   "title": "Ciężarówki i autobusy pojadą na Białoruś. MSWiA zapowiada otwarcie granicy",
+   "url": "https://autokult.pl/ciezarowki-i-autobusy-pojada-na-bialorus-mswia-zapowiada-otwarcie-granicy,7358635919100352a",
+   "source": "autokult",
+   "lang": "pl",
+   "published": "2026-12-06T07:48:13.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "bfa1f9ed09fb",
+   "title": "Prototypowy autobus powraca do życia. To jedyny egzemplarz",
+   "url": "https://autoblog.spidersweb.pl/neoplan-nb26-3-autobus-pietrowy-prototyp",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-06T07:26:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "f18f2d1dd82f",
+   "title": "Rozgrzewać auto, czy jechać od razu? Odpowiedź jest prosta",
+   "url": "https://autokult.pl/rozgrzewac-auto-czy-jechac-od-razu-odpowiedz-jest-prosta,7358632886417792a",
+   "source": "autokult",
+   "lang": "pl",
+   "published": "2026-12-06T07:24:54.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "9f98dad61c0e",
+   "title": "Limity alkoholu dla rowerzystów mogą zaskoczyć. Polska policja też",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-limity-alkoholu-dla-rowerzystow-moga-zaskoczyc-polska-policj,nId,23581847",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-06T07:11:09.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "b63a8fbbfcc3",
+   "title": "Porównałem wszystkie wersje Toyoty CH-R: dwie hybrydy i elektryczną CH-R+. Wiem, która jest najlepsza",
+   "url": "https://www.auto-swiat.pl/testy/testy-nowych-samochodow/toyota-ch-r-czy-ch-r-porownanie-hybrydy-plug-in-i-elektryka/14jg6m9",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-06T06:27:00.000Z",
+   "makes": [
+    "toyota"
+   ],
+   "topics": [
+    "test",
+    "ev"
+   ]
+  },
+  {
+   "id": "c10ba27c9e42",
+   "title": "Powszechny błąd kierowców zimą. Chodzi o ogrzewanie kabiny",
+   "url": "https://motoryzacja.interia.pl/porady/eksploatacja/news-powszechny-blad-kierowcow-zima-ekspert-wyjasnia-co-robia-zle,nId,23583532",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-06T06:05:02.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "d4824a6292dc",
+   "title": "Zmierzyłem spalanie 30 samochodów różnych klas. Tych danych nie znajdziesz w katalogach",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/zmierzylem-realne-spalanie-30-aut-roznych-klas-tych-danych-nie-znajdziesz-w/51ewm50",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-06T05:56:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "d5570adba86d",
+   "title": "Jeździłem hitem Toyoty z \"polską\" hybrydą. Dlaczego Yaris Cross aż tak dobrze się sprzedaje?",
+   "url": "https://www.auto-swiat.pl/testy/testy-nowych-samochodow/test-toyoty-yaris-cross-po-liftingu-to-drugi-hit-toyoty-z-polska-hybryda/7edctfs",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-06T05:16:00.000Z",
+   "makes": [
+    "toyota"
+   ],
+   "topics": [
+    "test",
+    "ev"
+   ]
+  },
+  {
+   "id": "d8410b58b8b5",
+   "title": "Rewolucja w mandatach. Kierowcy mocniejszych aut mają płacić więcej",
+   "url": "https://motoryzacja.interia.pl/porady/przepisy-drogowe/news-rewolucja-w-mandatach-kierowcy-mocniejszych-aut-maja-placic,nId,23583538",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-06T04:45:01.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "f48e1fc0a63f",
+   "title": "Why SUVs Almost Always Use Liftgates Instead Of Side-Swing Rear Doors",
+   "url": "https://www.jalopnik.com/2333114/suv-liftgate-open-up-not-out-reason/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-06T04:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Nothing quite embodies the spirit of an SUV like a side-swing rear door with a spare tire mounted on it, so why have these become so rare today?"
+  },
+  {
+   "id": "895aabb5274a",
+   "title": "Top Selling Electric Vehicles in the World — 32% EV Share in November!",
+   "url": "https://cleantechnica.com/2026/12/05/top-selling-electric-vehicles-in-the-world-32-ev-share-in-november/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-06T03:00:02.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "BEVs are up again, while PHEVs slowly walk down to extinction. Plugin vehicle registrations were up 8% year over year (YoY) globally in October, ending the month at around 2.08 million units, not…"
+  },
+  {
+   "id": "ac1ef2740ec6",
+   "title": "5 Things To Consider Before Installing A Lift In Your Garage",
+   "url": "https://www.jalopnik.com/2333164/considerations-before-installing-lift-in-garage/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-06T02:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Owning your own lift is a game-changer for any passionate car owner, and this quick list will help you avoid the biggest lift-buying pitfalls."
+  },
+  {
+   "id": "ae06fa767827",
+   "title": "Here's Why Total Loss Claims Are At A Record High Right Now",
+   "url": "https://www.jalopnik.com/2332852/why-total-loss-claims-all-time-high/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-06T00:50:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Research shows that insurance companies are declaring more crashed vehicles as total losses than ever before. Here's what's behind that growing trend."
+  },
   {
    "id": "956fadcaaf51",
    "title": "BMW Wins in 32% BEV Share European Market — October EV Sales Update",
@@ -11337,231 +11541,6 @@
     "ev"
    ],
    "lead": "Amazon’s Cyber Monday Sale is in full swing, giving us a mix of new and ongoing tool Green Deals that won’t be lasting much longer – and we’ve got these and so much more together in our Cyber Monday…"
-  },
-  {
-   "id": "3edfa606567f",
-   "title": "Fabio Quartararo: Yamaha farewell harder than expected after years of frustration",
-   "url": "https://www.motorsport.com/motogp/news/fabio-quartararo-yamaha-farewell-harder-than-expected-after-years-of-frustration/10879374/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-11-30T16:02:20.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "ba748d04649c",
-   "title": "Geely uruchomi produkcję aut w Europie. Wykorzysta m.in. fabrykę Forda",
-   "url": "https://moto.wp.pl/geely-uruchomi-produkcje-aut-w-europie-wykorzysta-m-in-fabryke-forda-7356562416330848a",
-   "source": "wp-moto",
-   "lang": "pl",
-   "published": "2026-11-30T16:00:00.000Z",
-   "makes": [
-    "ford"
-   ],
-   "topics": []
-  },
-  {
-   "id": "b2a29a471e74",
-   "title": "Volkswagen’s ID. Buzz will make a comeback in the US, plus a replacement for the ID.4",
-   "url": "https://electrek.co/2026/11/30/vw-id-buzz-return-us-plus-replacement-for-id-4/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-11-30T15:52:26.000Z",
-   "makes": [
-    "volkswagen"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Volkswagen’s comeback in the US hinges on a new lineup of vehicles, including the updated ID. Buzz and a replacement for the ID.4 electric SUV. Here’s what else is changing."
-  },
-  {
-   "id": "d8e367ad3064",
-   "title": "Najchętniej kupowane samochody w Europie: 1/ Dacia Sandero, 2/ Tesla Model Y, 3/ VW Golf [Dataforce, sty-paź 2026]",
-   "url": "https://elektrowoz.pl/auta/najchetniej-kupowane-samochody-w-europie-1-dacia-sandero-2-tesla-model-y-3-vw-golf-dataforce-sty-paz-2026/",
-   "source": "elektrowoz",
-   "lang": "pl",
-   "published": "2026-11-30T15:46:52.000Z",
-   "makes": [
-    "dacia",
-    "tesla",
-    "volkswagen"
-   ],
-   "topics": [],
-   "lead": "Zaczynają powtarzać nam się tytuły, które publikowaliśmy w 2022 i 2023 roku. W okresie od stycznia do końca października Tesla Model..."
-  },
-  {
-   "id": "94ec99dbaacb",
-   "title": "Nowy Brabus ma 122 KM. To radykalny wzrost mocy",
-   "url": "https://autoblog.spidersweb.pl/smart-2-brabus-miit-zdjecia-dane",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-11-30T15:33:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "59bee92ae72b",
-   "title": "SpaceX Says Iran Definitely Didn't Use Starlink In Attacks On U.S.",
-   "url": "https://www.jalopnik.com/2330805/spacex-iran-starlink-attack-u-s/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-11-30T15:20:38.000Z",
-   "makes": [
-    "ford",
-    "tesla"
-   ],
-   "topics": [],
-   "lead": "Plus, Ford is working out kinks with the Fathom, EU's upcoming Tesla FSD vote, and the new popularity of coachbuilds."
-  },
-  {
-   "id": "fec22a066407",
-   "title": "1,000 miles later, this is my favorite low-cost fitness-focused e-bike",
-   "url": "https://electrek.co/2026/11/30/1000-miles-later-this-is-my-favorite-low-cost-fitness-focused-e-bike/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-11-30T15:18:15.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ],
-   "lead": "There are plenty of e-bikes out there designed to do as much of the work for you as possible. Big motors, big batteries, and enough torque to make pedaling feel more like a suggestion than a…"
-  },
-  {
-   "id": "d211527ebe53",
-   "title": "\"All show, no substance\" - Toto Wolff critical of mooted Cadillac TWG sale",
-   "url": "https://www.motorsport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879380/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-11-30T14:59:35.000Z",
-   "makes": [
-    "cadillac",
-    "mercedes-benz"
-   ],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "beb553599611",
-   "title": "Koniec taryfy ulgowej dla ukraińskich ciężarówek? Polska stawia warunki",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-koniec-taryfy-ulgowej-dla-ukrainskich-ciezarowek-polska-staw,nId,23581320",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-11-30T14:51:18.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "4aebd100ad28",
-   "title": "Chińskie auta tańsze o 48,8 proc. To dopiero czarny piątek",
-   "url": "https://autoblog.spidersweb.pl/byd-black-friday-niemcy-promocja",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-11-30T14:49:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "662d3382b002",
-   "title": "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
-   "url": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-11-30T14:42:41.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [],
-   "lead": "Tesla (TSLA) stock gained 15.7% last week, its best week in 18 months, and the SpaceX merger is the reason. Shares went from $345.82 at the November 20 close to $400 on Friday. The special committees…"
-  },
-  {
-   "id": "ae4d87e5fe81",
-   "title": "What's Your Favorite Toyota?",
-   "url": "https://www.jalopnik.com/2330665/favorite-toyota-reader-question/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-11-30T14:35:00.000Z",
-   "makes": [
-    "toyota"
-   ],
-   "topics": [],
-   "lead": "Toyotas have been in the U.S. for 65 years. Over all that time, which model is your favorite?"
-  },
-  {
-   "id": "a4e02399fed8",
-   "title": "Fernando Alonso: Dakar challenger \"more robust\" than Aston Martin F1 car",
-   "url": "https://www.motorsport.com/f1/news/fernando-alonso-dakar-challenger-more-robust-than-aston-martin-f1-car/10879411/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-11-30T14:23:45.000Z",
-   "makes": [
-    "aston-martin",
-    "honda"
-   ],
-   "topics": [
-    "ev",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "2d163030d322",
-   "title": "Viral F1 yacht video captures ultimate luxury Abu Dhabi GP experience: \"Legend living the life\"",
-   "url": "https://www.motorsport.com/f1/news/viral-f1-yacht-video-captures-ultimate-luxury-abu-dhabi-gp-experience-legend-living-the-life/10879464/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-11-30T14:21:05.000Z",
-   "makes": [
-    "dodge"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "be9ca38f8bea",
-   "title": "Zimą nowe auto potrafi wariować: piski, kontrolki i błędy czujników",
-   "url": "https://moto.wp.pl/zima-nowe-auto-potrafi-wariowac-piski-kontrolki-i-bledy-czujnikow-7356550516332704a",
-   "source": "wp-moto",
-   "lang": "pl",
-   "published": "2026-11-30T14:03:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "88dabe231240",
-   "title": "The 2026 Motor1 Awards Are Here. Meet This Year's Finalists",
-   "url": "https://www.motor1.com/news/817084/motor1-best-cars-2026/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-11-30T14:00:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "83056effa352",
-   "title": "Przejście na elektryki uwolni miasta? Niemcy pokazują, że niekoniecznie",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-przejscie-na-elektryki-uwolni-miasta-niemcy-pokazuja-ze-niek,nId,23581236",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-11-30T13:59:53.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "0df83720dcfb",
-   "title": "Udany trolling na kierowcach. Bohaterem najdłuższy OPP w Polsce",
-   "url": "https://autoblog.spidersweb.pl/opp-na-a2-bedzie-mandat-czy-nie",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-11-30T13:39:00.000Z",
-   "makes": [],
-   "topics": []
   }
  ]
 }
