@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T17:52:51.496Z",
+ "generatedAt": "2026-12-07T00:12:46.417Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -18,8 +18,9 @@
   },
   {
    "id": "elektrowoz",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "autokult",
@@ -89,6 +90,399 @@
   }
  ],
  "items": [
+  {
+   "id": "a0135c5dd0fc",
+   "title": "Zak Brown slams rumoured Cadillac stake flip and floats F1 entry rule changes",
+   "url": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-06T23:53:18.000Z",
+   "makes": [
+    "cadillac",
+    "mclaren",
+    "mercedes-benz"
+   ],
+   "topics": [
+    "launch",
+    "motorsport"
+   ]
+  },
+  {
+   "id": "1d40f6fd142e",
+   "title": "Next-Gen Nissan Skyline Sedan Makes Surprise Appearance With GT-R Taillights",
+   "url": "https://www.carscoops.com/2337385/nissan-skyline-prototype/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-06T23:15:19.000Z",
+   "makes": [
+    "nissan"
+   ],
+   "topics": [],
+   "lead": "Nissan CEO Ivan Espinosa surprised Nismo Festival crowds at Fuji by driving a camouflaged prototype of the next-gen Skyline sedan sporting GT-R taillights."
+  },
+  {
+   "id": "aedea839f146",
+   "title": "E-quipment highlight: Einride reveals Level 4 autonomous snow tank",
+   "url": "https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-06T23:02:56.000Z",
+   "makes": [],
+   "topics": [
+    "launch"
+   ],
+   "lead": "Not content to show up its rivals with its full self driving semi trucks, the Swedish autonomy experts at Einride AB have set their sights on the snowy slopes withe launch of an L4 autonomous tracked…"
+  },
+  {
+   "id": "0487b8d263fa",
+   "title": "These Bentley Continental GTs Celebrate A Legendary Spanish Architect",
+   "url": "https://www.carscoops.com/2335817/bentley-continental-gt-barcelona/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-06T23:00:00.000Z",
+   "makes": [
+    "bentley"
+   ],
+   "topics": [],
+   "lead": "Created to celebrate Spanish architect Antoni Gaudí, these two Bentley Continental GT Azure models take full advantage of the automaker's Mulliner division."
+  },
+  {
+   "id": "ce64ca6427f6",
+   "title": "Tesla–SpaceX Merger Likely Coming Soon",
+   "url": "https://cleantechnica.com/2026/12/06/tesla-spacex-merger-likely-coming-soon/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-06T22:39:45.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": [],
+   "lead": "The idea of Tesla and SpaceX merging has grown a lot throughout the past several months. With how much effort is getting put into it and how it would essentially make Elon Musk the unchecked king of…"
+  },
+  {
+   "id": "b78b9640425d",
+   "title": "Porsche 911 GT3s Are Cheaper Than 911 Turbos New, So Why Are Used GT3s Far Pricier?",
+   "url": "https://www.jalopnik.com/2334815/porsche-911-gt3-cheaper-than-turbo-new-but-not-used/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-06T22:05:00.000Z",
+   "makes": [
+    "porsche"
+   ],
+   "topics": [],
+   "lead": "The track-ready Porsche 911 GT3 is a relative bargain new compared to the grand-touring-style 911 Turbo. But when they're used, those values reverse."
+  },
+  {
+   "id": "d719cd03b0ea",
+   "title": "OnlyFans Dials Back Its Racy Reputation By Ending Moto2 Sponsorship",
+   "url": "https://www.jalopnik.com/2333554/onlyfans-ends-moto2-sponsership/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-06T21:45:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Unfortunately, the age of motorcycle racers advertising artisanal small-batch homemade pornography has come to an end."
+  },
+  {
+   "id": "1063defbb123",
+   "title": "Tesla FSD News — Justice for HW3 Buyers! Approval in China. Robotaxi Growth.",
+   "url": "https://cleantechnica.com/2026/12/06/tesla-fsd-news-justice-for-hw3-buyers-approval-in-china-robotaxi-growth/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-06T21:29:19.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": [],
+   "lead": "Tesla’s “Full Self Driving” technology continues to be the main focal point for the company and news around the company. Well, that and a potential merger with SpaceX. With Tesla’s annual meeting…"
+  },
+  {
+   "id": "c3272fe28971",
+   "title": "7 Range Rovers With Better Ratings For Reliability Than, Well, Other Range Rovers",
+   "url": "https://www.jalopnik.com/2334676/range-rovers-better-ratings-for-reliability-than-they-deserve/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-06T21:05:00.000Z",
+   "makes": [
+    "land-rover"
+   ],
+   "topics": [],
+   "lead": "Range Rover doesn't have the best reputation for reliability. However, not every model is a dud, and these are considered to be some of the most dependable."
+  },
+  {
+   "id": "22848a6800f8",
+   "title": "AMC Wasn't Part Of The Big Three, But It Made One Of The Most Memorable Pony Cars",
+   "url": "https://www.carscoops.com/2332916/amc-javelin-non-big-three-pony-car-history/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-06T21:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Born from humble beginnings, AMC's home grown pony car could run with the big boys from the Big Three. It also saw success in Trans Am racing."
+  },
+  {
+   "id": "53877127053e",
+   "title": "Hell Drivers Stunt Team Took Their Bond Ford Mustang Mach 1 Trick On Tour In Ireland",
+   "url": "https://www.jalopnik.com/2334369/ford-mustang-mach-1-hell-drivers-stunt-team-ireland/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-06T20:50:00.000Z",
+   "makes": [
+    "ford"
+   ],
+   "topics": [],
+   "lead": "One of the most iconic stunts to ever grace the screen during a Bond movie came from this team of drivers who regularly put their bodies on the line."
+  },
+  {
+   "id": "2383108480b0",
+   "title": "Why You'll Experience More Mechanical Problems If You Leave Your Truck In 4WD All The Time",
+   "url": "https://www.jalopnik.com/2334141/why-experience-more-mechanical-problems-truck-always-4wd/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-06T20:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Four-wheel drive has lots of virtues, but it's not the right choice for all kinds of driving. In fact, leaving your truck in 4WD can cause you lots of trouble."
+  },
+  {
+   "id": "eef053cd9814",
+   "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
+   "url": "https://www.motorsport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881133/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-06T20:23:19.000Z",
+   "makes": [
+    "mclaren"
+   ],
+   "topics": [
+    "test",
+    "motorsport"
+   ]
+  },
+  {
+   "id": "4e67e063b566",
+   "title": "Australia Slightly Ahead of Worldwide Rate in EV Adoption",
+   "url": "https://cleantechnica.com/2026/12/06/australia-slightly-ahead-of-worldwide-rate-in-ev-adoption/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-06T20:20:29.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "In November 2026, a total of 105,971 new vehicles were sold in Australia, including all drivetrains (even hydrogen … which had a total of zero). Of these, 26,303 were full battery electric (24.8% of…"
+  },
+  {
+   "id": "41c7e440da47",
+   "title": "Charles Leclerc relieved to end 2026 cleanly with Lewis Hamilton: \"Would have been a pain\"",
+   "url": "https://www.motorsport.com/f1/news/leclerc-relieved-to-end-2026-cleanly-with-hamilton-otherwise-it-would-have-been-a-pain-to-go-into-t/10881078/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-06T20:15:32.000Z",
+   "makes": [
+    "ferrari"
+   ],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "d361f4e9e9be",
+   "title": "Policja zatrzymuje kierowców i zadaje jedno pytanie. Lepiej się nie pomyl",
+   "url": "https://motoryzacja.interia.pl/porady/przepisy-drogowe/news-policja-zatrzymuje-kierowcow-i-zadaje-jedno-pytanie-lepiej-s,nId,23583954",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-06T20:15:03.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "68da6ee109dc",
+   "title": "Subaru BRZ Manual Vs Automatic: Here's What You're Giving Up With Each",
+   "url": "https://www.carscoops.com/2332688/subaru-brz-manual-vs-automatic-pros-cons/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-06T20:00:00.000Z",
+   "makes": [
+    "subaru"
+   ],
+   "topics": [],
+   "lead": "A manual Subaru BRZ gives you more options and more fun. But not everyone drives a manual, and the automatic offers other advantages as well."
+  },
+  {
+   "id": "07bccea0209d",
+   "title": "Chińczykom spodobał się Cadillac. Tak bardzo, że zrobili ich kilka",
+   "url": "https://autoblog.spidersweb.pl/shanxi-victory-cadillac-chiny",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-06T19:36:00.000Z",
+   "makes": [
+    "cadillac"
+   ],
+   "topics": []
+  },
+  {
+   "id": "5879b372f1ec",
+   "title": "This Year's Christmas Hess Truck Honors The True Public Servants Who Make Modern Life Possible",
+   "url": "https://www.jalopnik.com/2335366/christmas-hess-truck-honors-true-public-servants/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-06T19:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Heck yeah Hess Trucks!"
+  },
+  {
+   "id": "728873ba44c2",
+   "title": "Winners and losers from F1's absorbing Abu Dhabi GP season finale",
+   "url": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-06T19:04:46.000Z",
+   "makes": [],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "77432ff0a8d4",
+   "title": "Honda Civic X po 100 tys. km mechanicznie była perfekcyjna. Endoskop ujawnił coś złego",
+   "url": "https://www.auto-swiat.pl/uzywane/testy-dlugodystansowe/czy-honda-civic-to-niezawodny-samochod-po-100-tys-km-wyszlo-cos-zlego/p1469t6",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-06T19:02:00.000Z",
+   "makes": [
+    "honda"
+   ],
+   "topics": []
+  },
+  {
+   "id": "ad9030a17bf7",
+   "title": "What Is A Vortec Engine? GM's Name Explained",
+   "url": "https://www.carscoops.com/2332347/what-is-vortech-engine-gm/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-06T19:00:00.000Z",
+   "makes": [
+    "chevrolet",
+    "gmc"
+   ],
+   "topics": [],
+   "lead": "The Vortec V8 was a popular GMC and Chevy engine in many trucks of the early 2000s. But what does Vortec mean, and where did the name come from?"
+  },
+  {
+   "id": "a8766bcdf85a",
+   "title": "Aptera's CEO On Making Its First Customer EV And What Happens Next",
+   "url": "https://insideevs.com/features/817924/aptera-ceo-interview-plugged-in-podcast/",
+   "source": "insideevs",
+   "lang": "en",
+   "published": "2026-12-06T18:55:22.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "b4f9e85fadc2",
+   "title": "America's Oldest Car Race Pitted Internal Combustion Against Electric Power",
+   "url": "https://www.jalopnik.com/2334041/americas-oldest-car-race-gas-vs-electric/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-06T18:25:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Electric vehicles feel new, but they've actually been around since the dawn of the auto industry, and two even competed in the United States' first car race."
+  },
+  {
+   "id": "f1489d56f6ba",
+   "title": "Ford Is Coming For Tesla FSD. So Is Everyone Else",
+   "url": "https://insideevs.com/news/817923/tesla-fsd-rivals-ford-bluecruise/",
+   "source": "insideevs",
+   "lang": "en",
+   "published": "2026-12-06T18:15:27.000Z",
+   "makes": [
+    "ford",
+    "tesla"
+   ],
+   "topics": []
+  },
+  {
+   "id": "ad1df016a9f7",
+   "title": "Rejestracja będzie prostsza. Nadchodzą zmiany",
+   "url": "https://moto.wp.pl/rejestracja-bedzie-prostsza-nadchodza-zmiany-7358646860024256a",
+   "source": "wp-moto",
+   "lang": "pl",
+   "published": "2026-12-06T18:12:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "b662dfd05ff3",
+   "title": "Ten Ford był elektryczny, zanim było to fajne. Potrzebował kolejnych 50 lat na rewolucję",
+   "url": "https://autoblog.spidersweb.pl/ford-comuta-co-to",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-06T18:04:00.000Z",
+   "makes": [
+    "ford"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "35c5b32737f6",
+   "title": "Dlaczego auta BMW tak źle wypadają w rankingach usterkowości TUV? Powód zadziwia",
+   "url": "https://www.auto-swiat.pl/porady/bmw-traci-punkty-w-raporcie-tuv-zaskakujacy-powod-niskiej-oceny/wwq8rv2",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-06T18:02:00.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": []
+  },
+  {
+   "id": "5f6906ac8add",
+   "title": "Why Are Some Plymouth Barracudas Called 'Cudas?",
+   "url": "https://www.carscoops.com/2332208/plymouth-barracuda-vs-cuda-name/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-06T18:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "You might think 'Cuda is just a short-hand version of the Plymouth Barracuda nameplate, but the distinction goes deeper and has to do with performance."
+  },
+  {
+   "id": "b88fe4e80903",
+   "title": "Your Motor Oil Might Be Different Now. This Test Reveals Exactly What's Changed",
+   "url": "https://www.motor1.com/news/817875/pennzoil-oil-formula-change-test/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-06T18:00:00.000Z",
+   "makes": [],
+   "topics": [
+    "launch",
+    "test"
+   ]
+  },
+  {
+   "id": "62a583dc185f",
+   "title": "Sprzedaż samochodów w Chinach runęła. Wyparowało 650 tys. klientów",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-sprzedaz-samochodow-w-chinach-runela-wyparowalo-650-tys-klie,nId,23582691",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-06T17:53:37.000Z",
+   "makes": [
+    "citroen",
+    "peugeot",
+    "volkswagen",
+    "volvo"
+   ],
+   "topics": []
+  },
   {
    "id": "fab0e24afa70",
    "title": "McLaren loses third place in F1 constructors' championship after Lando Norris penalty",
@@ -11130,393 +11524,6 @@
     "test",
     "motorsport"
    ]
-  },
-  {
-   "id": "957b4e9fe86d",
-   "title": "Harley-Davidson daje trzem turystykom mocniejsze V2. Nowe modele ST",
-   "url": "https://motoryzacja.interia.pl/jednoslady/motocykle/news-harley-davidson-daje-trzem-turystykom-mocniejsze-v2-nowe-mod,nId,23581628",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-01T10:38:32.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "a4298eb3caec",
-   "title": "Chiński hybrydowy SUV wjeżdża do Polski. Udaje, że nie zna Stonica",
-   "url": "https://autoblog.spidersweb.pl/gwm-jolion-max-polska-zdjecia-dane",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-01T10:35:00.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "bc25775407e5",
-   "title": "Tesla's Roadster Thrusters Look Real Familiar If You've Seen This Old Lockheed Martin Video",
-   "url": "https://www.jalopnik.com/2330673/tesla-roadster-rocket-thrusters-lockheed-martin-mkv/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-01T10:25:00.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [
-    "test"
-   ],
-   "lead": "The Roadster's SpaceX thrusters look like something straight out of a sci-fi movie, but an old Lockheed Martin test video suggests the idea isn't new at all."
-  },
-  {
-   "id": "20c1e2aaa16f",
-   "title": "This Chinese Sports Car Has A Race-Inspired Chassis Built In Italy",
-   "url": "https://www.motor1.com/news/817321/sc01-spaceframe-chassis-features/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-01T10:24:09.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "fc674ae32944",
-   "title": "Nowy szybki SUV Volkswagena wyceniony. 300 000 zł nie przekroczysz",
-   "url": "https://autoblog.spidersweb.pl/volkswagen-t-roc-r-2027-cena-polska",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-01T10:20:00.000Z",
-   "makes": [
-    "volkswagen"
-   ],
-   "topics": []
-  },
-  {
-   "id": "f291bad0e466",
-   "title": "Hyundai Motorsport reveals its updated Rally2 car",
-   "url": "https://www.motorsport.com/wrc/news/hyundai-motorsport-reveals-its-updated-rally2-car/10879584/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-01T10:18:12.000Z",
-   "makes": [
-    "hyundai"
-   ],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "19e628817749",
-   "title": "Policjanci z Warszawy wzięli się za nielegalne wyścigi. W jedną noc 166 mandatów na 108 tys. zł",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/co-grozi-za-nielegalne-wyscigi-nocna-akcja-166-mandatow-na-108-tys-zl/x64exn8",
-   "source": "auto-swiat",
-   "lang": "pl",
-   "published": "2026-12-01T10:16:36.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "a5a0fbe1a246",
-   "title": "Nocna akcja policji. 166 mandatów i ponad 108 tys. zł kar dla kierowców",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-nocna-akcja-policji-166-mandatow-i-ponad-108-tys-zl-kar-dla,nId,23581570",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-01T10:09:26.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "1828038a1512",
-   "title": "UE zmienia plany wobec hybryd plug-in. Jest jeden ważny warunek",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/ue-chce-dac-ulge-hybrydom-plug-in-jest-jeden-wazny-warunek/rwc2hpt",
-   "source": "auto-swiat",
-   "lang": "pl",
-   "published": "2026-12-01T09:58:00.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "e431853e1227",
-   "title": "GM Wants Brake Heat To Warm EV Cabins",
-   "url": "https://www.motor1.com/news/817314/gm-brake-heat-ev-patent/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-01T09:52:03.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "24a5d524fe44",
-   "title": "Kierowcy wreszcie poznają limit w strefie OPP. Pierwsze nowe znaki od 20 grudnia 2026 roku",
-   "url": "https://elektromobilni.pl/kierowcy-wreszcie-poznaja-limit-w-strefie-opp/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-01T09:34:59.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "ec3ea87374cc",
-   "title": "Liam Lawson apologises for \"rude\" clash with Arvid Lindblad in F1 Qatar GP",
-   "url": "https://www.motorsport.com/f1/news/liam-lawson-apologises-for-rude-clash-with-arvid-lindblad-in-qatar-gp/10879481/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-01T09:20:34.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "795df211d65e",
-   "title": "Chciał oszukać OPP? GDDKiA przekazała nagranie z S2 policji. W komentarzach burza",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/czy-da-sie-oszukac-odcinkowy-pomiar-predkosci-gddkia-pisze-do-policji-w-komentarzach/81zvcmv",
-   "source": "auto-swiat",
-   "lang": "pl",
-   "published": "2026-12-01T09:14:53.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": []
-  },
-  {
-   "id": "6675be569205",
-   "title": "Uciekał Corvette mimo trzech zakazów. Sąd zdecydował o areszcie",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-uciekal-corvetta-mimo-trzech-zakazow-jest-decyzja-sadu,nId,23581545",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-01T09:06:16.000Z",
-   "makes": [
-    "chevrolet"
-   ],
-   "topics": []
-  },
-  {
-   "id": "5a95beb32034",
-   "title": "BMW i3 Deliveries Started In Germany, Kicking Off An Electric Era For The 3-Series Sedan",
-   "url": "https://insideevs.com/news/817311/bmw-i3-first-deliveries-us-next/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-01T09:03:24.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "32b7fd4ae11a",
-   "title": "Nowy KGM Rexton przeszedł rewolucję. Pożegnajcie ramę i diesla",
-   "url": "https://moto.wp.pl/nowy-kgm-rexton-przeszedl-rewolucje-pozegnajcie-rame-i-diesla-7356886195198048a",
-   "source": "wp-moto",
-   "lang": "pl",
-   "published": "2026-12-01T08:52:32.000Z",
-   "makes": [
-    "kgm"
-   ],
-   "topics": [
-    "launch"
-   ]
-  },
-  {
-   "id": "796769dd703a",
-   "title": "Alpine's Electric A110 Sets Its Sights On Ferrari 488 Pista",
-   "url": "https://www.motor1.com/news/817309/alpine-a110-ev-ferrari-benchmarks/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-01T08:47:02.000Z",
-   "makes": [
-    "alpine",
-    "ferrari"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "e040b0fefc57",
-   "title": "Nowy koreański SUV wjeżdża na salony. KGM Rexton zapatrzył się na Jeepa",
-   "url": "https://autoblog.spidersweb.pl/kgm-rexton-hybryda-plug-in-wyglad-zewnetrzny-jeep",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-01T08:24:00.000Z",
-   "makes": [
-    "jeep",
-    "kgm"
-   ],
-   "topics": []
-  },
-  {
-   "id": "e898308a33b0",
-   "title": "Nowe BMW X5 już w polskiej ofercie. Nastał czas Neue Klasse",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/nowe-bmw-x5-juz-w-polskiej-ofercie-nastal-czas-neue-klasse/0q4wlz3",
-   "source": "auto-swiat",
-   "lang": "pl",
-   "published": "2026-12-01T08:23:00.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": []
-  },
-  {
-   "id": "0e001c39f82b",
-   "title": "Największe Audi w historii trafiło do Polski. Imponuje mocą",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/audi-q9-najwiekszy-model-marki-przyjechal-do-polski-ma-tylko-duze-silniki/g3dyk9e",
-   "source": "auto-swiat",
-   "lang": "pl",
-   "published": "2026-12-01T08:22:00.000Z",
-   "makes": [
-    "audi"
-   ],
-   "topics": []
-  },
-  {
-   "id": "ffad91508582",
-   "title": "Sprawdzamy ofertę BMW X3. Miesięczna rata nas zaskoczyła",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/sprawdzamy-oferte-bmw-x3-miesieczna-rata-nas-zaskoczyla/7xqcnvx",
-   "source": "auto-swiat",
-   "lang": "pl",
-   "published": "2026-12-01T08:19:00.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": [
-    "launch"
-   ]
-  },
-  {
-   "id": "4557db0dc62e",
-   "title": "Ten hybrydowy SUV ma zasięg 943 km i spalanie nawet 2,4 l/100 km.",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/ten-hybrydowy-suv-ma-zasieg-943-km-i-zupelnie-nowa-oferte/495wwbe",
-   "source": "auto-swiat",
-   "lang": "pl",
-   "published": "2026-12-01T08:14:00.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "e200d8ebf790",
-   "title": "Ford ruszył z wielką wyprzedażą. Sprawdzamy ceny. Rabaty nawet do 40 tys. zł",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/ford-ruszyl-z-wielka-wyprzedaza-rabaty-nawet-do-40-tys-zl/b73ltt4",
-   "source": "auto-swiat",
-   "lang": "pl",
-   "published": "2026-12-01T08:13:00.000Z",
-   "makes": [
-    "ford"
-   ],
-   "topics": [
-    "test"
-   ]
-  },
-  {
-   "id": "09f9cbec91eb",
-   "title": "Transmitowała swoją jazdę w internecie. Skończyło się czołowym zderzeniem",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-transmitowala-swoja-jazde-w-internecie-skonczylo-sie-czolowy,nId,23581536",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-01T08:12:09.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "b83ebc998841",
-   "title": "Ford ma nową ofertę dla dwóch SUV-ów. Suma korzyści do... 56 tys. zł",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/ford-ma-nowa-oferte-dla-dwoch-suv-ow-suma-korzysci-do-56-tys-zl/j0hsx69",
-   "source": "auto-swiat",
-   "lang": "pl",
-   "published": "2026-12-01T08:12:00.000Z",
-   "makes": [
-    "ford"
-   ],
-   "topics": []
-  },
-  {
-   "id": "2c68c305e7f3",
-   "title": "Jaguar Land Rover Embraces Bespoke, One-Off Models",
-   "url": "https://www.motor1.com/news/817302/jlr-bespoke-custom-car-strategy/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-01T08:09:02.000Z",
-   "makes": [
-    "jaguar",
-    "land-rover"
-   ],
-   "topics": []
-  },
-  {
-   "id": "2ef1efa5671a",
-   "title": "Kto kupuje diesla, z tego śmieją się w cyrku. Nie bądź klaun",
-   "url": "https://autoblog.spidersweb.pl/nie-kupuj-diesla-bo-cie-zmiecie-z-planszy-polska-ceny-ekonomia-diesel-benzyna",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-01T08:07:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "369cb659d42e",
-   "title": "MotoGP Valencia test: Full schedule, rider line-up and how to watch",
-   "url": "https://www.motorsport.com/motogp/news/motogp-valencia-test-full-schedule-rider-line-up-and-how-to-watch/10879392/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-01T07:51:02.000Z",
-   "makes": [],
-   "topics": [
-    "launch",
-    "test",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "f56244f5360b",
-   "title": "Toyota pokazała, że potrafi zbudować hybrydowego SUV-a za mniej niż 90 tys. zł",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/toyota-innova-hycross-to-7-osobowy-hybrydowy-suv-za-mniej-niz-90-tys-zl/p4fwsc6",
-   "source": "auto-swiat",
-   "lang": "pl",
-   "published": "2026-12-01T07:42:33.000Z",
-   "makes": [
-    "toyota"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "f231f56e9850",
-   "title": "Tesla Superchargers Set A Thanksgiving Record, Yet Drivers Waited Less Than Ever",
-   "url": "https://insideevs.com/news/817295/tesla-supercharger-thanksgiving-record-wait-times/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-01T07:19:25.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "0d11aece888b",
-   "title": "Twój motocykl przetrwa zimę. Nie możesz tylko być nadgorliwy",
-   "url": "https://autoblog.spidersweb.pl/zimowanie-motocykla-fakty-mity",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-01T07:02:00.000Z",
-   "makes": [],
-   "topics": []
   }
  ]
 }
