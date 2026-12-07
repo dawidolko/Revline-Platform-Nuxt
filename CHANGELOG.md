@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.3.0 (2026-12-07)
 
 - Support in the masthead: a heart pill ("Wesprzyj" / "Support") before the language switch opens a small panel with GitHub Sponsors and Buy Coffee on hover, focus, click or tap, and closes on Escape, a click elsewhere or focus leaving it; from 1000 to 1199 px it shows only the heart, and the drawer ends with the two options as full-width buttons. The navigation now folds into the drawer up to 999 px (it used to wrap onto two lines between 900 and 979 px in Polish), and from 1360 px the tagline and the links are a little tighter so the row never wraps.
 - The shared floating support button sits above the accessibility button (`public/support/`), and the footer leaves room for both below 1360 px, so they no longer cover the brand notice on phones. The service worker caches it, `/pwa.js` and the start pages at install, and the update notice keeps clear of the floating buttons.
