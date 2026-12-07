@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T00:12:46.417Z",
+ "generatedAt": "2026-12-07T08:09:59.599Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -18,9 +18,8 @@
   },
   {
    "id": "elektrowoz",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "autokult",
@@ -71,7 +70,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 138
+   "count": 139
   },
   {
    "id": "motor1",
@@ -90,6 +89,206 @@
   }
  ],
  "items": [
+  {
+   "id": "a77009602e95",
+   "title": "Taryfy dynamiczne a samochód elektryczny. Co dają kierowcy EV i kiedy naprawdę obniżają koszt jazdy?",
+   "url": "https://elektromobilni.pl/taryfy-dynamiczne-a-samochod-elektryczny/",
+   "source": "elektromobilni",
+   "lang": "pl",
+   "published": "2026-12-07T08:00:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "8c89bbff3140",
+   "title": "BMW Expands Hands-Off Driving To 21 Countries With New OTA Update",
+   "url": "https://www.motor1.com/news/817938/bmw-motorway-assistant-countries-2026/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-07T08:00:00.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": []
+  },
+  {
+   "id": "77ac402d0950",
+   "title": "Lamborghini Almost Built A Sedan Before The Financial Crisis Killed It",
+   "url": "https://www.motor1.com/news/817937/lamborghini-explains-estoque-sedan-cancelled/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-07T07:30:00.000Z",
+   "makes": [
+    "lamborghini"
+   ],
+   "topics": []
+  },
+  {
+   "id": "e7ed4e9a2383",
+   "title": "Jeździłem nową Skodą Octavią Hybrid. Toyota Corolla ma nowego, bardzo groźnego rywala",
+   "url": "https://www.auto-swiat.pl/testy/testy-nowych-samochodow/skoda-octavia-hybrid-test-ile-pali-i-jak-sie-zachowuje-nowosc-czechow/kmnejnl",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-07T07:14:45.000Z",
+   "makes": [
+    "skoda",
+    "toyota"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "93384e705377",
+   "title": "Hybrydowa Skoda Octavia wchodzi z półobrotu. Ale tam nie ma drzwi do wyważenia",
+   "url": "https://autoblog.spidersweb.pl/skoda-octavia-hybrid-pierwsza-jazda-zuzycie-paliwa",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-07T07:12:00.000Z",
+   "makes": [
+    "skoda"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "47b55392b582",
+   "title": "Silniki spalinowe dostają kolejną szansę. Europa broni się przed Chinami",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-silniki-spalinowe-dostaja-kolejna-szanse-europa-broni-sie-pr,nId,23584195",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-07T07:05:19.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "0204c8f61f88",
+   "title": "This Porsche 944 S2 Can Play Music Thanks To 18 Built-In Instruments",
+   "url": "https://www.motor1.com/news/817936/porsche-944-s2-reverb-memorial/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-07T07:00:00.000Z",
+   "makes": [
+    "porsche"
+   ],
+   "topics": []
+  },
+  {
+   "id": "2527f1f0575d",
+   "title": "Tak przechytrzysz odcinkowy pomiar prędkości. Prosty sposób na brak mandatu",
+   "url": "https://motoryzacja.interia.pl/porady/przepisy-drogowe/news-tak-przechytrzysz-odcinkowy-pomiar-predkosci-prosty-sposob-n,nId,23583964",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-07T05:45:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "50ae873393b1",
+   "title": "MG Introducing A Hybrid Tiguan-Sized SUV In 2028 And We Spied It",
+   "url": "https://www.carscoops.com/2337437/mg-hybrid-suv-scoop/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-07T05:28:57.000Z",
+   "makes": [
+    "mg",
+    "volkswagen"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "This new SUV from MG includes LED headlights similar to the sleek 07 sedan and should hit the market in 2028."
+  },
+  {
+   "id": "06dc9e979864",
+   "title": "Skoda Octavia z nową hybrydą. Zasięg 860 km, spalanie hitem",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/premiery/news-skoda-octavia-z-nowa-hybryda-zasieg-860-km-spalanie-hitem,nId,23583500",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-07T05:00:05.000Z",
+   "makes": [
+    "skoda"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "7702e828d44e",
+   "title": "Miał zielone, skręcił i dostał 1,5 tys. zł mandatu. Ten przepis trzeba znać",
+   "url": "https://motoryzacja.interia.pl/porady/przepisy-drogowe/news-mial-zielone-skrecil-i-dostal-1-5-tys-zl-mandatu-ten-przepis,nId,23583960",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-07T04:25:04.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "316ee29b8404",
+   "title": "Ayumu Iwasa makes shock Toyota switch as Super Formula reveals Suzuka test entry list",
+   "url": "https://www.motorsport.com/super-formula/news/ayumu-iwasa-makes-shock-toyota-switch-as-super-formula-reveals-suzuka-test-entry-list-/10881156/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-07T04:14:26.000Z",
+   "makes": [
+    "honda",
+    "toyota"
+   ],
+   "topics": [
+    "launch",
+    "test",
+    "motorsport"
+   ]
+  },
+  {
+   "id": "a71aaacd5b39",
+   "title": "Minivan Vs 3-Row SUV: What Are The Biggest Differences Between Them?",
+   "url": "https://www.jalopnik.com/2335810/minivan-vs-3-row-suv-differences-between-them/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-07T02:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Minivans and three-row SUVs fight for the same slice of the market, but they're built for different priorities. Here's where each one comes out ahead and why."
+  },
+  {
+   "id": "54e4df1800a3",
+   "title": "Decades Before Sikorsky's Helicopters, A Bicycle Maker Pioneered Free-Hovering Flight (Sort Of)",
+   "url": "https://www.jalopnik.com/2335338/decades-before-sikorsky-paul-cornu-french-bicycle-maker-hovering-flight-sort-of/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-07T00:50:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Leonardo da Vinci designed the first helicopter in the 1480s. It wasn't until 1907 that a Frenchman flew a helicopter-like device a bit off the ground. Maybe."
+  },
+  {
+   "id": "28b7a27d4363",
+   "title": "New GM patent extends winter range by using brakes to heat the cabin",
+   "url": "https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-07T00:45:24.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Electric vehicles tend to lose range in extreme cold weather – but most of that loss is due to the energy spent trying to heat the car’s cabin. A new patent from General Motors claims to slash that…"
+  },
+  {
+   "id": "c34ce5ea6286",
+   "title": "Which Tends To Get Worn Out First, Front Or Rear Brakes?",
+   "url": "https://www.jalopnik.com/2335212/front-rear-brakes-wear-out-faster/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-07T00:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Front and rear car brakes are not the same. They each handle different responsibilities, and one set wears out more quickly than the other. Here's what to know."
+  },
   {
    "id": "a0135c5dd0fc",
    "title": "Zak Brown slams rumoured Cadillac stake flip and floats F1 entry rule changes",
@@ -119,6 +318,19 @@
    ],
    "topics": [],
    "lead": "Nissan CEO Ivan Espinosa surprised Nismo Festival crowds at Fuji by driving a camouflaged prototype of the next-gen Skyline sedan sporting GT-R taillights."
+  },
+  {
+   "id": "aa577a18411e",
+   "title": "4 Agencies Other Than The EPA That Determine MPG Ratings (And Why They Can Disagree)",
+   "url": "https://www.jalopnik.com/2335162/agencies-other-than-united-states-epa-test-mpg-ratings/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-06T23:05:00.000Z",
+   "makes": [],
+   "topics": [
+    "test"
+   ],
+   "lead": "The U.S. isn't the only country in the world that wants to figure out a car's mileage. Each of these four other nations tests, too, in ways that vary sharply."
   },
   {
    "id": "aedea839f146",
@@ -158,6 +370,19 @@
    ],
    "topics": [],
    "lead": "The idea of Tesla and SpaceX merging has grown a lot throughout the past several months. With how much effort is getting put into it and how it would essentially make Elon Musk the unchecked king of…"
+  },
+  {
+   "id": "3c6d1aadedea",
+   "title": "Chiński Neolix testuje autonomiczne furgonetki w Brukseli. Pieszych traktują jak kierowca LRY",
+   "url": "https://elektrowoz.pl/transport/chinski-neolix-testuje-autonomiczne-furgonetki-w-brukseli-pieszych-traktuja-jak-kierowca-lry/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2026-12-06T22:32:31.000Z",
+   "makes": [],
+   "topics": [
+    "test"
+   ],
+   "lead": "Neolix Technologies to firma, która od kilku lat rozwija niewielkie autonomiczne pojazdy dostawcze bez kierowców. Jeżdżą już one po Chinach, przewijają..."
   },
   {
    "id": "b78b9640425d",
@@ -11291,239 +11516,6 @@
     "ev"
    ],
    "lead": "VINFAST Philippines has introduced an extensively reengineered version of its VF 8 electric sport utility vehicle (SUV) to the market giving the Vietnamese automaker a new contender in the midsize…"
-  },
-  {
-   "id": "3719a3bf34e9",
-   "title": "Ford zamyka niemiecką fabrykę. Sto lat tradycji i dwa modele do piachu",
-   "url": "https://autoblog.spidersweb.pl/ford-zamyka-produkcje-w-niemczech-dwa-model-koniec-produkcji-capri-explorer",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-01T12:10:00.000Z",
-   "makes": [
-    "ford"
-   ],
-   "topics": []
-  },
-  {
-   "id": "337db9c6156c",
-   "title": "Stołeczni policjanci wzięli się za nielegalne wyścigi. Posypały się mandaty i \"prawka\"",
-   "url": "https://autokult.pl/stoleczni-policjanci-wzieli-sie-za-nielegalne-wyscigi-posypaly-sie-mandaty-i-prawka,7356931976685664a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-01T12:03:46.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "e3a9d8c0adbd",
-   "title": "Red Bull admits “we owe him one” after Isack Hadjar’s Qatar front wing failure",
-   "url": "https://www.motorsport.com/f1/news/red-bull-admits-we-owe-him-one-after-isack-hadjars-qatar-front-wing-failure/10879382/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-01T12:00:03.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "0f32e888fe18",
-   "title": "Lamborghini's Next Supercar Won't Be A Supercar At All",
-   "url": "https://www.motor1.com/news/817360/lamborghini-future-raised-gt-hybrid/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-01T11:59:56.000Z",
-   "makes": [
-    "lamborghini"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "32a9701fc578",
-   "title": "Nowy KGM Rexton 2027 ma hybrydę. Koreański SUV z chińskim napędem",
-   "url": "https://www.auto-swiat.pl/wiadomosci/premiery/nowy-kgm-rexton-2027-ma-super-hybryde-koreanski-suv-z-chinskim-napedem/7718rz3",
-   "source": "auto-swiat",
-   "lang": "pl",
-   "published": "2026-12-01T11:58:39.000Z",
-   "makes": [
-    "chery",
-    "jeep",
-    "kgm"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "9f688477291c",
-   "title": "What actually went wrong with Lewis Hamilton’s steering wheel in F1 Qatar GP",
-   "url": "https://www.motorsport.com/f1/news/what-went-wrong-with-lewis-hamiltons-steering-wheel-in-f1-qatar-gp/10879601/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-01T11:50:09.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "ea02e7c9d645",
-   "title": "Ford kapituluje w Niemczech. Koniec produkcji aut po blisko 100 latach",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-ford-kapituluje-w-niemczech-koniec-produkcji-aut-po-blisko-1,nId,23581721",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-01T11:42:43.000Z",
-   "makes": [
-    "ford"
-   ],
-   "topics": []
-  },
-  {
-   "id": "dd37e0bf60b8",
-   "title": "Nissan Primera wraca do gry. Szkoda, że nie u nas",
-   "url": "https://autokult.pl/nissan-primera-wraca-do-gry-szkoda-ze-nie-u-nas,7356927342266528a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-01T11:40:22.000Z",
-   "makes": [
-    "nissan"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "9cab9a3b0a22",
-   "title": "Cyber Week z Auto Światem. Pół roku czytania w Onet Premium za 39 zł [AUTOPROMOCJA]",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/black-week-z-auto-swiatem-rok-czytania-w-onet-premium-za-79-zl-autopromocja/nlkjpyn",
-   "source": "auto-swiat",
-   "lang": "pl",
-   "published": "2026-12-01T11:40:00.000Z",
-   "makes": [],
-   "topics": [
-    "test"
-   ]
-  },
-  {
-   "id": "5fa7a0218d2f",
-   "title": "A Major Automotive Supplier Wants You To Forget About Parking And Charging Your EV",
-   "url": "https://insideevs.com/news/817355/mahle-autonomous-park-and-charge-ev/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-01T11:23:56.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": [
-    "test",
-    "ev"
-   ]
-  },
-  {
-   "id": "014894f18838",
-   "title": "68 punktów karnych w minutę. Kierowcę zdradziła zgubiona tablica",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-68-punktow-karnych-w-minute-kierowce-opla-zgubila-tablica,nId,23581595",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-01T11:16:55.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "7c994cc39fa6",
-   "title": "Używana Tesla Cybertruck droższa niż nowa. Właściciel dostał ofertę na 110 tys. dol",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/uzywana-tesla-cybertruck-wlasciciel-z-usa-odrzucil-oferte-za-450-tys-zl/fnnf0pr",
-   "source": "auto-swiat",
-   "lang": "pl",
-   "published": "2026-12-01T11:15:12.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": []
-  },
-  {
-   "id": "cbbd705fcdfd",
-   "title": "Ford To Shut Down Cologne Plant, Putting 2,300 Jobs At Risk",
-   "url": "https://www.motor1.com/news/817345/ford-cologne-factory-production-end/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-01T11:06:22.000Z",
-   "makes": [
-    "ford"
-   ],
-   "topics": []
-  },
-  {
-   "id": "0aa61db53bdb",
-   "title": "Toto Wolff has “not a lot of sympathy” for Cadillac shareholders “flipping the entry”",
-   "url": "https://www.motorsport.com/f1/news/toto-wolff-has-not-a-lot-of-sympathy-for-cadillac-shareholders-flipping-the-entry/10879361/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-01T11:00:03.000Z",
-   "makes": [
-    "cadillac",
-    "mercedes-benz"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "e15a58f27d46",
-   "title": "Czy leasing się opłaca dla jednoosobowej działalności gospodarczej? Analiza kosztów i korzyści",
-   "url": "https://autokult.pl/czy-leasing-sie-oplaca-dla-jednoosobowej-dzialalnosci-gospodarczej-analiza-kosztow-i-korzysci,7356577937606752a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-01T11:00:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "fd2ce4062c7c",
-   "title": "Volkswagen kontratakuje w Chinach. Rekordowa sprzedaż „elektryków” i plan wejścia do ścisłej czołówki",
-   "url": "https://elektromobilni.pl/volkswagen-kontratakuje-w-chinach-rekordy-ev/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-01T11:00:00.000Z",
-   "makes": [
-    "volkswagen",
-    "xpeng"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "85b2bf42ffed",
-   "title": "First images of Marc Marquez aboard 850cc Ducati in final MotoGP appearance",
-   "url": "https://www.motorsport.com/motogp/news/first-images-of-marc-marquez-aboard-850cc-ducati-in-final-motogp-appearance/10879564/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-01T10:56:25.000Z",
-   "makes": [],
-   "topics": [
-    "test",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "10091bda8ea1",
-   "title": "MotoGP’s new 850cc era begins with highly-anticipated Valencia test",
-   "url": "https://www.motorsport.com/motogp/news/motogps-new-850cc-era-begins-with-highly-anticipated-valencia-test/10879590/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-01T10:42:04.000Z",
-   "makes": [],
-   "topics": [
-    "test",
-    "motorsport"
-   ]
   }
  ]
 }
