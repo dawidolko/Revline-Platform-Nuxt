@@ -1,8 +1,144 @@
 {
- "generatedAt": "2026-12-09T05:43:47.782Z",
+ "generatedAt": "2026-12-13T17:39:23.276Z",
  "source": "us",
- "sourceUpdated": "Tue, 08 Dec 2026 08:04:24 GMT",
+ "sourceUpdated": "Sun, 13 Dec 2026 08:03:54 GMT",
  "items": [
+  {
+   "id": "26V803000",
+   "source": "us",
+   "date": "2026-12-08",
+   "makes": [
+    "lucid"
+   ],
+   "brand": "Lucid USA, Inc.",
+   "models": [
+    {
+     "make": "lucid",
+     "name": "AIR",
+     "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ]
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "AIR BAGS",
+     "hazard": "Lucid USA, Inc. (Lucid) is recalling certain 2022-2026 Air vehicles. The front passenger air bag may have been manufactured incorrectly, which could prevent it from deploying properly.",
+     "consequence": "An air bag that does not deploy as intended increases the risk of injury in a crash.",
+     "remedy": "Lucid will inspect and replace the air bag module as necessary, free of charge. Owner notification letters are expected to be mailed February 1, 2027. Owners may contact Lucid customer service at 1-888-995-8243. Lucid's number for this recall is SR-26-07-0."
+    }
+   },
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V803000",
+   "units": 27826,
+   "component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE"
+  },
+  {
+   "id": "26V802000",
+   "source": "us",
+   "date": "2026-12-08",
+   "makes": [
+    "fiat"
+   ],
+   "brand": "Chrysler (FCA US, LLC)",
+   "models": [
+    {
+     "make": "fiat",
+     "name": "TOPOLINO",
+     "years": [
+      2026
+     ]
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "LATCHES/LOCKS/LINKAGES",
+     "hazard": "Chrysler (FCA US, LLC) is recalling certain 2026 Fiat Topolino vehicles. Misaligned latches can cause the doors to unexpectedly open while driving.",
+     "consequence": "Doors that open unexpectedly can increase the risk of injury to vehicle occupants and other road users.",
+     "remedy": "The remedy for this recall is currently under development. Interim letters notifying owners of the safety risk are expected to be mailed January 26, 2027. Final letters will be sent once the remedy is available. Owners may contact FCA customer service at 1-800-853-1403. FCA's number for this recall is D0D. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning December 15, 2026."
+    }
+   },
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V802000",
+   "units": 137,
+   "component": "LATCHES/LOCKS/LINKAGES:DOORS:LATCH"
+  },
+  {
+   "id": "26V801000",
+   "source": "us",
+   "date": "2026-12-04",
+   "makes": [
+    "ineos"
+   ],
+   "brand": "Ineos Automotive Americas, LLC",
+   "models": [
+    {
+     "make": "ineos",
+     "name": "GRENADIER",
+     "years": [
+      2024,
+      2025,
+      2026
+     ]
+    },
+    {
+     "make": "ineos",
+     "name": "GRENADIER QUARTERMASTER",
+     "years": [
+      2025
+     ]
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "SERVICE BRAKES, HYDRAULIC",
+     "hazard": "Ineos Automotive Americas, LLC (Ineos) is recalling certain 2024-2026 Grenadier, and 2025 Grenadier Quartermaster vehicles. The brake caliper bolts may not have been tightened properly and can loosen and detach.",
+     "consequence": "Detached brake caliper bolts can reduce braking performance and create a road hazard for other drivers, increasing the risk of a crash.",
+     "remedy": "Dealers will replace the brake caliper bolts, free of charge. Owner notification letters are expected to be mailed December 18, 2026. Owners may contact Ineos customer service at 1-833-494-4748."
+    }
+   },
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V801000",
+   "units": 17,
+   "component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:DISC:CALIPER; SERVICE BRAKES, HYDRAULIC:CRITICAL FASTENERS"
+  },
+  {
+   "id": "26V791000",
+   "source": "us",
+   "date": "2026-11-30",
+   "makes": [
+    "mercedes-benz"
+   ],
+   "brand": "Mercedes-Benz USA, LLC",
+   "models": [
+    {
+     "make": "mercedes-benz",
+     "name": "CLA 250+ (EV)",
+     "years": [
+      2027
+     ]
+    },
+    {
+     "make": "mercedes-benz",
+     "name": "CLA 350 4MATIC (EV)",
+     "years": [
+      2027
+     ]
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "STEERING",
+     "hazard": "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2027 CLA 250+ (EV) and CLA 350 4MATIC (EV) vehicles. The locking pawl on the mechanically adjustable steering column may be damaged.",
+     "consequence": "A damaged locking pawl can prevent the driver from adjusting the steering column height, which can increase the risk of injury in a crash.",
+     "remedy": "Dealers will inspect and replace the steering column, as necessary, free of charge. Owner notification letters are expected to be mailed January 29, 2027. Owners may contact MBUSA customer service at 1-800-367-6372."
+    }
+   },
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V791000",
+   "units": 145,
+   "component": "STEERING:COLUMN"
+  },
   {
    "id": "26V790000",
    "source": "us",
@@ -430,6 +566,49 @@
    "component": "ENGINE AND ENGINE COOLING:ENGINE:ENGINE CONTROL MODULE (ECU/ECM):SOFTWARE"
   },
   {
+   "id": "26V770000",
+   "source": "us",
+   "date": "2026-11-23",
+   "makes": [
+    "mitsubishi"
+   ],
+   "brand": "Mitsubishi Fuso Truck of America, Inc.",
+   "models": [
+    {
+     "make": "mitsubishi",
+     "name": "RIZON FEC7K (E16)",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "make": "mitsubishi",
+     "name": "RIZON FEC9K (E18)",
+     "years": [
+      2024
+     ]
+    },
+    {
+     "make": "mitsubishi",
+     "name": "RIZON FECXK (E18)",
+     "years": [
+      2025
+     ]
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "ELECTRICAL SYSTEM",
+     "hazard": "Mitsubishi Fuso Truck of America, Inc. (MFTA) is recalling certain 2024 FEC7K, FEC9K, and 2025 FECXK vehicles. The instrument panel cluster may fail to display the speedometer, turn signal, and other safety system telltale lights. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 101, \"Controls and Displays.\"",
+     "consequence": "An instrument panel that fails to display critical safety information, such as vehicle speed or safety system warnings, increases the risk of a crash.",
+     "remedy": "Dealers will inspect, replace the meter cluster, and update the software as necessary, free of charge. Owner notification letters are expected to be mailed January 18, 2027. Owners may contact MFTA customer service at 1-877-711-0707. MFTA's number for this recall is C10141. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning March 16, 2026."
+    }
+   },
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V770000",
+   "units": 244,
+   "component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL"
+  },
+  {
    "id": "26V766000",
    "source": "us",
    "date": "2026-11-19",
@@ -799,7 +978,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V757000",
    "units": 83,
-   "component": "VISIBILITY:REARVIEW MIRRORS/DEVICES:INTERIOR; VISIBILITY:WINDSHIELD"
+   "component": "VISIBILITY:WINDSHIELD; VISIBILITY:REARVIEW MIRRORS/DEVICES:INTERIOR"
   },
   {
    "id": "26V756000",
@@ -822,7 +1001,7 @@
    ],
    "text": {
     "en": {
-     "product": "SERVICE BRAKES, HYDRAULIC",
+     "product": "EXTERIOR LIGHTING",
      "hazard": "Chrysler (FCA US, LLC) is recalling certain 2022-2024 Ram 1500 Classic pickup trucks. The anti-lock brake (ABS) module software may misread inputs from the brake pedal and pedal sensor, which can result in improper brake light illumination, unintentional vehicle movement, or a loss of driver assist features, such as electronic stability control, AutoPark, and forward collision warning.",
      "consequence": "Improper brake light illumination, unintentional vehicle movement, and a loss of driver assist features, such as electronic stability control, AutoPark, and forward collision warning, can increase the risk of a crash.",
      "remedy": "Dealers will update the ABS module software, free of charge. Owner notification letters are expected to be mailed January 14, 2027. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is A9D. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning November 26, 2026."
@@ -830,7 +1009,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V756000",
    "units": 82843,
-   "component": "SERVICE BRAKES, HYDRAULIC:ANTILOCK/TRACTION CONTROL/ELECTRONIC LIMITED SLIP:CONTROL UNIT/MODULE; ELECTRONIC STABILITY CONTROL (ESC); EXTERIOR LIGHTING:BRAKE LIGHTS"
+   "component": "EXTERIOR LIGHTING:BRAKE LIGHTS; ELECTRONIC STABILITY CONTROL (ESC); SERVICE BRAKES, HYDRAULIC:ANTILOCK/TRACTION CONTROL/ELECTRONIC LIMITED SLIP:CONTROL UNIT/MODULE"
   },
   {
    "id": "26V750000",
@@ -1548,7 +1727,7 @@
     }
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V718000",
-   "units": 12728,
+   "units": 12760,
    "component": "STEERING"
   },
   {
@@ -2324,7 +2503,7 @@
      "product": "SEATS",
      "hazard": "Volvo Car USA, LLC (Volvo Car) is recalling certain 2025-2026 EX30 and 2026 EX30CC vehicles. The head restraint cushion may detach during a crash.",
      "consequence": "A detached head restraint cushion can increase the risk of injury during a crash.",
-     "remedy": "Dealers will apply an adhesive to reinforce the head cushion attachment, free of charge. Owner notification letters are expected to be mailed November 30, 2026. Owners may contact Volvo Carâs customer service at 1-800-458-1552. Volvo Carâs number for this recall is R10396. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on October 9, 2026."
+     "remedy": "Dealers will apply an adhesive to reinforce the head cushion attachment, free of charge. Owner notification letters were mailed December 3, 2026. Owners may contact Volvo Carâs customer service at 1-800-458-1552. Volvo Carâs number for this recall is R10396. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on October 9, 2026."
     }
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V671000",
@@ -2705,7 +2884,7 @@
      "product": "SERVICE BRAKES, HYDRAULIC",
      "hazard": "Mercedes-Benz USA, LLC (MBUSA) is recalling certain 2022-2025 S 500 4MATIC, Maybach S 580 4MATIC, Maybach S 680 4MATIC, S 580 4MATIC, and 2023-2025 S 580 E 4MATIC vehicles. The front brake hoses may rupture and leak brake fluid.",
      "consequence": "A brake fluid leak can extend the distance needed to stop the vehicle, increasing the risk of a crash.",
-     "remedy": "Dealers will replace the front brake hoses, free of charge. Interim letters, notifying owners of the safety risk, were mailed November 20, 2026. Additional letters will be sent once the remedy is available. Owners may contact MBUSA customer service at 1-800-367-6372. This recall expands previous NHTSA recall number 25V116. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on October 9, 2026."
+     "remedy": "Dealers will replace the front brake hoses, free of charge. Interim letters, notifying owners of the safety risk, were mailed November 20, 2026. Additional letters will be sent once the remedy is available. Owners may contact MBUSA customer service at 1-800-367-6372. This recall expands previous NHTSA recall number 25V116. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on October 9, 2026. MBUSA's number for this recall is 2026100004."
     }
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V638000",
@@ -3033,7 +3212,7 @@
      "product": "STRUCTURE",
      "hazard": "Jaguar Land Rover North America, LLC (Land Rover) is recalling certain 2024-2026 Range Rover Sport vehicles. Cracks may develop in the rear subframe.",
      "consequence": "A cracked subframe may have reduced structural integrity, increasing the risk of injury during a crash. A crack may also diminish handling and control, increasing the risk of a crash.",
-     "remedy": "Dealers will inspect and replace the rear subframe as necessary, free of charge. Interim letters notifying owners of the safety risk are expected to be mailed November 20, 2026. Additional letters will be sent once the final remedy is available. Owners may contact Land Rover customer service at 1-800-637-6837. Land Rover's numbers for this recall are D165 and D166."
+     "remedy": "Dealers will inspect and replace the rear subframe as necessary, free of charge. Owner letters were mailed December 4, 2026. Owners may contact Land Rover customer service at 1-800-637-6837. Land Rover's numbers for this recall are D165 and D166."
     }
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V613000",
@@ -3160,7 +3339,7 @@
      "product": "POWER TRAIN",
      "hazard": "Jaguar Land Rover North America, LLC (Land Rover) is recalling one 2026 Range Rover Sport vehicle. The circuit board in the powertrain control module (PCM) was misaligned during production and may be deformed.",
      "consequence": "A deformed circuit board may cause a loss of drive power, increases the risk of a crash.",
-     "remedy": "A dealer will replace the PCM, free of charge. Owner notification letters were mailed November 18, 2026. An additional letter will be sent once the final remedy is available. Owners may contact Land Rover's customer service at 800-637-6837. Land Rover's number for this recall is D164."
+     "remedy": "A dealer will replace the PCM, free of charge. Owner notification letters were mailed November 18, 2026. Owners may contact Land Rover's customer service at 800-637-6837. Land Rover's number for this recall is D164."
     }
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V607000",
@@ -4233,7 +4412,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V558000",
    "units": 19,
-   "component": "SUSPENSION:CRITICAL FASTENERS; SUSPENSION:FRONT"
+   "component": "SUSPENSION:FRONT; SUSPENSION:CRITICAL FASTENERS"
   },
   {
    "id": "26V550000",
@@ -5069,7 +5248,7 @@
      "product": "EXTERIOR LIGHTING",
      "hazard": "Volvo Trucks North America (Volvo Trucks) is recalling certain 2026-2027 VNL (4) and VNR (4) vehicles. The center roof marker lights may fail to illuminate. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
      "consequence": "Marker lights that fail to illuminate can reduce visibility, increasing the risk of a crash.",
-     "remedy": "Dealers will replace the center roof marker light, free of charge. Interim letters notifying owners of the safety risk were mailed September 22, 2026. Additional letters will be sent once the final remedy is available. Owners may contact Volvo Trucks' customer service at 800-528-6586. Volvo Trucks' number for this recall is RVXX2608. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning August 13, 2026."
+     "remedy": "Dealers will replace the center roof marker light, free of charge. Owner letters were mailed December 8, 2026. Owners may contact Volvo Trucks' customer service at 800-528-6586. Volvo Trucks' number for this recall is RVXX2608. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning August 13, 2026."
     }
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V513000",
@@ -5125,7 +5304,7 @@
    ],
    "text": {
     "en": {
-     "product": "SEAT BELTS",
+     "product": "ELECTRICAL SYSTEM",
      "hazard": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2025-2026 Camry Hybrid vehicles. The instrument cluster display may fail during vehicle startup, deactivating the hazard lights, turn signals, seat belt warning system, and smart key reminder. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 101, \"Control and Displays,\" 108, \"Lamps, Reflective Devices and Associated Equipment,\" 114, \"Theft Protection and Rollaway Prevention,\" and 208, \"Occupant Crash Protection.\"",
      "consequence": "An instrument cluster that fails to display critical safety information increases the risk of a crash or injury.",
      "remedy": "Dealers will update the display software, free of charge. Owner notification letters were mailed September 28, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 26TB16 and 26TA16."
@@ -5133,7 +5312,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V511000",
    "units": 508354,
-   "component": "SEAT BELTS:FRONT:WARNING LIGHT/DEVICES; EXTERIOR LIGHTING:LIGHTING CONTROL MODULE:SOFTWARE; EXTERIOR LIGHTING:HAZARD FLASHING WARNING LIGHTS:SWITCH; ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL"
+   "component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL; SEAT BELTS:FRONT:WARNING LIGHT/DEVICES; EXTERIOR LIGHTING:LIGHTING CONTROL MODULE:SOFTWARE; EXTERIOR LIGHTING:HAZARD FLASHING WARNING LIGHTS:SWITCH"
   },
   {
    "id": "26V510000",
@@ -7963,7 +8142,7 @@
    ],
    "text": {
     "en": {
-     "product": "STRUCTURE",
+     "product": "SUSPENSION",
      "hazard": "American Honda Motor Company (Honda) is recalling certain 2016-2022 Honda Pilot, 2017-2023 Ridgeline, 2019-2023 Passport, and 2014-2020 Acura MDX vehicles that were sold in Connecticut, Delaware, District of Columbia, Illinois, Indiana, Iowa, Kentucky, Maine, Maryland, Massachusetts, Michigan, Minnesota, Missouri, New Hampshire, New Jersey, New York, Ohio, Pennsylvania, Rhode Island, Vermont, Virginia, West Virginia, or Wisconsin. The rear subframe may corrode at the suspension mounting points, which can result in rear suspension component failure.",
      "consequence": "Failure of rear suspension components, such as the rear control arm, can cause a loss of vehicle handling and control, increasing the risk of a crash or injury.",
      "remedy": "Dealers will inspect the rear subframe and install a rear subframe reinforcement kit and, as necessary, repair or replace the rear subframe components, free of charge. Owner letters were mailed November 5, 2026. Owners may contact Honda's customer service at 1-888-234-2138. Honda's numbers for this recall are AOU and AOT. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning June 10, 2026."
@@ -7971,7 +8150,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V365000",
    "units": 965561,
-   "component": "STRUCTURE:FRAME AND MEMBERS; SUSPENSION:REAR"
+   "component": "SUSPENSION:REAR; STRUCTURE:FRAME AND MEMBERS"
   },
   {
    "id": "26V363000",
@@ -12433,7 +12612,7 @@
    ],
    "text": {
     "en": {
-     "product": "POWER TRAIN",
+     "product": "ELECTRICAL SYSTEM",
      "hazard": "Lucid USA, Inc. (Lucid) is recalling certain 2024-2026 Air vehicles equipped with Pure Rear-Wheel Drive. Improperly secured bolts may allow the half-shaft to disconnect from the drive unit.",
      "consequence": "A disconnected half shaft can result in a loss of drive power, increasing the risk of a crash.",
      "remedy": "Lucid will remove and install new bolts, free of charge. Owner notification letters were mailed May 18, 2026. Owners may contact Lucid at 1-888-995-8243. Lucid's number for this recall is SR-26-03-0. This recall is an expansion of previous NHTSA recall number 25V669."
@@ -12441,7 +12620,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V193000",
    "units": 3627,
-   "component": "POWER TRAIN:DRIVELINE:DRIVESHAFT; ELECTRICAL SYSTEM:PROPULSION SYSTEM:CRITICAL FASTENERS"
+   "component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:CRITICAL FASTENERS; POWER TRAIN:DRIVELINE:DRIVESHAFT"
   },
   {
    "id": "26V192000",
@@ -12732,7 +12911,7 @@
    ],
    "text": {
     "en": {
-     "product": "SEATS; AIR BAGS",
+     "product": "AIR BAGS",
      "hazard": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2024 Lexus LX vehicles. The front passenger seat may have insufficient clearance between the seat frame and the stopper that can cause the Occupant Classification System (OCS) sensor to incorrectly detect the occupant. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
      "consequence": "Incorrect detection of an occupant may result in improper air bag deployment during a crash, increasing the risk of injury.",
      "remedy": "Dealers will inspect and replace the front passenger seat frame assembly, as necessary, free of charge. Owner letters were mailed November 16, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 26LB03 and 26LA03."
@@ -12740,7 +12919,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V180000",
    "units": 15264,
-   "component": "SEATS; AIR BAGS:SENSOR:OCCUPANT CLASSIFICATION:FRONT PASSENGER"
+   "component": "AIR BAGS:SENSOR:OCCUPANT CLASSIFICATION:FRONT PASSENGER; SEATS"
   },
   {
    "id": "26V179000",
@@ -14932,7 +15111,7 @@
    ],
    "text": {
     "en": {
-     "product": "EXTERIOR LIGHTING",
+     "product": "ELECTRICAL SYSTEM",
      "hazard": "Ford Motor Company (Ford) is recalling certain 2021-2026 F-150, 2022-2026 F-250 SD, F-350 SD, F-450 SD, F-550 SD, Maverick, 2024-2026 Ranger, 2023-2026 F-600 SD, 2022-2027 Lincoln Navigator, Expedition, and 2026 E-Transit vehicles. When towing a trailer, the integrated trailer module (ITRM) may lose communication with the vehicle, possibly causing a loss of brake and turn signal lights, or a loss of brake function. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 108, \" Lamps, Reflective Devices, and Associated Equipment.\"",
      "consequence": "Trailer lights or brakes that do not function can reduce the driverâs ability to control the trailer and decrease the trailers visibility to other road users, increasing the risk of a crash.",
      "remedy": "The integrated trailer module software will be updated by a dealer, or through an over-the-air (OTA) update, free of charge. Owner notification letters were mailed March 25, 2026. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26C10. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning March 17, 2026."
@@ -14940,7 +15119,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V104000",
    "units": 4381878,
-   "component": "EXTERIOR LIGHTING:TAIL LIGHTS; ELECTRICAL SYSTEM: INTEGRATED TRAILER BRAKE CONTROL"
+   "component": "ELECTRICAL SYSTEM: INTEGRATED TRAILER BRAKE CONTROL; EXTERIOR LIGHTING:TAIL LIGHTS"
   },
   {
    "id": "26V103000",
@@ -21684,7 +21863,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V719000",
    "units": 17084,
-   "component": "SUSPENSION:REAR:SPRINGS:LEAF SPRING ASSEMBLY:HANGER/BRACKET; SUSPENSION:FRONT:STABILIZER BAR"
+   "component": "SUSPENSION:FRONT:STABILIZER BAR; SUSPENSION:REAR:SPRINGS:LEAF SPRING ASSEMBLY:HANGER/BRACKET"
   },
   {
    "id": "25V717000",
@@ -34932,7 +35111,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V125000",
    "units": 13769,
-   "component": "ELECTRICAL SYSTEM:12V/24V/48V BATTERY; ELECTRICAL SYSTEM:PROPULSION SYSTEM:DC/DC CONVERTER"
+   "component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:DC/DC CONVERTER; ELECTRICAL SYSTEM:12V/24V/48V BATTERY"
   },
   {
    "id": "25V124000",
@@ -35312,7 +35491,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V104000",
    "units": 15,
-   "component": "VISIBILITY:WINDSHIELD; VISIBILITY:GLASS, SIDE/REAR"
+   "component": "VISIBILITY:GLASS, SIDE/REAR; VISIBILITY:WINDSHIELD"
   },
   {
    "id": "25V103000",
@@ -36765,7 +36944,7 @@
    ],
    "text": {
     "en": {
-     "product": "STEERING",
+     "product": "AIR BAGS",
      "hazard": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Toyota Corolla, Corolla Cross, Corolla Cross Hybrid, Highlander, Highlander Hybrid, Tacoma, Lexus RX350, 2023-2024 NX250, and NX350 vehicles that may have been incorrectly repaired under previous NHTSA recall number 23V-480. An electrical connection inside the steering column's spiral cable assembly may be insufficiently welded, causing the connection to separate and deactivate the driver's air bag. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
      "consequence": "A deactivated driver's air bag will not deploy as intended, increasing the risk of injury during a crash.",
      "remedy": "Dealers will inspect and replace the spiral cable assembly as necessary, free of charge. Owner notification letters were mailed March 17, 2025. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is 25TA02. Lexus' number for this recall is 25LA02."
@@ -36773,7 +36952,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V040000",
    "units": 1716,
-   "component": "STEERING:COLUMN; AIR BAGS:FRONTAL:DRIVER CLOCKSPRING/SPIRAL CASSETTE"
+   "component": "AIR BAGS:FRONTAL:DRIVER CLOCKSPRING/SPIRAL CASSETTE; STEERING:COLUMN"
   },
   {
    "id": "25V037000",
@@ -36912,7 +37091,7 @@
    ],
    "text": {
     "en": {
-     "product": "FUEL SYSTEM, GASOLINE",
+     "product": "ELECTRICAL SYSTEM",
      "hazard": "Honda (American Honda Motor Co.) is recalling certain 2022-2025 Acura MDX Type-S, 2023-2025 Honda Pilot, and 2021-2025 Acura TLX Type-S vehicles. A software error in the fuel injection electronic control unit (FI-ECU) may cause an engine stall or a loss of power.",
      "consequence": "An engine stall or loss of power can increase the risk of a crash or injury.",
      "remedy": "Dealers will reprogram the FI-ECU software, free of charge. Owner notification letters were mailed March 17, 2025. Owners may contact Honda's customer service at 1-888-234-2138. Honda's numbers for this recall are EL1 and AL0."
@@ -36920,7 +37099,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V031000",
    "units": 294612,
-   "component": "FUEL SYSTEM, GASOLINE:FUEL INJECTION SYSTEM; ELECTRICAL SYSTEM:SOFTWARE"
+   "component": "ELECTRICAL SYSTEM:SOFTWARE; FUEL SYSTEM, GASOLINE:FUEL INJECTION SYSTEM"
   },
   {
    "id": "25V028000",
@@ -38531,191 +38710,6 @@
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=24V930000",
    "units": 697,
    "component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL"
-  },
-  {
-   "id": "24V927000",
-   "source": "us",
-   "date": "2024-12-12",
-   "makes": [
-    "jaguar"
-   ],
-   "brand": "Jaguar Land Rover North America, LLC",
-   "models": [
-    {
-     "make": "jaguar",
-     "name": "I-PACE",
-     "years": [
-      2019
-     ]
-    }
-   ],
-   "text": {
-    "en": {
-     "product": "ELECTRICAL SYSTEM",
-     "hazard": "Jaguar Land Rover North America, LLC (Jaguar) is recalling certain 2019 Jaguar I-PACE vehicles that received an improper interim repair under recall number 24V-633. The high-voltage battery may overheat.",
-     "consequence": "A high-voltage battery that overheats increases the risk of a fire.",
-     "remedy": "Owners are advised to park and charge their vehicle outside and away from structures and limit their charge to a maximum of 80% until the recall repair is complete. Dealers will update the battery energy control module software as an interim repair, free of charge. Owner notification letters were mailed February 6, 2025. As a final repair, Jaguar will repurchase the vehicles under recall number 24V-633. Owners may contact Jaguar customer service at 1-800-452-4827. Jaguar's number for this recall is H529."
-    }
-   },
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=24V927000",
-   "units": 85,
-   "component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRACTION BATTERY"
-  },
-  {
-   "id": "24V926000",
-   "source": "us",
-   "date": "2024-12-12",
-   "makes": [
-    "jeep"
-   ],
-   "brand": "Chrysler (FCA US, LLC)",
-   "models": [
-    {
-     "make": "jeep",
-     "name": "GRAND CHEROKEE",
-     "years": [
-      2024
-     ]
-    },
-    {
-     "make": "jeep",
-     "name": "GRAND CHEROKEE L",
-     "years": [
-      2024
-     ]
-    }
-   ],
-   "text": {
-    "en": {
-     "product": "STRUCTURE",
-     "hazard": "Chrysler (FCA US, LLC) is recalling certain 2024 Jeep Grand Cherokee and Grand Cherokee L vehicles. The radiator crossmember bolts may not be properly secured, which can lead to improper air bag deployments and a fuel leak during a crash. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 208, \"Occupant Crash Protection\" and 301, \"Fuel System Integrity.\"",
-     "consequence": "An improper air bag deployment can increase the risk of injury. A fuel leak can increase the risk of a fire.",
-     "remedy": "Dealers will inspect and secure the crossmember bolts as necessary, free of charge. Owner notification letters were mailed January 9, 2025. Owners may contact FCA customer service at 1-800-853-1403. FCA's number for this recall is D1B."
-    }
-   },
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=24V926000",
-   "units": 631,
-   "component": "STRUCTURE:FRAME AND MEMBERS; FUEL SYSTEM, GASOLINE; ENGINE AND ENGINE COOLING:COOLING SYSTEM:RADIATOR ASSEMBLY"
-  },
-  {
-   "id": "24V925000",
-   "source": "us",
-   "date": "2024-12-12",
-   "makes": [
-    "chevrolet"
-   ],
-   "brand": "General Motors, LLC",
-   "models": [
-    {
-     "make": "chevrolet",
-     "name": "EQUINOX EV",
-     "years": [
-      2025
-     ]
-    }
-   ],
-   "text": {
-    "en": {
-     "product": "FORWARD COLLISION AVOIDANCE",
-     "hazard": "General Motors LLC (GM) is recalling certain 2025 Chevrolet Equinox EV vehicles. The pedestrian alert sound system may have incorrect software and not produce sound at a sufficient volume. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 141, \"Minimum Sound Requirements for Hybrid and Electric Vehicles.\"",
-     "consequence": "A vehicle that fails to make sufficient sound may result in pedestrians being unaware of an approaching vehicle, increasing the risk of injury.",
-     "remedy": "Dealers will update the software in the body control module (BCM), free of charge. Owner notification letters were mailed January 21, 2025. Owners may contact Chevrolet customer service at 1-800-222-1020. GM's number for this recall is N242479760."
-    }
-   },
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=24V925000",
-   "units": 7606,
-   "component": "FORWARD COLLISION AVOIDANCE: WARNINGS:EXTERNAL/PEDESTRIAN ALERT; ELECTRICAL SYSTEM:BODY CONTROL MODULE/BCM"
-  },
-  {
-   "id": "24V923000",
-   "source": "us",
-   "date": "2024-12-11",
-   "makes": [
-    "suzuki"
-   ],
-   "brand": "Suzuki Motor USA, LLC",
-   "models": [
-    {
-     "make": "suzuki",
-     "name": "BURGMAN 400",
-     "years": [
-      2023,
-      2024,
-      2025
-     ]
-    }
-   ],
-   "text": {
-    "en": {
-     "product": "FUEL SYSTEM, GASOLINE",
-     "hazard": "Suzuki Motor USA, LLC (Suzuki) is recalling certain 2023-2025 Burgman 400 (AN400AM3-M5) scooters. The fuel supply hose assembly may contact the fuel vapor hose assembly, causing the fuel supply hose to become damaged and leak fuel.",
-     "consequence": "A fuel leak in the presence of an ignition source increases the risk of fire.",
-     "remedy": "Owners are advised that if they must ride the scooter before the safety recall repair has been completed, they should check the scooter for fuel leakage and proper operation as outlined in the \"Inspection before riding\" checklist in the owner's manual. Dealers will replace the fuel supply hose assembly and fuel vapor hose assembly with new parts, free of charge. Owner notification letters were mailed January 10, 2025. Owners may contact Suzuki customer service at 1-800-934-0934. Suzuki's number for this recall is 3A05."
-    }
-   },
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=24V923000",
-   "units": 556,
-   "component": "FUEL SYSTEM, GASOLINE:DELIVERY:HOSES, LINES/PIPING, AND FITTINGS"
-  },
-  {
-   "id": "24V920000",
-   "source": "us",
-   "date": "2024-12-10",
-   "makes": [
-    "kia"
-   ],
-   "brand": "Kia America, Inc.",
-   "models": [
-    {
-     "make": "kia",
-     "name": "SORENTO PHEV",
-     "years": [
-      2025
-     ]
-    }
-   ],
-   "text": {
-    "en": {
-     "product": "FUEL SYSTEM, GASOLINE",
-     "hazard": "Kia America, Inc. (Kia) is recalling certain 2025 Sorento Plug-In Hybrid vehicles. During a crash, the steering rack may damage the fuel line, which can result in a fuel leak.",
-     "consequence": "A fuel leak in the presence of an ignition source can increase the risk of a fire.",
-     "remedy": "Dealers will install a cover around the fuel line, free of charge. Owner notification letters were mailed January 10, 2025. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC328."
-    }
-   },
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=24V920000",
-   "units": 1385,
-   "component": "FUEL SYSTEM, GASOLINE:DELIVERY:HOSES, LINES/PIPING, AND FITTINGS"
-  },
-  {
-   "id": "24V918000",
-   "source": "us",
-   "date": "2024-12-10",
-   "makes": [
-    "jeep"
-   ],
-   "brand": "Chrysler (FCA US, LLC)",
-   "models": [
-    {
-     "make": "jeep",
-     "name": "RENEGADE",
-     "years": [
-      2021,
-      2022,
-      2023
-     ]
-    }
-   ],
-   "text": {
-    "en": {
-     "product": "STRUCTURE",
-     "hazard": "Chrysler (FCA US, LLC) is recalling certain 2021-2023 Jeep Renegade vehicles. The incorrect bumper reverse light assembly may have been installed. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 108, \"Lamps, Reflective Devices, and Associated Equipment.\"",
-     "consequence": "The incorrect reverse lights may have reduced visibility, and not alert pedestrians and other drivers that the vehicle is backing up, increasing the risk of a crash.",
-     "remedy": "Dealers will inspect and replace the bumper reverse light assembly, as necessary, free of charge. Owner notification letters were mailed January 30, 2025. Owners may contact FCA customer service at 1-800-853-1403. FCA's number for this recall is D7B."
-    }
-   },
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=24V918000",
-   "units": 2135,
-   "component": "STRUCTURE:BODY:BUMPERS; EXTERIOR LIGHTING:BACK UP LIGHTS"
   }
  ]
 }

@@ -1,9 +1,41 @@
 {
- "generatedAt": "2026-12-06T17:53:21.604Z",
+ "generatedAt": "2026-12-13T17:39:15.823Z",
  "source": "eu",
- "sourceUpdated": "2026-12-04",
- "lastReport": "Report-2026-48",
+ "sourceUpdated": "2026-12-11",
+ "lastReport": "Report-2026-49",
  "items": [
+  {
+   "id": "SR/03643/26",
+   "source": "eu",
+   "date": "2026-12-08",
+   "makes": [
+    "citroen"
+   ],
+   "brand": "Citroën",
+   "models": [
+    {
+     "name": "C3 Aircross V3, C3 V5"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Passenger car",
+     "hazard": "A mounting component near the 12 V battery connection assembly may interfere with the assembly in the event of a collision, causing a loss of electrical power. As a result, certain functions, including the opening of the vehicle doors from the outside, may fail. This could hinder the rescue of occupants following an accident, increasing the risk of injury. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 04/11/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Samochód osobowy",
+     "hazard": "Element montażowy w pobliżu zespołu przyłączeniowego akumulatora 12 V może zakłócać pracę zespołu w przypadku kolizji, powodując utratę energii elektrycznej. W rezultacie niektóre funkcje, w tym otwieranie drzwi pojazdu z zewnątrz, mogą nie działać. Może to utrudnić ratowanie osób znajdujących się w pojeździe po wypadku, zwiększając ryzyko obrażeń. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 04/11/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119651",
+   "level": "Serious risk",
+   "country": "France",
+   "production": "22.10.2025 - 23.03.2026"
+  },
   {
    "id": "SR/03464/26",
    "source": "eu",
