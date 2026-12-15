@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-13T17:39:23.276Z",
+ "generatedAt": "2026-12-15T05:05:31.662Z",
  "source": "us",
- "sourceUpdated": "Sun, 13 Dec 2026 08:03:54 GMT",
+ "sourceUpdated": "Mon, 14 Dec 2026 08:03:52 GMT",
  "items": [
   {
    "id": "26V803000",
@@ -1377,7 +1377,7 @@
    ],
    "text": {
     "en": {
-     "product": "ELECTRICAL SYSTEM",
+     "product": "ENGINE AND ENGINE COOLING",
      "hazard": "BMW of North America, LLC (BMW) is recalling certain 2012-2016 3 Series, 5 Series, Z4, 2012-2015 X1, 2013-2017 X3, 2015-2016 4 Series Gran Coupe, 2 Series Convertible, 2014-2016 328xi Gran Turismo, 2 Series Coupe, 4 Series Convertible, 3 Series Coupe, 3 Series Sportswagon, 2015-2018 X4, and 2016-2018 X5 xDrive40e vehicles. An improperly sealed electrical connector on the water pump may be exposed to water and short circuit.",
      "consequence": "A short circuit increases the risk of a fire.",
      "remedy": "Owners are advised to park their vehicles outside and away from structures until the recall remedy is completed. The remedy is currently under development. Owner notification letters are expected to be mailed in December 2026. Owners may contact BMW customer service at 1-800-525-7417. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning December 25, 2026. This recall replaces NHTSA recall number 24V608. Vehicles already repaired under the previous recall will need to have the new remedy completed."
@@ -1388,7 +1388,7 @@
    "advisory": [
     "parkOutside"
    ],
-   "component": "ELECTRICAL SYSTEM:WIRING:CONNECTORS/PLUGS/RECEPTACLES; ENGINE AND ENGINE COOLING:COOLING SYSTEM:PUMP"
+   "component": "ENGINE AND ENGINE COOLING:COOLING SYSTEM:PUMP; ELECTRICAL SYSTEM:WIRING:CONNECTORS/PLUGS/RECEPTACLES"
   },
   {
    "id": "26V732000",
@@ -4412,7 +4412,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V558000",
    "units": 19,
-   "component": "SUSPENSION:FRONT; SUSPENSION:CRITICAL FASTENERS"
+   "component": "SUSPENSION:CRITICAL FASTENERS; SUSPENSION:FRONT"
   },
   {
    "id": "26V550000",
@@ -5304,7 +5304,7 @@
    ],
    "text": {
     "en": {
-     "product": "ELECTRICAL SYSTEM",
+     "product": "SEAT BELTS",
      "hazard": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2025-2026 Camry Hybrid vehicles. The instrument cluster display may fail during vehicle startup, deactivating the hazard lights, turn signals, seat belt warning system, and smart key reminder. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 101, \"Control and Displays,\" 108, \"Lamps, Reflective Devices and Associated Equipment,\" 114, \"Theft Protection and Rollaway Prevention,\" and 208, \"Occupant Crash Protection.\"",
      "consequence": "An instrument cluster that fails to display critical safety information increases the risk of a crash or injury.",
      "remedy": "Dealers will update the display software, free of charge. Owner notification letters were mailed September 28, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 26TB16 and 26TA16."
@@ -5312,7 +5312,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V511000",
    "units": 508354,
-   "component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL; SEAT BELTS:FRONT:WARNING LIGHT/DEVICES; EXTERIOR LIGHTING:LIGHTING CONTROL MODULE:SOFTWARE; EXTERIOR LIGHTING:HAZARD FLASHING WARNING LIGHTS:SWITCH"
+   "component": "SEAT BELTS:FRONT:WARNING LIGHT/DEVICES; EXTERIOR LIGHTING:LIGHTING CONTROL MODULE:SOFTWARE; EXTERIOR LIGHTING:HAZARD FLASHING WARNING LIGHTS:SWITCH; ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL"
   },
   {
    "id": "26V510000",
@@ -8142,7 +8142,7 @@
    ],
    "text": {
     "en": {
-     "product": "SUSPENSION",
+     "product": "STRUCTURE",
      "hazard": "American Honda Motor Company (Honda) is recalling certain 2016-2022 Honda Pilot, 2017-2023 Ridgeline, 2019-2023 Passport, and 2014-2020 Acura MDX vehicles that were sold in Connecticut, Delaware, District of Columbia, Illinois, Indiana, Iowa, Kentucky, Maine, Maryland, Massachusetts, Michigan, Minnesota, Missouri, New Hampshire, New Jersey, New York, Ohio, Pennsylvania, Rhode Island, Vermont, Virginia, West Virginia, or Wisconsin. The rear subframe may corrode at the suspension mounting points, which can result in rear suspension component failure.",
      "consequence": "Failure of rear suspension components, such as the rear control arm, can cause a loss of vehicle handling and control, increasing the risk of a crash or injury.",
      "remedy": "Dealers will inspect the rear subframe and install a rear subframe reinforcement kit and, as necessary, repair or replace the rear subframe components, free of charge. Owner letters were mailed November 5, 2026. Owners may contact Honda's customer service at 1-888-234-2138. Honda's numbers for this recall are AOU and AOT. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning June 10, 2026."
@@ -8150,7 +8150,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V365000",
    "units": 965561,
-   "component": "SUSPENSION:REAR; STRUCTURE:FRAME AND MEMBERS"
+   "component": "STRUCTURE:FRAME AND MEMBERS; SUSPENSION:REAR"
   },
   {
    "id": "26V363000",
@@ -13171,7 +13171,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V169000",
    "units": 46787,
-   "component": "SEAT BELTS: REAR/OTHER:BUCKLE ASSEMBLY; SEAT BELTS:STATUS INDICATOR SWITCH"
+   "component": "SEAT BELTS:STATUS INDICATOR SWITCH; SEAT BELTS: REAR/OTHER:BUCKLE ASSEMBLY"
   },
   {
    "id": "26V166000",
@@ -23032,7 +23032,7 @@
    ],
    "text": {
     "en": {
-     "product": "ELECTRICAL SYSTEM",
+     "product": "POWER TRAIN",
      "hazard": "Lucid USA, Inc. (Lucid) is recalling certain 2024-2026 Air vehicles equipped with Pure Rear-Wheel Drive. Improperly secured bolts may allow the half-shaft to disconnect from the drive unit.",
      "consequence": "A disconnected half shaft can result in a loss of drive power, increasing the risk of a crash.",
      "remedy": "Lucid will remove, inspect, and install new bolts, free of charge. Owner notification letters were mailed December 3, 2025. Owners may contact Lucid at 1-888-995-8243. Lucid's number for this recall is SR-25-03-0."
@@ -23040,7 +23040,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V669000",
    "units": 225,
-   "component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:CRITICAL FASTENERS; POWER TRAIN:DRIVELINE:DRIVESHAFT"
+   "component": "POWER TRAIN:DRIVELINE:DRIVESHAFT; ELECTRICAL SYSTEM:PROPULSION SYSTEM:CRITICAL FASTENERS"
   },
   {
    "id": "25V668000",
@@ -26715,7 +26715,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V493000",
    "units": 100063,
-   "component": "STRUCTURE:BODY:ROOF AND PILLARS; STRUCTURE:EXTERIOR TRIM"
+   "component": "STRUCTURE:EXTERIOR TRIM; STRUCTURE:BODY:ROOF AND PILLARS"
   },
   {
    "id": "25V492000",
@@ -35111,7 +35111,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V125000",
    "units": 13769,
-   "component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:DC/DC CONVERTER; ELECTRICAL SYSTEM:12V/24V/48V BATTERY"
+   "component": "ELECTRICAL SYSTEM:12V/24V/48V BATTERY; ELECTRICAL SYSTEM:PROPULSION SYSTEM:DC/DC CONVERTER"
   },
   {
    "id": "25V124000",
@@ -36944,7 +36944,7 @@
    ],
    "text": {
     "en": {
-     "product": "AIR BAGS",
+     "product": "STEERING",
      "hazard": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2023 Toyota Corolla, Corolla Cross, Corolla Cross Hybrid, Highlander, Highlander Hybrid, Tacoma, Lexus RX350, 2023-2024 NX250, and NX350 vehicles that may have been incorrectly repaired under previous NHTSA recall number 23V-480. An electrical connection inside the steering column's spiral cable assembly may be insufficiently welded, causing the connection to separate and deactivate the driver's air bag. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 208, \"Occupant Crash Protection.\"",
      "consequence": "A deactivated driver's air bag will not deploy as intended, increasing the risk of injury during a crash.",
      "remedy": "Dealers will inspect and replace the spiral cable assembly as necessary, free of charge. Owner notification letters were mailed March 17, 2025. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's number for this recall is 25TA02. Lexus' number for this recall is 25LA02."
@@ -36952,7 +36952,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V040000",
    "units": 1716,
-   "component": "AIR BAGS:FRONTAL:DRIVER CLOCKSPRING/SPIRAL CASSETTE; STEERING:COLUMN"
+   "component": "STEERING:COLUMN; AIR BAGS:FRONTAL:DRIVER CLOCKSPRING/SPIRAL CASSETTE"
   },
   {
    "id": "25V037000",
@@ -37460,7 +37460,7 @@
    ],
    "text": {
     "en": {
-     "product": "EQUIPMENT",
+     "product": "BACK OVER PREVENTION",
      "hazard": "Jaguar Land Rover North America, LLC (Land Rover) is recalling certain 2023 Discovery Sport, 2023-2024 Defender, and 2023 Range Rover Evoque vehicles. The touchscreen in the center console may go blank at vehicle startup, resulting in the rearview camera image not displaying as intended. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \"Rear Visibility.\"",
      "consequence": "A rearview camera that does not display an image can reduce the driver's rear view, increasing the risk of a crash.",
      "remedy": "Dealers will update the touchscreen software, free of charge. Owner notification letters were mailed March 3, 2025. Owners may contact Land Rover's customer service at 1-800-637-6837. Land Rover's number for this recall is N972."
@@ -37468,7 +37468,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V016000",
    "units": 28370,
-   "component": "EQUIPMENT:ELECTRICAL:INFOTAINMENT:VIDEO (TOUCH)SCREEN/MONITOR/UNIT; BACK OVER PREVENTION:SOFTWARE"
+   "component": "BACK OVER PREVENTION:SOFTWARE; EQUIPMENT:ELECTRICAL:INFOTAINMENT:VIDEO (TOUCH)SCREEN/MONITOR/UNIT"
   },
   {
    "id": "25V015000",
@@ -38648,68 +38648,6 @@
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=24V932000",
    "units": 243,
    "component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRACTION MOTOR:CONTROLLER"
-  },
-  {
-   "id": "24V930000",
-   "source": "us",
-   "date": "2024-12-13",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "brand": "Daimler Vans USA, LLC",
-   "models": [
-    {
-     "make": "mercedes-benz",
-     "name": "SPRINTER 1500",
-     "years": [
-      2019,
-      2020,
-      2021,
-      2022
-     ]
-    },
-    {
-     "make": "mercedes-benz",
-     "name": "SPRINTER 2500",
-     "years": [
-      2019,
-      2020,
-      2021,
-      2022
-     ]
-    },
-    {
-     "make": "mercedes-benz",
-     "name": "SPRINTER 3500",
-     "years": [
-      2019,
-      2020,
-      2021,
-      2022
-     ]
-    },
-    {
-     "make": "mercedes-benz",
-     "name": "SPRINTER 4500",
-     "years": [
-      2019,
-      2020,
-      2021,
-      2022
-     ]
-    }
-   ],
-   "text": {
-    "en": {
-     "product": "ELECTRICAL SYSTEM",
-     "hazard": "Daimler Vans USA, LLC (DVUSA) is recalling certain 2019-2022 Mercedes-Benz Sprinter vehicles. The instrument cluster illumination may not be adjustable and appear too bright in certain lighting conditions. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 101, \"Controls and Displays.\"",
-     "consequence": "A display that is too bright can make it difficult for the driver to see critical safety information, increasing the risk of a crash.",
-     "remedy": "Dealers will update the instrument cluster software, free of charge. Owner notification letters were mailed January 31, 2025. Owners may contact DVUSA customer service at 1-877-762-8267. DVUSA's number for this recall is VS3BELKOM."
-    }
-   },
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=24V930000",
-   "units": 697,
-   "component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL"
   }
  ]
 }
