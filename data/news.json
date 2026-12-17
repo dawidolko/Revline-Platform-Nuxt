@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T21:43:26.490Z",
+ "generatedAt": "2026-12-17T02:23:31.066Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -70,7 +70,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 149
+   "count": 150
   },
   {
    "id": "motor1",
@@ -90,6 +90,183 @@
  ],
  "items": [
   {
+   "id": "ba278ebd1457",
+   "title": "VinFast’s Expansion in the PH Propped up by Manufacturing, Transport and Renewable Energy",
+   "url": "https://cleantechnica.com/2026/12/16/vinfasts-expansion-in-the-ph-propped-up-by-manufacturing-transport-and-renewable-energy/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-17T01:41:07.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "VINFAST’S push into the Philippine electric vehicle market is beginning to extend beyond vehicle sales, with plans for a manufacturing and supplier complex in New Clark City, electric public…"
+  },
+  {
+   "id": "8faa3ca2aa5b",
+   "title": "Landen Lewis lands full-time NASCAR Truck ride with Niece Motorsports",
+   "url": "https://www.motorsport.com/nascar-truck/news/landen-lewis-lands-full-time-nascar-truck-ride-with-niece-motorsports/10883354/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-17T00:42:35.000Z",
+   "makes": [
+    "chevrolet"
+   ],
+   "topics": [
+    "ev",
+    "motorsport"
+   ]
+  },
+  {
+   "id": "e788d73a00fc",
+   "title": "How Much Will Tesla FSD Approval Increase Tesla Sales In Europe?",
+   "url": "https://cleantechnica.com/2026/12/16/how-much-will-tesla-fsd-approval-increase-tesla-sales-in-europe/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-17T00:07:49.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": [],
+   "lead": "The European Union (EU) has agreed to allow Tesla’s Supervised FSD across the EU. (Yes, note that it’s not called “Full Self Driving” in Europe, but FSD is traditionally and broadly how we know and…"
+  },
+  {
+   "id": "72a5432b13a1",
+   "title": "Wawa Now Has More Than 300 Charging Stations",
+   "url": "https://insideevs.com/news/819136/ionna-ev-wawa-new-station/",
+   "source": "insideevs",
+   "lang": "en",
+   "published": "2026-12-16T23:47:36.000Z",
+   "makes": [],
+   "topics": [
+    "launch",
+    "ev"
+   ]
+  },
+  {
+   "id": "708b0c581f9b",
+   "title": "The verdict is in: Rosenbauer RT electric fire truck SLASHES departmet response times",
+   "url": "https://electrek.co/2026/12/16/the-verdict-is-in-rosenbauer-rt-electric-fire-truck-slashes-departmet-response-times/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-16T23:39:07.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Electric fire trucks make a ton of sense: they’re quick, quiet, powerful, and don’t add to the smoke and smog they’re sent to fight. But at airports , emergencies can combine high speeds, volatile…"
+  },
+  {
+   "id": "77601c357bf3",
+   "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+   "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-16T23:10:24.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": [],
+   "lead": "Tesla has suspended service in Round Rock, Texas, just north of Austin, just two weeks after expanding into the area. The suspension comes after a Cybercab crashed into a highway guardrail, in a…"
+  },
+  {
+   "id": "8047306e0f1e",
+   "title": "Rivian Officially Starts Rolling Out Its Answer To Tesla's Full Self-Driving",
+   "url": "https://insideevs.com/news/819135/rivian-point-to-point-launch/",
+   "source": "insideevs",
+   "lang": "en",
+   "published": "2026-12-16T23:09:52.000Z",
+   "makes": [
+    "rivian",
+    "tesla"
+   ],
+   "topics": []
+  },
+  {
+   "id": "d7143dea8ffc",
+   "title": "After The Electric M3, BMW Is Going Bonkers With An iX4 M",
+   "url": "https://www.carscoops.com/2348765/bmw-ix4-m-spy-shots/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-16T23:04:02.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "The BMW iX4 M appears to be bringing a similar treatment to the Neue Klasse SUV as the fully-electric M3. Even through camouflage, it certainly looks the part."
+  },
+  {
+   "id": "37d4f70444cd",
+   "title": "Japan's Honda HR-V Twin Gains RS Hybrid With Fake Gears",
+   "url": "https://www.carscoops.com/2346852/2027-honda-zr-v-hybrid-rs-japan/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-16T23:00:00.000Z",
+   "makes": [
+    "honda"
+   ],
+   "topics": [
+    "launch",
+    "ev"
+   ],
+   "lead": "Coming next year to the Japanese market, the recently unveiled Honda ZR-V e:HEV RS promises hybrid fuel economy with a dose of sporting attitude."
+  },
+  {
+   "id": "44bcc9611410",
+   "title": "Polski Samochód Elektryczny z perspektywy. Nadal tylko zapowiedzi i podpisy. Balczun: „Nikt nie ma wątpliwości”. Elektrowóz: Taa",
+   "url": "https://elektrowoz.pl/auta/polski-samochod-elektryczny-z-perspektywy-nadal-tylko-zapowiedzi-i-podpisy-balczun-nikt-nie-ma-watpliwosci-elektrowoz-taa/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2026-12-16T22:57:54.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "W środę, 16 grudnia, ElectroMobility Poland i Hon Hai Technology Group (Foxconn) ogłosiły podpisanie umowy joint-venture, której celem ma być wyprodukowanie..."
+  },
+  {
+   "id": "81969a28cb02",
+   "title": "Octopus Energy snaps up two solar farms in its $2B US clean energy push",
+   "url": "https://electrek.co/2026/12/16/octopus-energy-snaps-up-two-solar-farms-in-its-2b-us-clean-energy-push/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-16T22:35:13.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Octopus Energy just bought 250 megawatts (MW) of solar in California and Illinois, and the smaller of the two solar farms comes with a first for the UK energy company – its first US battery storage…"
+  },
+  {
+   "id": "fcec408227ca",
+   "title": "BMW iX4 M Will Have Staggered Wheels Like A Real Sports Car",
+   "url": "https://www.jalopnik.com/2348729/bmw-ix4-m-spy-shots-staggered-wheels/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-16T22:34:04.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "The large contact patches should be useful given how the iX4 M will have four electric motors putting out around 850 horsepower."
+  },
+  {
+   "id": "dea4cbeb81a6",
+   "title": "Citroën Says Production 2CV Won't Lose Its Quirkiness",
+   "url": "https://www.motor1.com/news/819127/citroen-2cv-concept-production-version/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-16T22:00:00.000Z",
+   "makes": [
+    "citroen"
+   ],
+   "topics": []
+  },
+  {
    "id": "9b99089804d5",
    "title": "BYD’s new Qin Plus EV is bigger, offers more range, and still starts at $15,000",
    "url": "https://electrek.co/2026/12/16/byds-new-qin-plus-ev-bigger-offers-more-range-still-starts-at-15000/",
@@ -102,7 +279,7 @@
    "topics": [
     "ev"
    ],
-   "lead": "BYD upgraded its affordable electric family car for the third generation. The new Qin Plus EV offers more driving range, gets an upgraded suspension, and still starts at around $15,000."
+   "lead": "BYD upgraded its affordable electric family car for the third generation. The new Qin Plus EV offers more driving range, upgraded tech, more space, an upgraded suspension, and still starts at around…"
   },
   {
    "id": "8d5b5f917682",
@@ -11157,174 +11334,6 @@
    ],
    "topics": [],
    "lead": "The flagship sedan also gets a trio of gauge cluster displays, new glass controls and a fantastically redesigned front end."
-  },
-  {
-   "id": "4736c2bdc40a",
-   "title": "Tesla ciśnie z nowym modelem. Musk nie chce przegrać",
-   "url": "https://autoblog.spidersweb.pl/tesla-cybercab-zaklad-musk-mkbhd",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-10T13:45:00.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": []
-  },
-  {
-   "id": "37043fb6f06e",
-   "title": "Inside Mercedes' new 15,000sq ft Abu Dhabi F1 club designed by Restoration Hardware",
-   "url": "https://www.motorsport.com/f1/news/inside-mercedes-new-15000sq-ft-abu-dhabi-f1-club-designed-by-restoration-hardware/10882018/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-10T13:42:30.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "b3517c0196d5",
-   "title": "Renault to sell Geely, Zeekr, and Lynk & Co cars in Brazil, Korea, Argentina",
-   "url": "https://electrek.co/2026/12/10/renault-geely-zeekr-lynk-co-distribution-brazil-korea-argentina/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-10T13:34:52.000Z",
-   "makes": [
-    "renault",
-    "zeekr"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Renault Group is about to start selling three more Chinese car brands. Under new agreements with Geely Auto Group announced today , Renault’s operations will distribute Zeekr and Lynk & Co in Brazil…"
-  },
-  {
-   "id": "5dbcf34f1f0e",
-   "title": "Nie będzie nowych fotoradarów, bo kierowcy i tak nie płacą mandatów",
-   "url": "https://autokult.pl/nie-bedzie-nowych-fotoradarow-bo-kierowcy-i-tak-nie-placa-mandatow,7360137263331360a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-10T13:32:23.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "3be2e0a3765c",
-   "title": "Rival F1 teams to run the 2027 London Marathon for charity",
-   "url": "https://www.motorsport.com/f1/news/rival-f1-teams-to-run-the-2027-london-marathon-for-charity/10882014/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-10T13:27:41.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "8e49d03d6337",
-   "title": "At $9,999, Is This 2014 VW Beetle TDI Convertible A Forbidden Pleasure?",
-   "url": "https://www.jalopnik.com/2340981/2014-volkswagen-beetle-tdi-convertible-for-sale-9999/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-10T13:25:00.000Z",
-   "makes": [
-    "volkswagen"
-   ],
-   "topics": [],
-   "lead": "Diesel prices are soaring, but this TDI VW Beetle gets a claimed 42 mpg. Is that efficient enough to offset prices and make it worth the $10k asking price?"
-  },
-  {
-   "id": "8af66ae91f1a",
-   "title": "Maserati Hits The Reset Button With New Models, V6 Hybrid, And A V8 Comeback",
-   "url": "https://www.motor1.com/news/818359/maserati-future-product-plan/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-10T13:19:30.000Z",
-   "makes": [
-    "maserati"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "9005107d304e",
-   "title": "FIA locks in 2030 WEC Hypercar framework, but major questions remain",
-   "url": "https://www.motorsport.com/wec/news/wec-imsa-hypercar-2030-regulations-wmsc-questions/10882000/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-10T13:16:21.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "d16c37d3cb3b",
-   "title": "The Bugatti Tourbillon Will Get A High-Priced Grand Sport Version: Report",
-   "url": "https://www.carscoops.com/2341863/bugatti-tourbillion-grand-sport-report/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-10T13:15:25.000Z",
-   "makes": [
-    "bugatti"
-   ],
-   "topics": [],
-   "lead": "Recent reports suggest that the incoming Bugatti Tourbillon hypercar will see a convertible Grand Sport variant with even lower production volumes in 2027."
-  },
-  {
-   "id": "4933ab027230",
-   "title": "Abu Dhabi Grand Prix sets new attendance record for second consecutive year",
-   "url": "https://www.motorsport.com/f1/news/abu-dhabi-grand-prix-sets-new-attendance-record-for-second-consecutive-year/10882011/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-10T13:12:29.000Z",
-   "makes": [
-    "mclaren"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "f6b59d06de80",
-   "title": "Harley-Davidson’s electric motorcycle company LiveWire just filed for bankruptcy, but there’s more",
-   "url": "https://electrek.co/2026/12/10/harley-davidsons-electric-motorcycle-company-livewire-just-filed-for-bankruptcy-but-theres-more/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-10T13:07:34.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ],
-   "lead": "LiveWire , the electric motorcycle company spun out of Harley-Davidson, has filed for Chapter 11 bankruptcy protection, marking a dramatic turn for one of the most prominent electric motorcycle…"
-  },
-  {
-   "id": "0a995c5cb596",
-   "title": "Mazowiecka policja wzmacnia flotę: 24 nowe radiowozy, w tym dwa auta dla psów",
-   "url": "https://moto.wp.pl/mazowiecka-policja-wzmacnia-flote-24-nowe-radiowozy-w-tym-dwa-auta-dla-psow-7360133220207072a",
-   "source": "wp-moto",
-   "lang": "pl",
-   "published": "2026-12-10T13:00:02.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "d445d0058ec2",
-   "title": "\"This is my last contract\" – Why Sergio Perez will end his F1 career in 2029",
-   "url": "https://www.motorsport.com/f1/news/why-sergio-perez-will-end-his-f1-career-in-2029/10881936/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-10T13:00:02.000Z",
-   "makes": [
-    "cadillac"
-   ],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
   }
  ]
 }
