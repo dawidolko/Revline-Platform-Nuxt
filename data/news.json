@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T21:12:28.313Z",
+ "generatedAt": "2026-12-18T00:34:09.240Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -18,9 +18,8 @@
   },
   {
    "id": "elektrowoz",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "autokult",
@@ -71,7 +70,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 150
+   "count": 149
   },
   {
    "id": "motor1",
@@ -90,6 +89,113 @@
   }
  ],
  "items": [
+  {
+   "id": "a77ef3bf6c7c",
+   "title": "Colorado is offering up to $7,500 off a new EV – but there’s a catch",
+   "url": "https://electrek.co/2026/12/17/colorado-is-offering-up-to-7500-off-a-new-ev-but-theres-a-catch/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-17T23:36:18.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Colorado is bumping up its EV tax credit on January 1, and if you’re lucky enough to get picked for the state’s new $3,000 EV rebate, you could save up to $7,500 on a new EV."
+  },
+  {
+   "id": "448e520c598e",
+   "title": "6 Gas Station Chains Accused Of Price Fixing Thanks To Everyone's Favorite New Technology, 'AI'",
+   "url": "https://www.carscoops.com/2347552/gas-station-chains-ai-price-fixing/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-17T23:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "A proposed class action says drivers have been overpaying for gas. The alleged cost per gallon looks small, but it doesn't take long to add up."
+  },
+  {
+   "id": "e011c6d3e66c",
+   "title": "Which $30,000 EV offers the most value?",
+   "url": "https://electrek.co/2026/12/17/30000-ev-offers-most-value/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-17T22:52:00.000Z",
+   "makes": [
+    "chevrolet",
+    "kia",
+    "nissan"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "You don’t have to spend a fortune to get a good electric car anymore. The Kia EV3 , Chevy Bolt, and Nissan Leaf all make a compelling case starting at around $30,000, but which one gives you the most…"
+  },
+  {
+   "id": "c127488c526c",
+   "title": "Atak na infrastrukturę Orlenu. Vitay/Orlen Charge może nie działać, karta RFID lub lokalna płatność powinna uruchomić proces",
+   "url": "https://elektrowoz.pl/ladowarki/atak-na-infrastrukture-orlenu-vitay-orlen-charge-moze-nie-dzialac-karta-rfid-lub-lokalna-platnosc-powinna-uruchomic-proces/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2026-12-17T22:12:59.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "W czwartek, 17 grudnia, doszło do szeroko zakrojonego ataku na infrastrukturę Orlenu. Pojawiły się problemy z płaceniem za paliwo, aplikacja Orlen..."
+  },
+  {
+   "id": "b13224b59225",
+   "title": "BMW’s new iX4 promises 400+ miles of range, and it’s almost here [Images]",
+   "url": "https://electrek.co/2026/12/17/bmws-new-ix4-400-miles-range-almost-here-images/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-17T22:12:28.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": [
+    "launch",
+    "ev"
+   ],
+   "lead": "BMW’s new iX4 is getting closer to hitting the road, with new images showing the electric SUV coupe arriving at UK docks ahead of its upcoming launch. The iX4 offers 428 miles of EPA range, more than…"
+  },
+  {
+   "id": "6b747772eb3d",
+   "title": "Could The Lexus LFA Successor Actually Return With A Twin-Turbo V8?",
+   "url": "https://www.carscoops.com/2350009/lexus-lfa-v8-successor/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-17T22:06:56.000Z",
+   "makes": [
+    "lexus"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Some thought the 2025 Lexus LFA Concept missed the mark as an EV. It's possible a combustion engine may find its way into the next LFA after all."
+  },
+  {
+   "id": "cf4c0d179fe2",
+   "title": "Wawa now offers EV charging at 1 in 4 stores",
+   "url": "https://electrek.co/2026/12/17/wawa-now-offers-ev-charging-at-1-in-4-stores/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-17T21:38:03.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "If you’re a fan of Wawa’s made-to-order hoagies and drive an EV, you’re in luck. The convenience store chain now offers EV charging at more than 300 stores – that’s around a quarter of all its…"
+  },
+  {
+   "id": "1a9808fd4c34",
+   "title": "SpaceX Will Intentionally Burn Up 1,000 Of Its Starlink Satellites",
+   "url": "https://www.jalopnik.com/2347399/spacex-will-intentionally-burn-up-1000-starlink-satellites/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-17T21:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Announcing the de-orbit of 1,000 at once represents just under 10% of SpaceX's current fleet, and about 3.5% of all satellites, ever."
+  },
   {
    "id": "a3d453d1d90b",
    "title": "Chevy, GMC, and Cadillac EV drivers gain access to another 900 fast chargers",
@@ -395,6 +501,21 @@
    ],
    "topics": [],
    "lead": "The upcoming SUV will combine Audi’s premium design and tech with the rugged, go-anywhere capability Scout is building its name around."
+  },
+  {
+   "id": "02f3bdfd4757",
+   "title": "Nowy Renault Megane E-Tech LFP ma większą baterię, szybciej się ładuje i jest tańszy. Na razie w innych krajach",
+   "url": "https://elektrowoz.pl/auta/nowy-renault-megane-e-tech-lfp-ma-wieksza-baterie-szybciej-sie-laduje-i-jest-tanszy-na-razie-w-innych-krajach/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2026-12-17T18:14:32.000Z",
+   "makes": [
+    "renault"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Renault oficjalnie wprowadziło do sprzedaży nowe Renault Megane E-Tech Electric. Z punktu widzenia użytkownika najważniejsza zmiana to wzrost pojemności baterii z..."
   },
   {
    "id": "096dcb38ba8d",
@@ -11202,121 +11323,6 @@
    "makes": [],
    "topics": [],
    "lead": "The European Parliament still has the opportunity to ensure that international airlines pay for their pollution, when it votes early next year. The EU government’s vote to delay the scope extension…"
-  },
-  {
-   "id": "4733e4b9684a",
-   "title": "Volvo w trudnym położeniu. Zwołano spotkanie pracowników",
-   "url": "https://autokult.pl/volvo-w-trudnym-polozeniu-zwolano-spotkanie-pracownikow,7360511646033952a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-11T14:56:47.000Z",
-   "makes": [
-    "volvo"
-   ],
-   "topics": []
-  },
-  {
-   "id": "59aeb93c2fac",
-   "title": "Chińczycy pomogą ratować Maserati. Ujawniono plan na najbliższe lata",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-chinczycy-pomoga-ratowac-maserati-ujawniono-plan-na-najblizs,nId,23586517",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-11T14:42:49.000Z",
-   "makes": [
-    "maserati"
-   ],
-   "topics": []
-  },
-  {
-   "id": "db0962a2caa0",
-   "title": "US Army Testing More Driverless EVs Than Ever Before",
-   "url": "https://cleantechnica.com/2026/12/11/driverless-evs-us-defense-army-autonomous-fleet/",
-   "source": "cleantechnica",
-   "lang": "en",
-   "published": "2026-12-11T14:34:02.000Z",
-   "makes": [],
-   "topics": [
-    "test",
-    "ev"
-   ],
-   "lead": "US self-driving vehicle innovators are lending their expertise to a driverless EV demonstration project at Fort Benning as part of a broader project to bring autonomous operation to the Army's fleet…"
-  },
-  {
-   "id": "c4221b2e0634",
-   "title": "What New Car Has The Worst Interior?",
-   "url": "https://www.jalopnik.com/2342981/what-new-car-has-worst-interior-reader-question/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-11T14:25:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "Making a bad car in 2026 is sort of hard, to be honest. However, some make it through by sheer force of will."
-  },
-  {
-   "id": "2d6f7d1ab3a6",
-   "title": "Nowy Nissan Skyline wyciekł do sieci. Czekaliście 13 lat",
-   "url": "https://autoblog.spidersweb.pl/nissan-skyline-2027-wyciek-zdjecia",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-11T14:13:00.000Z",
-   "makes": [
-    "nissan"
-   ],
-   "topics": []
-  },
-  {
-   "id": "cc6ceaa46158",
-   "title": "Rolls-Royce's Giant Electric SUV Will Have The Coolest Frunk Opening Yet",
-   "url": "https://www.jalopnik.com/2343228/rolls-royce-electric-suv-cullinan-replacement-spy-shots/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-11T14:09:54.000Z",
-   "makes": [
-    "rolls-royce"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "This new SUV could replace the Cullinan, and its frunk will be accessed by a split-opening hood design with hinges in the center."
-  },
-  {
-   "id": "3925cd6a9d62",
-   "title": "Guenther Steiner urges Oscar Piastri to put himself on the F1 driver market",
-   "url": "https://www.motorsport.com/f1/news/guenther-steiner-urges-oscar-piastri-to-put-himself-on-the-f1-driver-market/10882263/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-11T14:07:33.000Z",
-   "makes": [
-    "mclaren"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "99539c00b455",
-   "title": "Z autostrady A4 pod Krakowem ubyło 9 tys. aut dziennie. To przez jeden węzeł",
-   "url": "https://motoryzacja.interia.pl/polskie-drogi/news-z-autostrady-a4-pod-krakowem-ubylo-9-tys-aut-dziennie-to-prz,nId,23586635",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-11T13:55:53.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "c5b4b7f8f02f",
-   "title": "Wheel-E Podcast: StepRanger review, NYC bans Class 3 e-bikes, more",
-   "url": "https://electrek.co/2026/12/11/wheel-e-podcast-stepranger-review-nyc-bans-class-3-e-bikes-more/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-11T13:50:05.000Z",
-   "makes": [],
-   "topics": [
-    "test",
-    "ev",
-    "recall"
-   ],
-   "lead": "This week on Electrek ’s Wheel-E podcast, we discuss the most popular news stories from the world of electric bikes and other nontraditional electric vehicles. This time, that includes a test of the…"
   }
  ]
 }
