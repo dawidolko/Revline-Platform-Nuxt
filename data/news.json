@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T00:34:09.240Z",
+ "generatedAt": "2026-12-18T06:34:06.405Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -70,7 +70,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 149
+   "count": 148
   },
   {
    "id": "motor1",
@@ -89,6 +89,151 @@
   }
  ],
  "items": [
+  {
+   "id": "e91814ece126",
+   "title": "Glovis Navis to pływający parking - gigant. Pomieści nawet 10 800 aut",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-glovis-navis-to-plywajacy-parking-gigant-pomiesci-nawet-10-8,nId,23589653",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-18T06:05:03.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "24df4876657a",
+   "title": "Nowe auto za 54900 zł? W Polsce? To prawda. Sprawdzam, co za to dostaniesz",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/fiat-pandina-juz-za-54900-zl-sprawdzam-co-jest-a-czego-nie-ma-w-standardzie/z83p176",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-18T05:55:00.000Z",
+   "makes": [
+    "fiat"
+   ],
+   "topics": []
+  },
+  {
+   "id": "5d2f840981f2",
+   "title": "Warsztaty w Polsce zmieniają właścicieli. Czy Ukraińcy mają łatwiej?",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-warsztaty-w-polsce-zmieniaja-wlascicieli-czy-ukraincy-maja-l,nId,23589123",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-18T05:28:03.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "d87071cbdf98",
+   "title": "China's BYD Denza Z Just Lapped The Ring Faster Than A 911 GT3, But Not A Corvette ZR1",
+   "url": "https://www.carscoops.com/2350150/chinese-denza-z-sets-nurburgring-ev-record/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-18T05:12:46.000Z",
+   "makes": [
+    "byd",
+    "chevrolet",
+    "porsche"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Denza's 1,582-hp Z Racing just set a new Nürburgring EV benchmark, beating Porsche's Taycan and the 2,977-hp Yangwang U9 Xtreme in the process."
+  },
+  {
+   "id": "c2235eb99b72",
+   "title": "Ex-F1 driver Jack Doohan secures factory Toyota drive in Super GT",
+   "url": "https://www.motorsport.com/supergt/news/ex-f1-driver-jack-doohan-secures-factory-toyota-drive-in-super-gt/10883582/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-18T04:25:32.000Z",
+   "makes": [
+    "toyota"
+   ],
+   "topics": [
+    "test",
+    "motorsport"
+   ]
+  },
+  {
+   "id": "67caa0e02d9d",
+   "title": "Wycieraczki zostawiają smugi. Zanim kupisz nowe, zrób jedną rzecz",
+   "url": "https://motoryzacja.interia.pl/porady/news-wycieraczki-zostawiaja-smugi-zanim-kupisz-nowe-zrob-jedna-rz,nId,23589159",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-18T04:22:02.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "194dcc12526f",
+   "title": "New Software: ’Tis the Season",
+   "url": "https://cleantechnica.com/2026/12/17/new-software-tis-the-season/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-18T04:08:29.000Z",
+   "makes": [
+    "rivian"
+   ],
+   "topics": [],
+   "lead": "Holiday Mode brings festive touches to your Rivian, plus new cold-weather comfort for winter driving. The holidays have a way of filling the calendar: the tree to haul, the relatives to pick up, the…"
+  },
+  {
+   "id": "b702f796f6b9",
+   "title": "Cybercabs Misbehaving As Tesla CEO Elon Musk Faces Off Against Congress",
+   "url": "https://cleantechnica.com/2026/12/17/tesla-cybercab-crashes-elon-musk-congress-investigates/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-18T03:50:40.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": [],
+   "lead": "Tesla CEO Elon Musk has some 'splaining to do before Congress with the Cybercab being just the tip of an iceberg of investigations to come (Cybercab toy; cropped, courtesy of Tesla)."
+  },
+  {
+   "id": "1f6ff082c066",
+   "title": "Super Formula set for largest grid since 1997 as Toyota reveals 2027 line-up",
+   "url": "https://www.motorsport.com/super-formula/news/super-formula-set-for-largest-grid-since-1997-as-toyota-reveals-2027-line-up/10883576/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-18T03:36:55.000Z",
+   "makes": [
+    "honda",
+    "toyota"
+   ],
+   "topics": [
+    "launch"
+   ]
+  },
+  {
+   "id": "723b9679acb5",
+   "title": "Rivian Point to Point: Your Questions, Answered",
+   "url": "https://cleantechnica.com/2026/12/17/rivian-point-to-point-your-questions-answered/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-18T02:24:05.000Z",
+   "makes": [
+    "rivian"
+   ],
+   "topics": [
+    "launch"
+   ],
+   "lead": "Most frequently asked questions about our most anticipated update yet There’s been so much excitement since we debuted Point to Point at our Autonomy & AI Day event last week. Today, as we begin…"
+  },
+  {
+   "id": "ffc27976404c",
+   "title": "Rivian Releases R2 Premium for $52,000",
+   "url": "https://cleantechnica.com/2026/12/17/rivian-releases-r2-premium-for-52000/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-18T00:59:26.000Z",
+   "makes": [
+    "rivian"
+   ],
+   "topics": [
+    "launch"
+   ],
+   "lead": "About 6 months ago, Rivian launched the R2. However, initially, it was just the $58,000 R2 Performance with Launch Package that was being delivered to customers. (Technically, the price is $57,990…"
+  },
   {
    "id": "a77ef3bf6c7c",
    "title": "Colorado is offering up to $7,500 off a new EV – but there’s a catch",
@@ -11185,144 +11330,6 @@
    "makes": [],
    "topics": [],
    "lead": "The U.S. House has passed the Connected Vehicle Security Act of 2026. It now moves to the Senate, then to the White House for President Trump's signature."
-  },
-  {
-   "id": "55b0cfabd994",
-   "title": "Nowe ceny paliw od soboty. Minister ma dobre wiadomości dla kierowców",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-nowe-ceny-paliw-od-soboty-minister-ma-dobre-wiadomosci-dla-k,nId,23586958",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-11T16:02:03.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "422fc9875992",
-   "title": "Lewis Hamilton explains why his Ferrari F40 Monza arrival was a 200-metre drive",
-   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-explains-why-his-ferrari-f40-monza-arrival-was-a-200-metre-drive/10882287/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-11T16:00:02.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "e0bf6dbe2f49",
-   "title": "Nowa Tesla przyłapana. Chyba leci w kosmos",
-   "url": "https://autoblog.spidersweb.pl/tesla-roadster-spacex-starbase-zdjecia",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-11T15:47:00.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": []
-  },
-  {
-   "id": "0e9dbc8fe842",
-   "title": "How rising Honda star Diogo Moreira exceeded his goals for rookie MotoGP season",
-   "url": "https://www.motorsport.com/motogp/news/how-rising-honda-star-diogo-moreira-exceeded-his-goals-for-rookie-motogp-season/10882132/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-11T15:40:03.000Z",
-   "makes": [
-    "honda"
-   ],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "5f6040f7d8df",
-   "title": "Ford Working On New Global Affordable Work-Focused Truck Called Frontline",
-   "url": "https://www.carscoops.com/2343371/ford-frontline/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-11T15:39:18.000Z",
-   "makes": [
-    "ford"
-   ],
-   "topics": [],
-   "lead": "Ford is working on a new global, work-focused smaller and more affordable truck, perhaps similar to the Fathom."
-  },
-  {
-   "id": "4abe631cfb6a",
-   "title": "VW Postpones Decision On Georgia Plant That Could Determine Audi's U.S. Fate",
-   "url": "https://www.jalopnik.com/2343342/vw-postpones-decision-georgie-plant/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-11T15:25:36.000Z",
-   "makes": [
-    "audi",
-    "volkswagen"
-   ],
-   "topics": [],
-   "lead": "Plus, one senator is blocking the Chinese car ban bill from becoming law, and more."
-  },
-  {
-   "id": "4fbe35b5eeaf",
-   "title": "Maserati zaskoczyło. Nowy model ma unoszone drzwi i silnik V8",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/premiery/news-maserati-zaskoczylo-nowy-model-ma-unoszone-drzwi-i-silnik-v8,nId,23586916",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-11T15:25:02.000Z",
-   "makes": [
-    "maserati"
-   ],
-   "topics": [
-    "launch"
-   ]
-  },
-  {
-   "id": "d40a4b66e9a8",
-   "title": "These Are The Silliest Cars To Get A 'Rugged' Trim Level",
-   "url": "https://www.jalopnik.com/2342946/whats-the-silliest-car-that-got-rugged-trim-level-reader-answers/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-11T15:25:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "Some rugged packages and trim levels add real-world capability, but these are just plain silly."
-  },
-  {
-   "id": "159d8ab4ccbf",
-   "title": "Red Bull: 'Performance degradation' a serious issue to fix in F1's off-season",
-   "url": "https://www.motorsport.com/f1/news/red-bull-performance-degradation-a-serious-issue-to-fix-over-winter/10882033/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-11T15:09:19.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "32c0e7d58668",
-   "title": "Why Isack Hadjar regrets harsh radio exchanges with former Racing Bulls engineer",
-   "url": "https://www.motorsport.com/f1/news/isack-hadjar-admits-he-regrets-being-mean-to-former-f1-race-engineer-over-team-radio/10882108/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-11T15:00:04.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "a317e2ea4009",
-   "title": "Governments Extend Long-Haul Flight Tax Exemptions Following Airline Lobbying",
-   "url": "https://cleantechnica.com/2026/12/11/governments-extend-long-haul-flight-tax-exemptions-following-airline-lobbying/",
-   "source": "cleantechnica",
-   "lang": "en",
-   "published": "2026-12-11T14:59:28.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "The European Parliament still has the opportunity to ensure that international airlines pay for their pollution, when it votes early next year. The EU government’s vote to delay the scope extension…"
   }
  ]
 }
