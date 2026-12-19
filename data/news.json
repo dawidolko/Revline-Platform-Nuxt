@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T18:24:31.064Z",
+ "generatedAt": "2026-12-19T22:07:32.212Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -18,9 +18,8 @@
   },
   {
    "id": "elektrowoz",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "autokult",
@@ -91,6 +90,162 @@
  ],
  "items": [
   {
+   "id": "121ad2dec9d5",
+   "title": "These Are The Cars Jalopnik Readers Think Are Overpriced",
+   "url": "https://www.jalopnik.com/2350021/what-is-the-most-overpriced-car-right-now-reader-answers/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-19T21:45:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "New trucks and cars, old desirable classics, and just about everything in between is overpriced, according to our readers."
+  },
+  {
+   "id": "60ad5d7e07a6",
+   "title": "Why Bench Seats Disappeared In Cars But Continued In Trucks",
+   "url": "https://www.jalopnik.com/2345709/why-most-cars-wont-consider-with-bench-seats-but-trucks-love-them/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-19T21:45:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Front bench seats were once standard in American cars, but you can't buy a new sedan with one today. At least pickup trucks are still carrying the torch."
+  },
+  {
+   "id": "a6bd7be4cf0b",
+   "title": "How Performance Has Changed Over 6 Generations Of The BMW M3",
+   "url": "https://www.jalopnik.com/2347316/how-performance-changed-6-generations-of-the-bmw-m3/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-19T21:05:00.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": [],
+   "lead": "Over the last 40 years, BMW's quintessential sports sedan has slowly evolved from a lightweight touring champion to a bona fide AWD supercar hunter."
+  },
+  {
+   "id": "b3dae28ab0d9",
+   "title": "How Much You Should Expect To Spend On Toyota RAV4 Hybrid Battery Replacement",
+   "url": "https://www.carscoops.com/2345464/how-much-spend-toyota-rav4-hybrid-battery-replacement/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-19T21:00:00.000Z",
+   "makes": [
+    "toyota"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Though new Toyota RAV4 hybrids come with a 10-year battery warranty, it's important to understand what you can expect to pay for a replacement down the road."
+  },
+  {
+   "id": "6cdf69356d03",
+   "title": "Here's How Much A 2021 Audi RS 5 Sportback Has Depreciated In 5 Years",
+   "url": "https://www.jalopnik.com/2345525/2021-audi-rs5-sportback-5-year-depreciation/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-19T20:25:00.000Z",
+   "makes": [
+    "audi"
+   ],
+   "topics": [
+    "launch"
+   ],
+   "lead": "Kelley Blue Book, CarEdge, iSeeCars, and Autotrader reveal how much value the 2021 Audi RS 5 Sportback has lost after five years on the market."
+  },
+  {
+   "id": "210959a63e43",
+   "title": "BMW Dealership Hit With $600,000 Penalty Over Unauthorized Credit Check",
+   "url": "https://www.jalopnik.com/2350736/bmw-dealership-hit-600-000-unauthorized-credit-check/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-19T20:05:00.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": [],
+   "lead": "\"Both managers also asked Coleman out on dates, the lawsuit said.\" Because of course they did. Maybe just don't be creepy at your job."
+  },
+  {
+   "id": "c71108938bb2",
+   "title": "When Did Pontiac Stop Offering The Trans Am's Hood Bird?",
+   "url": "https://www.carscoops.com/2345296/pontiac-trans-am-hood-bird-final-year/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-19T20:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "The Pontiac Trans Am is best known for its screaming chicken graphic across its hood. Only some cars got this treatment, and it almost never happened."
+  },
+  {
+   "id": "8c04b299dee0",
+   "title": "Cleetus McFarland buys an entire fleet of Legends cars",
+   "url": "https://www.motorsport.com/general/news/cleetus-mcfarland-buys-an-entire-fleet-of-legends-cars/10883973/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-19T19:07:20.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "863555b0db31",
+   "title": "Where Cummins Manufactures Its Diesel (And Non-Diesel) Engines",
+   "url": "https://www.carscoops.com/2345217/where-cummins-manufactures-diesel-engines/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-19T19:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Although Cummins is headquartered in the U.S., its engines are built around the world. Cummins doesn't just make diesel engines anymore, either."
+  },
+  {
+   "id": "9e94316a9a22",
+   "title": "Zmiany w rejestracji aut od 18 stycznia. Urzędnicy obawiają się chaosu",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-zmiany-w-rejestracji-aut-od-18-stycznia-urzednicy-obawiaja-s,nId,23589030",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-19T18:35:02.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "bdec6454d378",
+   "title": "Śmiertelnie groźne poduszki Takata. W tych autach trzeba je natychmiast wymienić",
+   "url": "https://www.auto-swiat.pl/porady/o-co-chodzi-z-airbagami-takata-sprawdz-czy-twoje-auto-tez-jest-na-liscie/pkqz6je",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-19T18:31:00.000Z",
+   "makes": [],
+   "topics": [
+    "recall"
+   ]
+  },
+  {
+   "id": "4be0968a8548",
+   "title": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
+   "url": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-19T18:28:08.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "The Cincinnati Metro area is entering a new era of public transportation with the deployment of its first battery-electric transit bus. The new buses will be bringing quieter, cleaner transit options…"
+  },
+  {
+   "id": "0e23de284651",
+   "title": "Can You Legally String Your Car Up In Christmas Lights?",
+   "url": "https://www.jalopnik.com/2344091/can-drivers-legally-string-cars-christmas-lights/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-19T18:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Trying to outshine your neighbor's inflatable Santa from the driver's seat? Read this before you wire up your bumper and hit the road."
+  },
+  {
    "id": "9fd0ec64da99",
    "title": "Renault i Geely idą w ślady Fiata. Mogą przerabiać elektryki na hybrydy",
    "url": "https://motoryzacja.interia.pl/wiadomosci/news-renault-i-geely-ida-w-slady-fiata-moga-przerabiac-elektryki,nId,23590003",
@@ -115,6 +270,17 @@
    "makes": [],
    "topics": [],
    "lead": "These days, there are more than a few four-door sedans that can take on the sports car segment. These 12 are our picks for the current best-of-the-best."
+  },
+  {
+   "id": "2dff6eb10905",
+   "title": "Chiński producent odkurzaczy, Dreame, zarezerwował największe stoisko na CES i właśnie się wycofał. Trzy tygodnie przed imprezą",
+   "url": "https://elektrowoz.pl/auta/chinski-producent-odkurzaczy-dreame-zarezerwowal-najwieksze-stoisko-na-ces-i-wlasnie-sie-wycofal-trzy-tygodnie-przed-impreza/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2026-12-19T17:47:57.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Dreame to chiński producent odkurzaczy, suszarek, oczyszczaczy powietrza i innych urządzeń elektronicznych AGD. Firma swego czasu postanowiła powtórzyć sukces Xiaomi, ogłosiła..."
   },
   {
    "id": "f3a763e4014b",
@@ -271,6 +437,20 @@
    "published": "2026-12-19T16:25:00.000Z",
    "makes": [],
    "topics": []
+  },
+  {
+   "id": "228fcaed4fe5",
+   "title": "ID. Software 6.0 /Cupra Raval/ podkręca licznik przebiegu na postoju? Panie VW-Turek, OK, tylko nie w tę stronę!",
+   "url": "https://elektrowoz.pl/porady/id-software-6-0-cupra-raval-podkreca-licznik-przebiegu-na-postoju-panie-vw-turek-ok-tylko-nie-w-te-strone/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2026-12-19T16:15:34.000Z",
+   "makes": [
+    "cupra",
+    "volkswagen"
+   ],
+   "topics": [],
+   "lead": "W internecie pojawiają się przeczucia nabywców aut z ID. Software 6.0, że w ich samochodach przebieg może być niewłaściwie zliczany. Taką..."
   },
   {
    "id": "0c36154b9e9e",
@@ -11099,199 +11279,6 @@
    "topics": [
     "launch"
    ]
-  },
-  {
-   "id": "c1af6eb022b0",
-   "title": "Grand Theft Auto VI Cleans Up Game Awards, Wins Game Of The Year",
-   "url": "https://www.carscoops.com/2344638/gta6-wins-goty/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-14T05:37:22.000Z",
-   "makes": [],
-   "topics": [
-    "launch"
-   ],
-   "lead": "Less than a month after launch, GTA 6 took the top prize at the Game Awards, beating Zelda, Resident Evil Requiem, and 007 First Light to the honor."
-  },
-  {
-   "id": "416b3d1ec78f",
-   "title": "Jak dobrze wydać 50 tys. zł? Na te samochody. Szczególnie na jeden z nich. Warty każdej złotówki",
-   "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/jaki-samochod-do-50-tys-zl-ktorys-z-tych-jeden-jest-wart-kazdej-zlotowki/ynyxm79",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-14T05:31:00.000Z",
-   "makes": [
-    "fiat",
-    "hyundai",
-    "mazda",
-    "opel",
-    "skoda",
-    "toyota"
-   ],
-   "topics": []
-  },
-  {
-   "id": "629205c83d11",
-   "title": "Jetour X70 Plus nie jest najmocniejszy ani najtańszy. Ma inny atut",
-   "url": "https://motoryzacja.interia.pl/testy/news-jetour-x70-plus-nie-jest-najmocniejszy-ani-najtanszy-ma-inny,nId,23587246",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-14T05:25:02.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "dcfa38f57ebc",
-   "title": "Nie przyjmiesz mandatu, a i tak tracisz \"prawko\". Ministerstwo wyjaśnia",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-nie-przyjmiesz-mandatu-a-i-tak-tracisz-prawko-ministerstwo-w,nId,23586645",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-14T05:15:02.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "2eb55f75044b",
-   "title": "Rusza tygodniowa akcja policji. W całej Europie. Jeden dzień będzie szczególny",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/wielka-akcja-policji-od-poniedzialku-14-grudnia-cala-europa-przez-7-dni/km7f517",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-14T04:55:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "63442464605e",
-   "title": "Nowe przepisy o bateriach. Mają wytrzymać godzinę po wypadku bez zapłonu",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-nowe-przepisy-o-bateriach-maja-wytrzymac-godzine-po-wypadku,nId,23587304",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-14T04:50:02.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "019b233f8609",
-   "title": "These 7 EVs Have Had The Least Recalls So Far",
-   "url": "https://www.jalopnik.com/2343681/evs-least-recalls/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-14T04:25:00.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [
-    "ev",
-    "recall"
-   ],
-   "lead": "Recalls are a fact of automotive life; every Tesla from 2022 has had at least 18 so far. But some '22 models have far fewer recalls - one has had just three."
-  },
-  {
-   "id": "aba674644298",
-   "title": "These 5 Toyotas Maintain Their 5-Year Value Better Than The Rest",
-   "url": "https://www.carscoops.com/2340245/toyotas-maintain-5-year-value-best/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-14T04:00:00.000Z",
-   "makes": [
-    "toyota"
-   ],
-   "topics": [],
-   "lead": "Toyotas have a reputation for excellent reliability, which leads them to hold their value well. Five of them stand head and shoulders above the rest."
-  },
-  {
-   "id": "3ba650a36be7",
-   "title": "Can Law Enforcement Turn Seized Vehicles Into Police Cars?",
-   "url": "https://www.jalopnik.com/2343850/can-law-enforcement-transform-seized-vehicles-into-police-cars/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-14T02:25:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "In the United States, seized property - cash, guns, even cars - is the property of the agency that seizes it."
-  },
-  {
-   "id": "3c6d09459f90",
-   "title": "George Russell and Kimi Antonelli reveal dream racing series away from F1",
-   "url": "https://www.motorsport.com/culture/news/before-fighting-back-in-27-russell-and-antonelli-reveal-dream-series-winter-plans-and-2027-mindset-/10882648/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-14T00:00:02.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "c731d64baf77",
-   "title": "George Russell reveals his dream car in heartwarming FIA awards video",
-   "url": "https://www.motorsport.com/culture/news/george-russell-reveals-his-dream-car-daily-driver-and-biggest-dream-in-heartwarming-fia-awards-chat/10882645/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-13T23:23:42.000Z",
-   "makes": [],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "fab19fe72266",
-   "title": "License Plate Shredders Prevent Fraud And Are Quite Entertaining To Watch",
-   "url": "https://www.jalopnik.com/2343967/license-plate-shredders-prevent-fraud-cloning-entertaining-to-watch/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-13T23:05:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "Commercial plate shredders can instantly turn a stack of old license plates into a heap of metal confetti."
-  },
-  {
-   "id": "ae4d47120388",
-   "title": "TRD Is Cooking Up Something Special Based On The Original Toyota 86",
-   "url": "https://www.carscoops.com/2343128/trd-50th-anniversary-toyota-86-concept/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-13T23:00:00.000Z",
-   "makes": [
-    "toyota"
-   ],
-   "topics": [
-    "launch"
-   ],
-   "lead": "Just in time for TRD's 50th anniversary, the performance brand is teasing a modified version of the Toyota 86 to be unveiled at the upcoming Tokyo Auto Salon."
-  },
-  {
-   "id": "0f1fda9abe31",
-   "title": "Stellantis zabija Fiata we WŁOSZECH. Leapmotor T03 kupowany chętniej niż Fiat 500 we wszystkich wersjach",
-   "url": "https://elektrowoz.pl/auta/stellantis-zabija-fiata-we-wloszech-leapmotor-t03-kupowany-chetniej-niz-fiat-500-we-wszystkich-wersjach/",
-   "source": "elektrowoz",
-   "lang": "pl",
-   "published": "2026-12-13T22:05:42.000Z",
-   "makes": [
-    "fiat",
-    "leapmotor"
-   ],
-   "topics": [],
-   "lead": "Któż by się spodziewał? Koncern Stellantis, właściciel m.in. marki Fiat, wprowadził chińskiego Leapmotora do swoich salonów. Auta kuszą wykończeniem, rozbudowanym oprogramowaniem..."
-  },
-  {
-   "id": "bd24b098d8f1",
-   "title": "Why Some BMW M Division Engines Experience More Mechanical Problems Than Non M Cars",
-   "url": "https://www.jalopnik.com/2343876/why-some-bmw-m-division-engines-experience-more-mechanical-problems-rod-bearings-vanos/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-13T22:05:00.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": [],
-   "lead": "Buying a car from BMW's elite M division might mean keeping a closer eye on maintenance issues than you would with a regular BMW. Here's why."
   }
  ]
 }
