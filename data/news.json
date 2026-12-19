@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T22:46:22.666Z",
+ "generatedAt": "2026-12-19T02:08:56.057Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -89,6 +89,45 @@
   }
  ],
  "items": [
+  {
+   "id": "b00a0b3c9fd9",
+   "title": "Sierra Club Condemns Trump Administration’s Weakened Pollution Standards for Heavy-Duty Trucks",
+   "url": "https://cleantechnica.com/2026/12/18/sierra-club-condemns-trump-administrations-weakened-pollution-standards-for-heavy-duty-trucks/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-19T01:38:53.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Trump EPA Delivers on Request from the Trucking Industry WASHINGTON, D.C. — Today, Trump’s Environmental Protection Agency finalized a roll back weakening the standards that regulate nitrogen oxide…"
+  },
+  {
+   "id": "45e4acce1484",
+   "title": "This Electric Porsche 911 Project Car Makes Some Wild Claims For $700K",
+   "url": "https://www.carscoops.com/2348179/electric-porsche-911-project-wild-claims/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-18T23:00:00.000Z",
+   "makes": [
+    "porsche"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "It looks like an ordinary Porsche 911 Carrera, but claims to have huge horsepower. Some of the listed equipment sounds like technology from the future."
+  },
+  {
+   "id": "82ac3e5108f2",
+   "title": "EVs could cost $2,900 less than gas cars – without tax credits",
+   "url": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-18T22:56:40.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "EVs could cost up to $2,900 less to buy than comparable gas-powered cars in a decade – and that’s without tax credits or rebates, according to a new study. That’s even before you factor in what you’d…"
+  },
   {
    "id": "bc0ee519dd92",
    "title": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
@@ -11258,39 +11297,6 @@
    "lang": "pl",
    "published": "2026-12-13T04:45:01.000Z",
    "makes": [],
-   "topics": []
-  },
-  {
-   "id": "b28998719c30",
-   "title": "Od 14 grudnia wielka akcja policji. Mundurowi sprawdzą też nowy przepis",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-od-14-grudnia-wielka-akcja-policji-mundurowi-sprawdza-tez-no,nId,23587124",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-13T04:45:01.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "4963cd04c151",
-   "title": "These Are The 10 Least Reliable Cars For 2027 According To Consumer Reports' Predictions",
-   "url": "https://www.jalopnik.com/2340864/10-least-reliable-cars-2027-consumer-reports-predictions/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-13T04:25:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "If what you want in a car is dependability, these are the wrong cars to buy, according to Consumer Reports. JD Power and Kelley Blue Book also weigh in."
-  },
-  {
-   "id": "2e6321f2cb60",
-   "title": "Audi zawisło nad wodą. Chciało odpocząć nad Jeziorem Popiel",
-   "url": "https://autoblog.spidersweb.pl/audi-zawislo-nad-woda-chcialo-odpoczac-nad-jeziorem-popiel",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-13T04:19:00.000Z",
-   "makes": [
-    "audi"
-   ],
    "topics": []
   }
  ]
