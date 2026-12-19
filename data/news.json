@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T02:08:56.057Z",
+ "generatedAt": "2026-12-19T07:53:08.787Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -89,6 +89,126 @@
   }
  ],
  "items": [
+  {
+   "id": "e7d6fe21cdcd",
+   "title": "Eksportowy Polonez na sprzedaż. Jest naprawdę daleko stąd",
+   "url": "https://autoblog.spidersweb.pl/polonez-urugwaj-na-sprzedaz",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-19T07:39:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "fe21f40c082c",
+   "title": "Pęknięcia na moście w Chorwacji. Auta pojadą pasami awaryjnymi",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-most-peljesac-w-chorwacji-z-usterka-po-4-latach-od-otwarcia,nId,23590571",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-19T07:38:34.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "236a57a73523",
+   "title": "Nieoczywiste auta do miasta, które warto teraz kupić. Pewnie nie brałaś(-eś) ich pod uwagę",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/nieoczywiste-auta-do-miasta-ktore-warto-teraz-kupic-pewnie-nie-brales-ich-pod-uwage/r7262p4",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-19T07:15:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "d492a0b019b1",
+   "title": "MSWiA pokazało dane o wypadkach. Jest szansa na najlepszy rok w historii",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-mswia-pokazalo-dane-o-wypadkach-jest-szansa-na-najlepszy-rok,nId,23590438",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-19T06:49:11.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "7fe523751378",
+   "title": "Mapy Google sparaliżowały całą miejscowość. Ruchem kierowali mieszkańcy",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-mapy-google-sparalizowaly-cala-miejscowosc-ruchem-kierowali,nId,23589743",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-19T06:32:03.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "86e673d27a44",
+   "title": "19 grudnia ruszą podwyżki cen na stacjach paliw. Wszyscy zapłacą więcej",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-19-grudnia-rusza-podwyzki-cen-na-stacjach-paliw-wszyscy-zapl,nId,23590390",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-19T06:20:41.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "49c2c268793c",
+   "title": "Rdza atakuje elektryki. Hamulce mogą wymagać wymiany przy małym przebiegu",
+   "url": "https://motoryzacja.interia.pl/porady/eksploatacja/news-rdza-atakuje-elektryki-hamulce-moga-wymagac-wymiany-przy-mal,nId,23588599",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-19T05:25:02.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "4a619e949ee0",
+   "title": "Most gigant na Śląsku gotowy. Kierowcy czekali na ten moment 81 lat",
+   "url": "https://motoryzacja.interia.pl/polskie-drogi/news-most-gigant-na-slasku-gotowy-kierowcy-czekali-na-ten-moment,nId,23590455",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-19T05:20:02.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "efe0357e837b",
+   "title": "Pojechaliśmy do Kutna po używanego Volkswagena Tiguana. Nie tylko przy cenie kończyła się skala",
+   "url": "https://www.auto-swiat.pl/uzywane/volkswagen-tiguan-ii-z-holenderskiego-importu-zloty-lakier-wysokie-ryzyko/sy23qh0",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-19T05:00:00.000Z",
+   "makes": [
+    "volkswagen"
+   ],
+   "topics": []
+  },
+  {
+   "id": "fe41e2fa516f",
+   "title": "E‑bike & E‑scooter Injuries in Children Rising Sharply Across the US — New Research",
+   "url": "https://cleantechnica.com/2026/12/18/e-bike-e-scooter-injuries-in-children-rising-sharply-across-the-us-new-research/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-19T04:12:35.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Injuries from electric bicycles and scooters among children are rising at an alarming rate. That’s the main finding from our newly published research in the Journal of American Medical Association…"
+  },
+  {
+   "id": "8fe2081c48dd",
+   "title": "Beyond the Crash Test: What Being a “5-Star Safety Organization” Actually Means in Practice",
+   "url": "https://cleantechnica.com/2026/12/18/beyond-the-crash-test-what-being-a-5-star-safety-organization-actually-means-in-practice/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-19T02:05:10.000Z",
+   "makes": [],
+   "topics": [
+    "test"
+   ],
+   "lead": "When most people hear the phrase “5-star safety rating,” they picture a showroom window sticker or a crash-test dummy colliding with a barrier. Physical crashworthiness is certainly a critical…"
+  },
   {
    "id": "b00a0b3c9fd9",
    "title": "Sierra Club Condemns Trump Administration’s Weakened Pollution Standards for Heavy-Duty Trucks",
@@ -4097,7 +4217,7 @@
   },
   {
    "id": "be78e2f0b031",
-   "title": "Chery’s Trajectory now Beyond Cars Into AI, Robotics, Flying Taxis, Grid Storage",
+   "title": "Chery’s Trajectory Now Beyond Cars Into AI, Robotics, Flying Taxis, Grid Storage",
    "url": "https://cleantechnica.com/2026/12/16/chery-expands-beyond-cars-into-ai-robotics-flying-taxis-and-grid-storage/",
    "source": "cleantechnica",
    "lang": "en",
@@ -11177,127 +11297,6 @@
    "topics": [
     "motorsport"
    ]
-  },
-  {
-   "id": "682fefa6ef22",
-   "title": "Te czarne tablice są niezwykle rzadkie. Wydawano je tylko chwilę",
-   "url": "https://autoblog.spidersweb.pl/czarne-tablice-rejestracyjne-pila-pya",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-13T09:06:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "27424cfe6f47",
-   "title": "Mandat za złe opony, czyli... za co? Spytałem policjanta i mam całą listę",
-   "url": "https://www.auto-swiat.pl/porady/prawo/mandat-za-zle-opony-co-sprawdzaja-policjanci-w-oponach-za-letnie-kara/mrqhvz3",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-13T09:01:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "33999d146138",
-   "title": "45 lat temu wyjechały na polskie ulice. Budziły strach w całym kraju",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-45-lat-temu-wyjechaly-na-polskie-ulice-budzily-strach-w-caly,nId,23586914",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-13T08:41:10.000Z",
-   "makes": [
-    "fiat"
-   ],
-   "topics": []
-  },
-  {
-   "id": "d25fa9107823",
-   "title": "Możesz kupić dwa Mikrusy w pakiecie. Trochę niekompletne, ale to się zateguje",
-   "url": "https://autoblog.spidersweb.pl/mikrus-dwa-nadwozia-na-sprzedaz",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-13T08:05:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "d24dd3a3dfe2",
-   "title": "Zimówki to nie wszystko. Co warto sprawdzić w aucie zanim zrobi się naprawdę zimno?",
-   "url": "https://www.auto-swiat.pl/porady/zimowki-to-nie-wszystko-te-nieoczywiste-rzeczy-warto-sprawdzic-przed-zima/ynt2g58",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-13T07:33:00.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "086c9d341151",
-   "title": "Kiedy naprawdę opłaca się kupić auto na wyprzedaży rocznika? Łatwo na tym stracić",
-   "url": "https://www.auto-swiat.pl/porady/wyprzedaz-rocznika-2026-kiedy-naprawde-oplaca-sie-kupic-samochod/21g1zjt",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-13T07:10:42.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "b206fb99b495",
-   "title": "Osiem używanych aut za najniższą krajową. Podpowiadamy, które warto kupić",
-   "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/najlepsze-auta-uzywane-do-5000-zl-osiem-trwalych-modeli-ktore-warto-kupic/st8m35q",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-13T05:29:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "7f64d11b6f07",
-   "title": "Elektrykiem w delegację. Jak rozliczyć przejazd po ładowaniu w domu",
-   "url": "https://motoryzacja.interia.pl/porady/news-elektrykiem-w-delegacje-jak-rozliczyc-przejazd-po-ladowaniu,nId,23582199",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-13T05:25:02.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "81a304dacd71",
-   "title": "Euro 7 zablokuje auta po 2400 km. Starsze diesle robią to już po 800 km",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-euro-7-zablokuje-auta-po-2400-km-starsze-diesle-robia-to-juz,nId,23585542",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-13T05:15:02.000Z",
-   "makes": [
-    "citroen",
-    "dacia",
-    "renault",
-    "volkswagen"
-   ],
-   "topics": []
-  },
-  {
-   "id": "698ec89b8f06",
-   "title": "Jeździłem samochodem, który Chińczycy kupują setkami tysięcy. Już wiem o co im chodzi",
-   "url": "https://www.auto-swiat.pl/testy/testy-nowych-samochodow/geely-e2-cena-zasieg-osiagi-chinczycy-kupuja-to-auto-setkami-tysiecy/76ylt2s",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-13T04:55:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "8e3a58c2e74f",
-   "title": "Jutro wielka akcja policji. Mundurowi sprawdzą też nowy przepis",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-jutro-wielka-akcja-policji-mundurowi-sprawdza-tez-nowy-przep,nId,23587124",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-13T04:45:01.000Z",
-   "makes": [],
-   "topics": []
   }
  ]
 }
