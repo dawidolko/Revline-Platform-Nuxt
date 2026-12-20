@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T18:20:46.219Z",
+ "generatedAt": "2026-12-20T22:22:25.697Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -64,9 +64,8 @@
   },
   {
    "id": "cleantechnica",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 504"
+   "ok": true,
+   "count": 45
   },
   {
    "id": "electrek",
@@ -90,6 +89,166 @@
   }
  ],
  "items": [
+  {
+   "id": "be22ec76b53c",
+   "title": "The Best Time Of The Year To Buy A New Car Is Right After Christmas",
+   "url": "https://www.jalopnik.com/2349715/best-time-of-year-to-buy-car-right-after-christmas/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-20T22:05:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "With prices at an all-time high, aspiring car buyers need every break they can get. Here's how to get the most for your auto dollar as New Year's approaches."
+  },
+  {
+   "id": "27718673eba7",
+   "title": "UK's Locomotive Act Of 1861 Laid Out The World's First Speed Limits For Motor Vehicles",
+   "url": "https://www.jalopnik.com/2349641/uk-locomotive-act-1861-worlds-first-speed-limits-motor-vehicles/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-20T21:05:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "When new technology emerges, right behind it are efforts to clamp down on it. So it was in Great Britain in 1861, when newfangled steam traction hit the roads."
+  },
+  {
+   "id": "fdde94d974ea",
+   "title": "How Expensive Is It To Replace A Honda CR-V Hybrid Battery?",
+   "url": "https://www.carscoops.com/2347261/honda-cr-v-hybrid-battery-replacement-what-it-costs/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-20T21:00:00.000Z",
+   "makes": [
+    "honda"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Hybrid vehicles are a perfect intermediary for drivers interested in fuel savings but can't commit to electric. The batteries still come at a great cost."
+  },
+  {
+   "id": "c10dda5e93f1",
+   "title": "Pożar w porcie w Gijón. Ogień uszkodził 255 samochodów elektrycznych",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-pozar-w-porcie-w-gijon-ogien-uszkodzil-255-samochodow-elektr,nId,23590923",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-20T20:48:27.000Z",
+   "makes": [
+    "byd"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "552c4964693e",
+   "title": "What Happens If The Officer Doesn't Show Up To Your Traffic Court Date?",
+   "url": "https://www.jalopnik.com/2349610/what-happens-police-officer-doesnt-show-traffic-court-date/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-20T20:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Many people believe that your ticket will be thrown out if the citing officer doesn't show up to court. But is that really true? Here's what to know."
+  },
+  {
+   "id": "f08758b461b3",
+   "title": "Why Aren't More EVs Using Hub Motors?",
+   "url": "https://www.carscoops.com/2346846/why-electric-vehicles-evs-are-not-all-using-hub-motors/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-20T20:00:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Mounting electric motors directly to the wheels has some obvious benefits. There are also some concerns that make them not the home run they seem to be."
+  },
+  {
+   "id": "8e15d45edb84",
+   "title": "Mercedes E 450 d przypomina, za co kochamy diesle. 750 Nm i 5,4 l/100 km",
+   "url": "https://motoryzacja.interia.pl/testy/news-mercedes-e-450-d-przypomina-za-co-kochamy-diesle-750-nm-i-sp,nId,23587784",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-20T19:45:02.000Z",
+   "makes": [
+    "mercedes-benz"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "1e303e0d916a",
+   "title": "Kierowcy samochodów elektrycznych zlinczowali spalinowe Audi. Dobrze, że nie użyli maczety",
+   "url": "https://autoblog.spidersweb.pl/audi-supercharger-krakow-galeria",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-20T19:37:00.000Z",
+   "makes": [
+    "audi"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "1b0b458a3c2d",
+   "title": "Ile paliwa powinno być w baku zimą? Jeśli jest za mało, to ryzyko dla auta i dla nas samych",
+   "url": "https://www.auto-swiat.pl/porady/eksploatacja/ile-paliwa-powinno-byc-w-baku-zima-dlaczego-nie-warto-jezdzic-na-rezerwie/l1387ly",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-20T19:32:20.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "646205a8f5ef",
+   "title": "Bicyclist Stops Tesla Cybercab From Driving On Crowded Beachwalk: 'It Almost Hit A Young Mom With A Baby In A Stroller'",
+   "url": "https://www.jalopnik.com/2350661/bicyclist-stops-tesla-cybercab-driving-on-crowded-miami-beachwalk/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-20T19:25:00.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": [],
+   "lead": "We've said it before, and we'll say it again: cycling might just save your life."
+  },
+  {
+   "id": "711a5bafb19d",
+   "title": "This May Be Slowest Pony Car Ever Produced",
+   "url": "https://www.carscoops.com/2346728/slowest-pony-car-ever-made-chevrolet-camaro-iron-duke-four-cylinder/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-20T19:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Pony cars are supposed to pack powerful engines. Instead, this 1980s pony car's base engine came from an economy car with less than 100 horsepower."
+  },
+  {
+   "id": "8bbbbd31d596",
+   "title": "Ten krok w tył to dwa kroki naprzód. Mercedes-AMG zrozumiał swój błąd",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/mercedes-amg-glc-53-zamiast-glc-63-wyjasniam-dlaczego-slabszy-suv-jest-lepszy/5vd9dhg",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-20T18:40:00.000Z",
+   "makes": [
+    "mercedes-benz"
+   ],
+   "topics": []
+  },
+  {
+   "id": "75e306b4c5e5",
+   "title": "The Longest Stretch A Private Jet Can Fly Is A Third Of Earth's Circumference",
+   "url": "https://www.jalopnik.com/2348674/longest-stretch-private-jet-can-fly-before-refueling-third-earth-circumference/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-20T18:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "This American private jet covers the massive distance while constantly moving at Mach 0.85, and its passengers can enjoy showers, bars, and sleeping areas."
+  },
   {
    "id": "7dd23301c4ac",
    "title": "Kiedyś migdał, dziś piksele. Nissan lubi bawić się nazwami",
@@ -347,6 +506,17 @@
    "makes": [],
    "topics": [],
    "lead": "Dealers make more money when cars leave sales lots quickly. It's the cars that outstay their welcome that require an extra touch of creativity."
+  },
+  {
+   "id": "636a0d73f0c3",
+   "title": "Zombie Clean Hydrogen Project Survives The Trump Chopper…Now Comes The Hard Part",
+   "url": "https://cleantechnica.com/2026/12/20/zombie-clean-hydrogen-arches-california-trump-energy-policy/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-20T14:56:05.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "The $7 billion on-again, off-again Regional Clean Hydrogen Hubs program is on again, with California among the awardees to benefit from the restoration of funding."
   },
   {
    "id": "51c1cbb84c0f",
@@ -11097,181 +11267,6 @@
    "source": "elektromobilni",
    "lang": "pl",
    "published": "2026-12-14T16:00:00.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "3496cfbc6112",
-   "title": "Maserati's Sports Car Could Finally Get The V8 It Deserves",
-   "url": "https://www.motor1.com/news/818782/maserati-mcpura-new-v8-engine/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-14T16:00:00.000Z",
-   "makes": [
-    "maserati"
-   ],
-   "topics": []
-  },
-  {
-   "id": "ff188964f78d",
-   "title": "Hyundai and Kia offer bigger EV incentives as Tesla and BYD shake up their home turf",
-   "url": "https://electrek.co/2026/12/14/hyundai-kia-offer-bigger-ev-incentives-tesla-byd-shake-up-home-turf/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-14T15:50:29.000Z",
-   "makes": [
-    "byd",
-    "hyundai",
-    "kia",
-    "tesla"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Hyundai and Kia are working to make their EVs more affordable in Korea as competition from Tesla and Chinese automakers like BYD intensifies. The automakers are pledging to pass along benefits from…"
-  },
-  {
-   "id": "e989ebc56310",
-   "title": "How Rafael Nadal helped Isack Hadjar understand his competitive F1 mindset",
-   "url": "https://www.motorsport.com/f1/news/isack-hadjar-admits-hes-more-addicted-to-competition-than-driving-an-f1-car-inspired-by-rafael-nadal/10882102/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-14T15:48:24.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "94a1576b118a",
-   "title": "2027 Nissan Skyline Is The Twin-Turbocharged, Manual, RWD Sports Sedan You've Been Asking For",
-   "url": "https://www.jalopnik.com/2345117/2027-nissan-skyline-revealed-twin-turbocharged-manual-rwd-sports-sedan/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-14T15:47:48.000Z",
-   "makes": [
-    "nissan"
-   ],
-   "topics": [],
-   "lead": "Okay enthusiasts, Nissan built the purist car you claimed you desperately wanted. Are you ready to pay up?"
-  },
-  {
-   "id": "cf1a1d937eda",
-   "title": "Rivian takes $8,000 off the R1 Quad and throws in its Tesla FSD rival",
-   "url": "https://electrek.co/2026/12/14/rivian-r1-quad-8000-off-free-autonomy-plus/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-14T15:42:43.000Z",
-   "makes": [
-    "rivian",
-    "tesla"
-   ],
-   "topics": [],
-   "lead": "Rivian is cutting $8,000 off new 2026 R1T and R1S Quad models in December, and it’s including Autonomy+, its $2,500 driver-assist package, at no extra cost. The timing is opportunistic. Point to…"
-  },
-  {
-   "id": "2e78737ab45a",
-   "title": "Klimatyzacja zimą to nie fanaberia. Jak używać nawiewu, by błyskawicznie odparować szyby?",
-   "url": "https://autoblog.spidersweb.pl/klimatyzacja-zima-to-nie-fanaberia-jak-uzywac-nawiewu-by-blyskawicznie-odparowac-szyby",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-14T15:41:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "1e911c826123",
-   "title": "Porsche reveals 2027 contracted driver roster: Exit for female racer and Porsche great",
-   "url": "https://www.motorsport.com/dtm/news/porsche-names-2027-contracted-driver-line-up-as-gatting-and-henzler-depart/10882786/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-14T15:33:14.000Z",
-   "makes": [
-    "porsche"
-   ],
-   "topics": [
-    "launch"
-   ]
-  },
-  {
-   "id": "7ea2f9c94413",
-   "title": "China Warns U.S. Automakers Against Supporting Ban On Chinese Cars",
-   "url": "https://www.jalopnik.com/2345079/china-warns-american-automakers-about-supporting-chinese-car-ban/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-14T15:27:32.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "China doesn't exactly need to spell out the potential repercussions to American automakers, here."
-  },
-  {
-   "id": "fcc07ce0a3e6",
-   "title": "Volkswagen chce produkować własne układy scalone. Odważnie, niegłupio, ryzykownie, z potencjałem, jeśli wypali",
-   "url": "https://elektrowoz.pl/tech/volkswagen-chce-produkowac-wlasne-uklady-scalone-odwaznie-nieglupio-ryzykownie-z-potencjalem-jesli-wypali/",
-   "source": "elektrowoz",
-   "lang": "pl",
-   "published": "2026-12-14T15:21:29.000Z",
-   "makes": [
-    "volkswagen"
-   ],
-   "topics": [],
-   "lead": "Grupa Volkswagena planuje wykorzystanie Szklanej Fabryki w Dreźnie (Niemcy) jako centrum innowacji. Zostaną tam zaprojektowane układy scalone dopasowane do potrzeb samochodów..."
-  },
-  {
-   "id": "ee17751f80cc",
-   "title": "20 mln aut w rok w polskim tunelu. Drogowcy nie liczą na powtórkę rekordu",
-   "url": "https://motoryzacja.interia.pl/polskie-drogi/news-20-mln-aut-w-rok-w-polskim-tunelu-drogowcy-nie-licza-na-powt,nId,23587986",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-14T15:12:57.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "53bec72fc273",
-   "title": "Ducati chooses Raul Fernandez to replace retired Marc Marquez",
-   "url": "https://www.motorsport.com/motogp/news/ducati-chooses-raul-fernandez-to-replace-retired-marc-marquez/10882750/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-14T15:00:02.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "c6bbd97c2a34",
-   "title": "What Makes Alfa Romeo So Special? We Visit The Museum Of One Of The World's Biggest Collectors",
-   "url": "https://www.motor1.com/news/818772/alfa-romeo-production-italy-cisa-museum-collector/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-14T15:00:00.000Z",
-   "makes": [
-    "alfa-romeo"
-   ],
-   "topics": [
-    "test"
-   ]
-  },
-  {
-   "id": "9755b4406949",
-   "title": "Kto dokończy budowę drogi S19? Do wzięcia jest ponad miliard zł",
-   "url": "https://motoryzacja.interia.pl/polskie-drogi/news-kto-dokonczy-budowe-drogi-s19-do-wziecia-jest-ponad-miliard,nId,23587977",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-14T14:59:21.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "39a6b48de7c6",
-   "title": "MSI pokazało nową ładowarkę. Naładujesz nią samochód",
-   "url": "https://autoblog.spidersweb.pl/msi-ezgo-ladowarka-samochodowa",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-14T14:49:00.000Z",
    "makes": [],
    "topics": [
     "ev"
