@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T00:56:28.397Z",
+ "generatedAt": "2026-12-20T06:17:54.609Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -18,8 +18,9 @@
   },
   {
    "id": "elektrowoz",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "autokult",
@@ -70,7 +71,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 148
+   "count": 150
   },
   {
    "id": "motor1",
@@ -89,6 +90,157 @@
   }
  ],
  "items": [
+  {
+   "id": "8ef16c64ba4e",
+   "title": "Lubelska OSP otrzymała nowy wóz bojowy. Ma dopiero 28 lat",
+   "url": "https://autoblog.spidersweb.pl/osp-serniawy-lublin-zuk-straz-pozarna",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-20T06:01:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "53652ed92919",
+   "title": "Czy można przewozić kanister w samochodzie? Odpowiedź nie jest oczywista",
+   "url": "https://motoryzacja.interia.pl/porady/news-czy-mozna-przewozic-kanister-w-samochodzie-odpowiedz-nie-jes,nId,23590457",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-20T05:35:01.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "d9b5b42ba732",
+   "title": "Złe wieści dla kierowców przed świętami. Paliwo ma podrożeć",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-zle-wiesci-dla-kierowcow-przed-swietami-paliwo-ma-podrozec,nId,23590367",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-20T05:00:01.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "cb5df806a6cd",
+   "title": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
+   "url": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-20T04:52:19.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, 27 new dual-mode hybrid Stadler Eurodual…"
+  },
+  {
+   "id": "1ce4606ada8a",
+   "title": "Tyle tracą kierowcy przy rozgrzewaniu silnika. Eksperci pokazali wyliczenia",
+   "url": "https://motoryzacja.interia.pl/porady/eksploatacja/news-tyle-traca-kierowcy-przy-rozgrzewaniu-silnika-eksperci-pokaz,nId,23590436",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-20T04:45:00.000Z",
+   "makes": [],
+   "topics": [
+    "test"
+   ]
+  },
+  {
+   "id": "8d8280903288",
+   "title": "Toyota Rehired The Union Crew From GM's Worst Plant For Quality And Flew Them To Japan",
+   "url": "https://www.jalopnik.com/2347739/worst-plant-gm-fremont-toyota-rehired-union-crew-japan/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-20T04:25:00.000Z",
+   "makes": [
+    "toyota"
+   ],
+   "topics": [],
+   "lead": "The GM plant's workers had a reputation for making terribly built cars, protected by their United Auto Workers status. Then Toyota entered the picture."
+  },
+  {
+   "id": "7890b18cd918",
+   "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
+   "url": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-20T03:47:11.000Z",
+   "makes": [
+    "volvo"
+   ],
+   "topics": [],
+   "lead": "Facing down a “critical” existential crisis, Volvo Cars is buying time by transferring control of two major manufacturing facilities to its Chinese partner, Geely, in a pair of restructuring deals…"
+  },
+  {
+   "id": "3ed63d39507c",
+   "title": "XPENG P7: An Almost Perfect EV That US Politicians Won’t Let You Buy",
+   "url": "https://cleantechnica.com/2026/12/19/xpeng-p7-an-almost-perfect-ev-that-us-politicians-wont-let-you-buy/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-20T03:41:16.000Z",
+   "makes": [
+    "xpeng"
+   ],
+   "topics": [
+    "test",
+    "ev"
+   ],
+   "lead": "At Auto Guangzhou, XPENG announced that the next P7 is coming to Europe. A few days prior, I had a chance to drive it. I had previously driven the P7 in Beijing, but the most recent drive reinforced…"
+  },
+  {
+   "id": "5a9032768dfe",
+   "title": "Hyundai Motor Group to Donate Battery Research Equipment to Support Joint Research at IIT Bombay and IIT Madras",
+   "url": "https://cleantechnica.com/2026/12/19/hyundai-motor-group-to-donate-battery-research-equipment-to-support-joint-research-at-iit-bombay-and-iit-madras/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-20T02:41:20.000Z",
+   "makes": [
+    "hyundai"
+   ],
+   "topics": [
+    "test",
+    "ev"
+   ],
+   "lead": "Agreement signed to donate 25 items of equipment, including charge-discharge testers, environmental chambers and chillers Hyundai CoE Mobility Innovation Ideathon final held, with Eye-20 of IIT…"
+  },
+  {
+   "id": "965324650641",
+   "title": "Giving A Car As A Christmas Gift Isn't As Simple As Commercials Make It Out To Be",
+   "url": "https://www.jalopnik.com/2345540/giving-car-as-christmas-gift-complicated/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-20T02:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "That car in the driveway with a big bow on the hood may seem like an easy win, but there's a lot more to think about than a big smile on Christmas morning."
+  },
+  {
+   "id": "9394cb8f8f52",
+   "title": "AI Über Alles (Conquers All)",
+   "url": "https://cleantechnica.com/2026/12/19/ai-uber-alles-conquers-all/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-20T01:22:56.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": [],
+   "lead": "We hear so much about AI these days. Are there significant breakthroughs or is it just so much hype? I personally interact with AI primarily in three different ways: 1) Automatic driving…"
+  },
+  {
+   "id": "866e15ab1464",
+   "title": "7 Of The Most Reliable Used Sedans That Aren't A Toyota Corolla",
+   "url": "https://www.jalopnik.com/2346560/most-reliable-used-sedans-not-toyota-corolla/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-20T00:50:00.000Z",
+   "makes": [
+    "skoda",
+    "toyota"
+   ],
+   "topics": [],
+   "lead": "A Toyota Corolla is hardly your only option when shopping for a trusty used sedan. Consider these seven superbly reliable used sedan alternatives instead."
+  },
   {
    "id": "95a35c7e7b92",
    "title": "The First Car Dealership In The United States Opened In The 19th Century",
@@ -11135,149 +11287,6 @@
    "lang": "pl",
    "published": "2026-12-14T08:46:51.000Z",
    "makes": [],
-   "topics": []
-  },
-  {
-   "id": "0850e37df126",
-   "title": "Zamarznięty zamek i przymarznięte drzwi zimą. Jak nie uszkodzić auta rano",
-   "url": "https://autokult.pl/zamarzniety-zamek-i-przymarzniete-drzwi-zima-jak-nie-uszkodzic-auta-rano,7361477836753376a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-14T08:45:04.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "af1e976cb899",
-   "title": "Polski samochód za 3 lata. No powiedzmy, że polski",
-   "url": "https://autoblog.spidersweb.pl/polski-samochod-elektryczny-foxtron-izera-kiedy-start-produkcji",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-14T08:43:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "1887fa766916",
-   "title": "Koniec czekania na polski BEV? Umowa z Foxconn jeszcze przed świętami, start produkcji w 2029 roku",
-   "url": "https://elektromobilni.pl/koniec-czekania-umowa-z-foxconn-przed-swietami/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-14T08:42:51.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "8fb99729795b",
-   "title": "Jeździłem nowym Renault Megane. Ma 500 kg z Polski",
-   "url": "https://motoryzacja.interia.pl/testy/pierwsza-jazda/news-nowe-renault-megane-ma-wiekszy-zasieg-przy-krawezniku-lepiej,nId,23587436",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-14T08:31:09.000Z",
-   "makes": [
-    "renault"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "fb46060c850e",
-   "title": "Richard Hammond Reveals His 38-Car Collection, Including One He'll Never Sell",
-   "url": "https://www.motor1.com/news/818676/richard-hammond-car-collection/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-14T08:30:00.000Z",
-   "makes": [
-    "ford",
-    "opel"
-   ],
-   "topics": [
-    "launch"
-   ]
-  },
-  {
-   "id": "adde9f6ad742",
-   "title": "Jakie używane auta kupują Polacy, a jakie Niemcy i Włosi? Różnice są zdumiewające",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/jakie-uzywane-auta-kupuja-polacy-a-jakie-niemcy-i-wlosi-roznice-sa-zdumiewajace/4r445yv",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-14T08:18:30.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "9b3b777e0651",
-   "title": "New Nissan Skyline Breaks Cover With GT-R Design Cues And Manual Gearbox",
-   "url": "https://www.motor1.com/news/818677/2027-nissan-skyline-details-photos/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-14T08:17:18.000Z",
-   "makes": [
-    "nissan"
-   ],
-   "topics": []
-  },
-  {
-   "id": "74ef6d912e29",
-   "title": "Kimi Antonelli’s record-breaking F1 season in numbers",
-   "url": "https://www.motorsport.com/f1/news/kimi-antonelli-record-breaking-campaign-in-numbers/10882026/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-14T08:11:16.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "ef732b741f5b",
-   "title": "2027 Nissan Skyline Sedan Debuts With Twin-Turbo V6 And Manual Option",
-   "url": "https://www.carscoops.com/2344696/2027-nissan-skyline/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-14T08:07:46.000Z",
-   "makes": [
-    "infiniti",
-    "nissan"
-   ],
-   "topics": [
-    "launch"
-   ],
-   "lead": "Nissan's 14th-gen Skyline blends Hakosuka and R34 design cues with a grand touring focus, and North American buyers will get an Infiniti version."
-  },
-  {
-   "id": "932182c92f07",
-   "title": "Dziś rusza wielka akcja policji. Potrwa do 20 grudnia",
-   "url": "https://autokult.pl/dzis-rusza-wielka-akcja-policji-potrwa-do-20-grudnia,7361475759393248a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-14T08:07:01.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "fc4c015bad27",
-   "title": "Ultra rzadki wóz na drogach PRL. Kielce mają szczęście",
-   "url": "https://autoblog.spidersweb.pl/pontiac-lemans-lata-70-stare-zdjecia-kielce",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-14T08:03:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "322ada0f7f2a",
-   "title": "German Politician Wants Tesla Cybertruck As Government Vehicle Despite Road-Legal Issues",
-   "url": "https://www.motor1.com/news/818672/german-politican-cybertruck-goverment-vehicle/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-14T07:57:29.000Z",
-   "makes": [
-    "tesla"
-   ],
    "topics": []
   }
  ]
