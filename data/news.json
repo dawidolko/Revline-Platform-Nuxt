@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:07:32.212Z",
+ "generatedAt": "2026-12-20T00:56:28.397Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -70,7 +70,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 149
+   "count": 148
   },
   {
    "id": "motor1",
@@ -89,6 +89,64 @@
   }
  ],
  "items": [
+  {
+   "id": "95a35c7e7b92",
+   "title": "The First Car Dealership In The United States Opened In The 19th Century",
+   "url": "https://www.jalopnik.com/2347211/first-car-dealership-united-states-reading-pennsylvania-fred-koller-detroit-william-metzger/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-20T00:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Cars have been around long enough for the first U.S. dealership to have sprouted before 1900. But the first auto dealers sold far more than just cars."
+  },
+  {
+   "id": "9ff9c783e369",
+   "title": "Automakers Once Used Automatic Seat Belts To Avoid Fitting Airbags, Making Safety Worse",
+   "url": "https://www.jalopnik.com/2345785/automakers-installed-automatic-seat-belts-to-avoid-airbags/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-19T23:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Manufacturers preferred automatic seat belts to airbags in the 1990s for the most natural of reasons. Then the automated belts just withered away."
+  },
+  {
+   "id": "96b684ec1184",
+   "title": "HRT and Christopher Mies return to Bathurst one year after kangaroo crash",
+   "url": "https://www.motorsport.com/intercontinental-gt-challenge/news/hrt-and-christopher-mies-return-to-bathurst-one-year-after-kangaroo-crash/10883952/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-19T23:00:02.000Z",
+   "makes": [
+    "ford"
+   ],
+   "topics": []
+  },
+  {
+   "id": "d8df4c814301",
+   "title": "Toyota's 2027 GR Corolla Adds A New Color And Costs More",
+   "url": "https://www.carscoops.com/2349187/2027-toyota-gr-corolla-usa/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-19T23:00:00.000Z",
+   "makes": [
+    "toyota"
+   ],
+   "topics": [],
+   "lead": "Though the 2027 Toyota GR Corolla adds a bit of cost over last year, it gains a sharp new color option and the fantastic powertrain is left unchanged."
+  },
+  {
+   "id": "8c412a43b692",
+   "title": "I Attended Japan's Nismo Festival And My Brain Still Isn't Clear On What I Saw",
+   "url": "https://www.jalopnik.com/2351046/japan-nissan-nismo-festival-2026-car-show/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-19T22:05:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "To say it's like a cars and coffee but with more people would be grossly underselling the experience."
+  },
   {
    "id": "121ad2dec9d5",
    "title": "These Are The Cars Jalopnik Readers Think Are Overpriced",
@@ -11221,64 +11279,6 @@
     "tesla"
    ],
    "topics": []
-  },
-  {
-   "id": "140513b3049b",
-   "title": "Każdy, kto jechał kiedyś autostradą A4, na pewno to widział. Co kryje się pod kilkunastoma kopułami?",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/co-to-za-kopuly-przy-autostradzie-a4-co-w-nich-jest/9fh221c",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-14T07:11:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "fe4999015da2",
-   "title": "Volvo CEO Warns Employees Situation Is 'Critical' Ahead Of Today’s Staff Meeting",
-   "url": "https://www.motor1.com/news/818667/volvo-warns-employees-critical-situation/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-14T07:00:15.000Z",
-   "makes": [
-    "volvo"
-   ],
-   "topics": []
-  },
-  {
-   "id": "33cc1d3a266b",
-   "title": "Jazda próbna pod domem? Tak Polacy wyobrażają sobie zakup samochodu za pięć lat",
-   "url": "https://elektromobilni.pl/jazda-probna-pod-domem-poprzedzi-zakup-samochodu/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-14T07:00:00.000Z",
-   "makes": [],
-   "topics": [
-    "test"
-   ]
-  },
-  {
-   "id": "01024908b816",
-   "title": "Władcy rankingów zniknęli. Rządzili za 73 086 zł",
-   "url": "https://autoblog.spidersweb.pl/wladcy-rankingow-znikneli-rzadzili-za-73-086-zl",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-14T06:44:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "88271359e621",
-   "title": "New Nissan Skyline Makes Its Debut: Livestream",
-   "url": "https://www.motor1.com/news/818662/2027-nissan-skyline-debut-livestream/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-14T06:08:04.000Z",
-   "makes": [
-    "nissan"
-   ],
-   "topics": [
-    "launch"
-   ]
   }
  ]
 }
