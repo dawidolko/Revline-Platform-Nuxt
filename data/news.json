@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T22:22:25.697Z",
+ "generatedAt": "2026-12-21T02:01:52.730Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -44,7 +44,7 @@
   {
    "id": "motocaina",
    "ok": true,
-   "count": 0
+   "count": 3
   },
   {
    "id": "francuskie",
@@ -89,6 +89,162 @@
   }
  ],
  "items": [
+  {
+   "id": "b4abef9402b1",
+   "title": "EV sales are SURGING in Canada, up nearly 50% through Q3",
+   "url": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-21T01:42:29.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "The latest numbers from Statistics Canada are in, and they’re showing a massive increase in year-over-year EV registrations through Q3 with EVs making up nearly one in seven new cars registered with…"
+  },
+  {
+   "id": "2ac8f16a7124",
+   "title": "Lucy And Desi Once Shilled Ford Skyliner Convertibles, And The Ads Are Still Hilarious",
+   "url": "https://www.jalopnik.com/2350503/lucy-desi-shilled-ford-skyliner-convertibles-ads-are-funny/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-21T00:25:00.000Z",
+   "makes": [
+    "ford"
+   ],
+   "topics": [],
+   "lead": "Lucille Ball and Desi Arnaz were megastars of the 1950s, so Ford naturally wanted them to pitch its cars on the air. The ads they made are priceless."
+  },
+  {
+   "id": "471baddcade5",
+   "title": "Po pospolitym ruszeniu, by „chronić producenta premium”, Maextro wymieni łamiące się pedały hamulca. Są wadliwe",
+   "url": "https://elektrowoz.pl/auta/po-pospolitym-ruszeniu-by-chronic-producenta-premium-maextro-wymieni-lamiace-sie-pedaly-hamulca-sa-wadliwe/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2026-12-21T00:15:47.000Z",
+   "makes": [],
+   "topics": [
+    "test"
+   ],
+   "lead": "Podczas testu niezależnego portalu Dongchedi w samochodach Huawei Maextro V800 doszło do złamania się pedału hamulca. Eksperyment powtórzono w sumie trzy..."
+  },
+  {
+   "id": "71f1d9781c27",
+   "title": "The 2027 Nissan Rogue Hybrid Brings The Serial Hybrid To America. Good Choice?",
+   "url": "https://cleantechnica.com/2026/12/20/the-2027-nissan-rogue-hybrid-brings-the-serial-hybrid-to-america-good-choice/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-20T23:57:07.000Z",
+   "makes": [
+    "nissan"
+   ],
+   "topics": [
+    "test",
+    "ev"
+   ],
+   "lead": "I’ve been hearing about the Nissan e-POWER for close to 10 years, so when Nissan finally brought this e-POWER hybrid tech to the US in the 2027 Rogue Hybrid, I wanted to see it for myself. I recently…"
+  },
+  {
+   "id": "ee0e8566872d",
+   "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
+   "url": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-20T23:55:12.000Z",
+   "makes": [
+    "ferrari"
+   ],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "c5f639c28f6b",
+   "title": "Wielu kierowców jedzie tu „na pamięć” i powoduje kolizję. Kto ma pierwszeństwo na skrzyżowaniu typu T bez znaków?",
+   "url": "https://www.motocaina.pl/artykul/skrzyzowanie-typu-t-448144.html",
+   "source": "motocaina",
+   "lang": "pl",
+   "published": "2026-12-20T23:32:17.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "60cfd51fed7c",
+   "title": "Nissan Leaf Loses Its Entry-Level (And Longest-Range) Trim For 2027, Now Starts At $36,765",
+   "url": "https://www.jalopnik.com/2350964/nissan-leaf-loses-entry-level-longest-range-trim-for-2027/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-20T23:25:00.000Z",
+   "makes": [
+    "nissan"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "The 2027 Leaf gets an 11-kW onboard charger for faster charging, but the base price is significantly higher, and the longest-range version of the EV is gone."
+  },
+  {
+   "id": "4eca644713d1",
+   "title": "Darmowa A4 Kraków – Katowice od 16 marca 2027 r. Kto nie zapłaci, a gdzie wzrosną opłaty e-TOLL? [LISTA DRÓG]",
+   "url": "https://www.motocaina.pl/artykul/darmowa-a4-krakow-katowice-2027-zmiany-etoll-rozbudowa-gddkia-478959.html",
+   "source": "motocaina",
+   "lang": "pl",
+   "published": "2026-12-20T23:06:44.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "0fc314d7ee18",
+   "title": "You Might Be Able To Deduct Turnpike Tolls On Your Taxes, Here's Why",
+   "url": "https://www.jalopnik.com/2349812/turnpike-tolls-irs-tax-deduction/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-20T23:05:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Turnpike tolls add up fast, but self-employed people can generally deduct them for business trips. Learn why, and why record-keeping is key."
+  },
+  {
+   "id": "e8de4532c1e9",
+   "title": "Jaguar Introduces Special Handling Kit For The Iconic E-Type",
+   "url": "https://www.carscoops.com/2349509/classic-jaguar-e-type-handling-kit/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-20T23:00:00.000Z",
+   "makes": [
+    "jaguar"
+   ],
+   "topics": [
+    "launch"
+   ],
+   "lead": "Jaguar Classic has just unveiled a Handling Kit for the classic E-Type sports car. Designed with Eibach and Bilstein, it promises modern handling for the icon."
+  },
+  {
+   "id": "bbc290e89d8b",
+   "title": "Przełom w polskiej motoryzacji? Volvo EX60 wygrało Car of the Year Polska 2027 – dlaczego pokonało rywali?",
+   "url": "https://www.motocaina.pl/artykul/car-of-the-year-polska-2027-volvo-ex60-478950.html",
+   "source": "motocaina",
+   "lang": "pl",
+   "published": "2026-12-20T22:40:00.000Z",
+   "makes": [
+    "volvo",
+    "xpeng"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "7539f41d1e65",
+   "title": "Survey Sunday: what are YOU hoping to unwrap this holiday season?",
+   "url": "https://electrek.co/2026/12/20/survey-sunday-what-are-you-hoping-to-unwrap-this-holiday-season/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-20T22:30:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Originally posted to coincide with November’s Black Friday and Cyber Monday shopping insanity, the latest Electrek survey asked readers what kind of holiday goodies they were hoping to unwrap…"
+  },
   {
    "id": "be22ec76b53c",
    "title": "The Best Time Of The Year To Buy A New Car Is Right After Christmas",
@@ -567,6 +723,19 @@
     "motorsport"
    ],
    "lead": "Rumors are swirling that Peugeot is making plans to put its wild, 805 hp all-wheel-drive e-T16 hyper hatch into production as the French car brand begins developing a viable business case for reborn…"
+  },
+  {
+   "id": "34b124bfa3c5",
+   "title": "Jenson Button recalls steep NASCAR learning curve after 13 laps of practice",
+   "url": "https://www.motorsport.com/culture/news/button-on-learning-nascar-the-hard-way/10883856/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-20T14:00:03.000Z",
+   "makes": [],
+   "topics": [
+    "motorsport",
+    "recall"
+   ]
   },
   {
    "id": "7abe46a50ab8",
@@ -11109,168 +11278,6 @@
    ],
    "topics": [],
    "lead": "A turbocharged V6, rear-wheel drive, and a manual transmission are all great news, but will there be any buyers for the revived luxury sports sedan?"
-  },
-  {
-   "id": "a0a83ab016b9",
-   "title": "Niemcy trzymają się mocno. Łzy dziennikarza to pic na wodę",
-   "url": "https://autoblog.spidersweb.pl/niemcy-sprzedaz-aut-listopad-2026-chinskie-marki-gdzie-sa",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-14T17:18:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "09c00fbdcb24",
-   "title": "1970 Pontiac Trans Am For Sale With 6,338 Miles Shown Packs 400 V8 And One Huge Boast",
-   "url": "https://www.jalopnik.com/2344884/1970-pontiac-trans-am-for-sale-unrestored-400-v8/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-14T17:15:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "Never restored and showing only 6,338 miles, this Lucerne Blue 1970 Pontiac Trans Am heads to auction with a Ram Air III V8 and a pretty bold claim attached."
-  },
-  {
-   "id": "11fa68d54e3a",
-   "title": "McLaren sells 2027 F1 car for seven-figure sum before it has turned a wheel",
-   "url": "https://www.motorsport.com/culture/news/mclaren-sells-its-2027-f1-car-for-9m-before-it-has-turned-a-wheel-rm-sothebys/10882792/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-14T17:07:07.000Z",
-   "makes": [
-    "mclaren"
-   ],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "26dc960857a0",
-   "title": "Max Verstappen reveals F1 retirement mindset after Marc Marquez's shock MotoGP exit",
-   "url": "https://www.motorsport.com/f1/news/max-verstappen-on-f1-retirement-will-know-when-its-the-right-time/10882822/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-14T16:59:12.000Z",
-   "makes": [],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "6f42217b878d",
-   "title": "These Are Your Flawless And Frightening Driving Test Stories",
-   "url": "https://www.jalopnik.com/2345365/was-your-driving-test-flawless-or-frightening-reader-answers/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-14T16:51:35.000Z",
-   "makes": [],
-   "topics": [
-    "test"
-   ],
-   "lead": "Some driving instructors just want you to drive them around the block a few times, while others will fail you before you ever leave the parking lot."
-  },
-  {
-   "id": "9db69f842a69",
-   "title": "Nie żyje Paul Bracq. Francuski projektant narysował wiele legend Mercedesa i BMW",
-   "url": "https://moto.wp.pl/nie-zyje-paul-bracq-francuski-projektant-narysowal-wiele-legend-mercedesa-i-bmw-7361597990873568a",
-   "source": "wp-moto",
-   "lang": "pl",
-   "published": "2026-12-14T16:44:21.000Z",
-   "makes": [
-    "bmw",
-    "mercedes-benz"
-   ],
-   "topics": []
-  },
-  {
-   "id": "682fd6636a9a",
-   "title": "Co własne, to własne. Polacy zdecydowanie o wynajmowaniu samochodów",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-co-wlasne-to-wlasne-polacy-zdecydowanie-o-wynajmowaniu-samoc,nId,23587640",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-14T16:35:01.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "4e5942412a2e",
-   "title": "Volkswagen zamknął fabrykę, która była jego dumą. Nowy plan na Drezno",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-volkswagen-zamknal-fabryke-ktora-byla-jego-duma-nowy-plan-na,nId,23587810",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-14T16:33:14.000Z",
-   "makes": [
-    "volkswagen"
-   ],
-   "topics": []
-  },
-  {
-   "id": "02cbeb3f3a36",
-   "title": "150 km/h na autostradzie już działa. Brak odstępów zamiast wysokiej prędkości",
-   "url": "https://autoblog.spidersweb.pl/150-km-h-na-autostradzie-juz-dziala-brak-odstepow-zamiast-wysokiej-predkosci",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-14T16:33:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "0fb245fe5339",
-   "title": "Trackhouse unveils 2027 Red Bull paint schemes",
-   "url": "https://www.motorsport.com/nascar-cup/news/trackhouse-unveils-2027-red-bull-paint-schemes-/10882812/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-14T16:31:28.000Z",
-   "makes": [],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "7e9b6d22289a",
-   "title": "Lewis Hamilton and Charles Leclerc clashes a factor in Fred Vasseur's Ferrari exit, says F1 pundit",
-   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-clashes-a-factor-in-fred-vasseurs-ferrari-exit-says-f1-pundit/10882808/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-14T16:22:29.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "573f1435cfe1",
-   "title": "Tesla Model Y L now costs $64,000, and you’ll wait until spring for one",
-   "url": "https://electrek.co/2026/12/14/tesla-model-y-l-price-64000-wait-spring-2027/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-14T16:20:05.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [
-    "launch"
-   ],
-   "lead": "Tesla’s six-seat Model Y L now lists at $63,990 in the US, $2,000 more than when orders opened in July. If you order one today, Tesla’s configurator says it will show up sometime between March and…",
-   "launchDate": "2027-07"
-  },
-  {
-   "id": "46d3820d5f28",
-   "title": "Rozbudowa S19 zakończona. 13,8 km Via Carpatia w układzie 2×2",
-   "url": "https://elektromobilni.pl/rozbudowa-s19-sokolow-jasionka-zakonczona/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-14T16:00:00.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
   }
  ]
 }
