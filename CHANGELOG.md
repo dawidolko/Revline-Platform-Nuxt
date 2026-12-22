@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The update notice fits a phone: the words and the close button on one row, "Refresh" over the full width below, so nothing runs out of the box at 320 px.
+
 ## 1.3.0 (2026-12-07)
 
 - Support in the masthead: a heart pill ("Wesprzyj" / "Support") before the language switch opens a small panel with GitHub Sponsors and Buy Coffee on hover, focus, click or tap, and closes on Escape, a click elsewhere or focus leaving it; from 1000 to 1199 px it shows only the heart, and the drawer ends with the two options as full-width buttons. The navigation now folds into the drawer up to 999 px (it used to wrap onto two lines between 900 and 979 px in Polish), and from 1360 px the tagline and the links are a little tighter so the row never wraps.
