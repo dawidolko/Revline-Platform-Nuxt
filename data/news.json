@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T18:55:49.595Z",
+ "generatedAt": "2026-12-22T01:24:17.242Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -70,7 +70,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 148
+   "count": 149
   },
   {
    "id": "motor1",
@@ -89,6 +89,339 @@
   }
  ],
  "items": [
+  {
+   "id": "091bd7ebec69",
+   "title": "Maybe robots SHOULD steal some jobs: mining’s most explosive gigs go electric",
+   "url": "https://electrek.co/2026/12/21/maybe-robots-should-steal-some-jobs-minings-most-explosive-gigs-go-electric/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-22T01:00:34.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Jevons Robotics is building a fleet of electric machines designed to automate some of the mining industry’s most hazardous explosive work – but these aren’t futuristic concepts. Jevons’ ARTEV robots…"
+  },
+  {
+   "id": "3156e6ee0988",
+   "title": "Over A Quarter Of Global Car Sales Were Fully Electric In November For The First Time Ever",
+   "url": "https://insideevs.com/news/819654/ev-sales-record-global-november/",
+   "source": "insideevs",
+   "lang": "en",
+   "published": "2026-12-21T23:15:49.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "8527b2db8276",
+   "title": "10 states have adopted plug-in solar – New York just said no",
+   "url": "https://electrek.co/2026/12/21/10-states-have-adopted-plug-in-solar-new-york-just-said-no/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-21T23:13:22.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "New York Governor Kathy Hochul (D) has vetoed a bill that would have made it a whole lot easier for New Yorkers – including renters – to generate their own solar power and lower their electricity…"
+  },
+  {
+   "id": "123134c0abf9",
+   "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
+   "url": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-21T23:02:44.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": [],
+   "lead": "Tesla (TSLA) is facing a new wrongful-death lawsuit over a fatal “Autopilot” crash. The widow of Dr. Syed Imam, an Illinois physician, says his 2025 Model 3 didn’t stop for a semi truck crossing a…"
+  },
+  {
+   "id": "af80733adf00",
+   "title": "You'll Need Almost $6 Million To Buy This Le Mans-Winning Jaguar",
+   "url": "https://www.carscoops.com/2348917/jaguar-xj220lm-for-sale/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-21T23:00:00.000Z",
+   "makes": [
+    "jaguar"
+   ],
+   "topics": [
+    "motorsport"
+   ],
+   "lead": "This Jaguar beat its class rivals at Le Mans, yet the record books don't list it as the winner. Now it's for sale at 10 times the usual price."
+  },
+  {
+   "id": "112e09bc91fa",
+   "title": "Nio's All-New ET5T Is A Truly Sexy Estate For China",
+   "url": "https://www.carscoops.com/2353436/nio-et5-touring-china/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-21T22:22:39.000Z",
+   "makes": [
+    "nio"
+   ],
+   "topics": [],
+   "lead": "With a new look and new interior, the Nio ET5 Touring isn't just a pretty face. It also packs more power, more range, and more features than ever before."
+  },
+  {
+   "id": "59d15a8cd01e",
+   "title": "Volkswagen: Chińska architektura Xpenga „tak”, ale nowa platforma SSP wykorzysta już rozwiązania Riviana",
+   "url": "https://elektrowoz.pl/auta/volkswagen-chinska-architektura-xpenga-tak-ale-nowa-platforma-ssp-wykorzysta-juz-rozwiazania-riviana/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2026-12-21T22:01:43.000Z",
+   "makes": [
+    "rivian",
+    "volkswagen",
+    "xpeng"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "W minionym tygodniu Grupa Volkswagena podjęła decyzję dotyczącą architektur elektryczno-software’owych w nowych samochodach koncernu, dowiedział się dziennik ekonomiczny Handelsblatt. W najbliższym..."
+  },
+  {
+   "id": "c199083c5d09",
+   "title": "Kia takes its electric hatch to the dark side with the new Black Edition",
+   "url": "https://electrek.co/2026/12/21/kia-takes-electric-hatch-dark-side-new-black-edition/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-21T21:52:36.000Z",
+   "makes": [
+    "kia"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Kia is taking its electric hatch to the dark side with two new blacked-out EV4 variants that turn up the attitude."
+  },
+  {
+   "id": "0979af1cbf03",
+   "title": "Slate Wants To Sell EVs To The U.S. Military: Report",
+   "url": "https://insideevs.com/news/819632/slate-pentagon-sell-ev-trucks/",
+   "source": "insideevs",
+   "lang": "en",
+   "published": "2026-12-21T21:52:29.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "898a12ecf786",
+   "title": "Toyota Wants You To Change Lanes To The Beat Of Your Music",
+   "url": "https://www.carscoops.com/2347574/toyota-patent-change-lanes-beat-of-music/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-21T21:00:00.000Z",
+   "makes": [
+    "toyota"
+   ],
+   "topics": [],
+   "lead": "Toyota and Stanford researchers think your music could take the stress out of changing lanes, and even keep nearby cars from moving at the same time."
+  },
+  {
+   "id": "dfb530d4758d",
+   "title": "Chinese Car Boss Says Europe And Japan 'Have Already Lost'",
+   "url": "https://www.motor1.com/news/819609/chinese-automakers-winning-ev-race/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-21T21:00:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "452722a9a490",
+   "title": "Fake Identities, A Mercedes-AMG GT53, And A $684,000 Fraud Scheme",
+   "url": "https://www.carscoops.com/2353240/fake-identities-mercedes-amg-gt53-684000-fraud-scheme/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-21T20:35:28.000Z",
+   "makes": [
+    "mercedes-benz"
+   ],
+   "topics": [],
+   "lead": "A New York resident has been convicted of using a stolen identity to buy a Mercedes-Benz S 580 and lease a Mercedes-AMG GT 53 for later resale."
+  },
+  {
+   "id": "62a1192f2e41",
+   "title": "The 2027 Chevy Silverado EV starts at $65,000, unless you want 300+ miles of range",
+   "url": "https://electrek.co/2026/12/21/the-chevy-silverado-ev-starts-at-65k-but-300-miles-costs-more/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-21T20:15:02.000Z",
+   "makes": [
+    "chevrolet",
+    "ford"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "With the Ford F-150 Lightning gone, Chevy now has America’s most affordable full-size electric pickup. But you’ll have to pay more to get over 300 miles of range in the 2027 Silverado EV ."
+  },
+  {
+   "id": "7cf693cbb637",
+   "title": "NASCAR’s 50 most memorable moments of 2026",
+   "url": "https://www.motorsport.com/nascar-cup/news/nascars-50-most-memorable-moments-of-2026/10884301/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-21T20:08:23.000Z",
+   "makes": [],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "1ef359af32dd",
+   "title": "It's Official: Slate's $25,000 Electric Truck Just Went Into Production",
+   "url": "https://insideevs.com/news/819649/slate-ev-production-starts-indiana/",
+   "source": "insideevs",
+   "lang": "en",
+   "published": "2026-12-21T20:06:22.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "c7a4b7f3c1fb",
+   "title": "Families Of 20-Year-Old College Sweethearts Killed By Carbon Monoxide Poisoning File Wrongful Death Lawsuit Against Ford [Updated]",
+   "url": "https://www.jalopnik.com/2353160/ford-bronco-carbon-monoxide-deaths-lawsuit-filed/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-21T20:04:21.000Z",
+   "makes": [
+    "ford"
+   ],
+   "topics": [],
+   "lead": "The two families are bringing the claims under the Ohio Product Liability Act and Ohio's Wrongful Death Act."
+  },
+  {
+   "id": "baeedbfb33d3",
+   "title": "Ten silnik wytrzyma milion kilometrów bez remontu. Wiem, bo sam taki miałem",
+   "url": "https://www.auto-swiat.pl/porady/silnik-volvo-redblock-wytrzyma-milion-km-o-co-chodzi-z-kultowym-silnikiem/e0ynllj",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-21T20:01:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "d92f55fc9bf6",
+   "title": "Stellantis Had Big Plans For CES. Then It Abruptly Pulled Out",
+   "url": "https://insideevs.com/news/819634/stellantis-pulls-out-of-ces/",
+   "source": "insideevs",
+   "lang": "en",
+   "published": "2026-12-21T19:37:32.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "6305e624c612",
+   "title": "Intense Nationwide Winter Storms Could Make Busiest Holiday Travel In 20 Years A Christmas Nightmare",
+   "url": "https://www.jalopnik.com/2353099/intense-nationwide-winter-storms-holiday-2026-travel-chaos/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-21T19:32:02.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Multiple feet of snow, wild winds, and lots of people on the road and in the air. Expect chaos."
+  },
+  {
+   "id": "0802e36aa403",
+   "title": "Nissan Wants More Performance Models, But It Won't Rush Things",
+   "url": "https://www.motor1.com/news/819608/nissan-planning-more-nismo-models/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-21T19:30:00.000Z",
+   "makes": [
+    "nissan"
+   ],
+   "topics": []
+  },
+  {
+   "id": "48a2cee57a15",
+   "title": "Denmark is the second country where *nobody* buys gas cars anymore",
+   "url": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-21T19:29:40.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Denmark has met the goal it set in 2020 for EV sales, now having 777,000 battery electric vehicles on its roads, and has become the second country with virtually no new gasoline-powered private car…"
+  },
+  {
+   "id": "6a09ea70c77e",
+   "title": "W tym kraju auto ma średnio aż 18 lat. A jak wypada Polska na tle całej Europy?",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/ranking-panstw-z-najmlodszymi-i-najstarszymi-autami-osobowymi-w-europie/rc4fcfh",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-21T19:02:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "bfdeb0b6b2b7",
+   "title": "30 dni luzu w badaniach technicznych. Kierowcy w końcu nie będą stratni",
+   "url": "https://autoblog.spidersweb.pl/badanie-techniczne-przeglad-30-dni-projekt",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-21T19:01:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "a7828c940c58",
+   "title": "McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins",
+   "url": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-21T19:00:04.000Z",
+   "makes": [
+    "aston-martin",
+    "mclaren",
+    "mercedes-benz"
+   ],
+   "topics": [
+    "test",
+    "motorsport"
+   ]
+  },
+  {
+   "id": "70e3c6e7513d",
+   "title": "The Acadia AT4 Is An SUV That GMC Fans Will Love",
+   "url": "https://www.carscoops.com/2346427/2027-gmc-acadia-at4-review/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-21T19:00:00.000Z",
+   "makes": [
+    "gmc"
+   ],
+   "topics": [],
+   "lead": "The GMC fan will feel right at home in the Acadia AT4, but is it enough to win over buyers of other brands?"
+  },
+  {
+   "id": "6dd15796afc4",
+   "title": "EcoFlow DELTA 3 Max power station + 2x modular solar panels $1,229, Greenworks snow shovels/blowers 25% off, more",
+   "url": "https://electrek.co/2026/12/21/ecoflow-delta-3-max-power-station/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-21T19:00:00.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "EcoFlow is leading this week’s kickstart of Green Deals with a new 48-hour flash sale lineup that is seeing up to $1,834 savings on four units, including the 2,048Wh DELTA 3 Max Power Station with 2x…"
+  },
   {
    "id": "a878afb42008",
    "title": "Żarówki H7 ma tysiące aut. Przy wymianie jeden błąd może oznaczać kłopot",
@@ -10952,322 +11285,6 @@
    "source": "interia-moto",
    "lang": "pl",
    "published": "2026-12-15T15:03:59.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "f3e2a8d6822d",
-   "title": "Lando Norris reveals how F1 title eased his self-doubt: \"My lows are not as low\"",
-   "url": "https://www.motorsport.com/f1/news/lando-norris-reveals-how-f1-title-boosted-his-confidence-my-lows-are-not-as-low-/10882977/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-15T15:03:33.000Z",
-   "makes": [
-    "mclaren",
-    "mercedes-benz"
-   ],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "23951f7ad8ce",
-   "title": "Granty ORLEN dla OSP 2026. Blisko 7 mln zł trafi do 152 organizacji",
-   "url": "https://elektromobilni.pl/granty-orlen-dla-osp-razem-dla-bezpieczenstwa/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-15T15:00:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "955732dda7b7",
-   "title": "Auta spalinowe po 2035 r. coraz bardziej realne. PE przegłosował złagodzenie celów CO2",
-   "url": "https://moto.wp.pl/auta-spalinowe-po-2035-r-coraz-bardziej-realne-pe-przeglosowal-zlagodzenie-celow-co2-7361919944796192a",
-   "source": "wp-moto",
-   "lang": "pl",
-   "published": "2026-12-15T14:39:44.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "ffca5bbd1b06",
-   "title": "Powrót brytyjskiej legendy zakończył się klapą. Nie chcieliście 1000-konnej bestii",
-   "url": "https://autoblog.spidersweb.pl/jensen-interceptor-powrot-klapa-koniec",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-15T14:37:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "d46820b7e700",
-   "title": "Rząd nie doda LPG do programu CPN. Ale ma dobrą wiadomość",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-rzad-nie-doda-lpg-do-programu-cpn-ale-ma-dobra-wiadomosc,nId,23588381",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-15T14:26:13.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "084937ecf907",
-   "title": "What Car Has Never Looked Bad?",
-   "url": "https://www.jalopnik.com/2346018/what-car-has-never-looked-bad-reader-question/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-15T14:25:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "If you want to reevaluate a long-derided design as having aged gracefully, you're totally within your rights to do so today."
-  },
-  {
-   "id": "391f0c076806",
-   "title": "Unijny komitet TCMV zgodził się na eksploatację Tesla FSD/TAD w Unii Europejskiej. Oprogramowanie już czeka na dystrybucję",
-   "url": "https://elektrowoz.pl/drogi/unijny-komitet-tcmv-zgodzil-sie-na-eksploatacje-tesla-fsd-tad-w-unii-europejskiej-oprogramowanie-juz-czeka-na-dystrybucje/",
-   "source": "elektrowoz",
-   "lang": "pl",
-   "published": "2026-12-15T14:05:53.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [],
-   "lead": "Tesla poinformowała, że unijny Komitet Techniczny ds. Pojazdów Silnikowych (TCMV) przegłosował wpuszczenie systemu Tesla Assisted Driving na terenie Unii Europejskiej. Wbrew..."
-  },
-  {
-   "id": "c467c50430a5",
-   "title": "Toto Wolff: F1 2027 should be \"much easier\" for George Russell now Kimi Antonelli is champion",
-   "url": "https://www.motorsport.com/f1/news/toto-wolff-f1-2027-should-be-much-easier-for-george-russell-now-kimi-antonelli-is-champion/10882931/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-15T14:00:10.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "afcea8b40f1a",
-   "title": "Brabus Has Created The Ultimate One-Off G-Class, Cullinan, And Continental GTC",
-   "url": "https://www.carscoops.com/2346238/brabus-elie-saab-mercedes-bentley-rolls-royce/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-15T14:00:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "Brabus teamed up with a famous fashion house on three bespoke builds, and the changes go well beyond fresh paint, plush leather, and big wheels."
-  },
-  {
-   "id": "b2d0a2d57276",
-   "title": "PE w większości za zniesieniem zakazu dla aut spalinowych po 2035 r. Są nowe propozycje",
-   "url": "https://autokult.pl/pe-za-zniesieniem-zakazu-dla-aut-spalinowych-po-2035-r-sa-nowe-propozycje,7361914826774624a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-15T13:59:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "e3afbc111798",
-   "title": "Pan Mirosław kupił \"kręconą\" Mazdę od handlarza. Co na to policja?",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/handlarz-sprzedal-mu-mazde-przekrecona-o-330-tys-km-final-historii-szokuje/eczg230",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-15T13:57:00.000Z",
-   "makes": [
-    "mazda"
-   ],
-   "topics": []
-  },
-  {
-   "id": "4102fae0bb04",
-   "title": "Nie wszyscy pamiętają o tych przepisach. 26-latek z Iławy stracił prawo jazdy",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/utrata-prawa-jazdy-za-drift-nowe-przepisy-juz-dzialaja/x276ww5",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-15T13:33:51.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "4c7e68b0413e",
-   "title": "S7 z kolejnym odcinkowym pomiarem. Ruszy już niebawem",
-   "url": "https://moto.wp.pl/s7-z-kolejnym-odcinkowym-pomiarem-ruszy-juz-niebawem-7361910804539424a",
-   "source": "wp-moto",
-   "lang": "pl",
-   "published": "2026-12-15T13:33:22.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "81eb438b77b2",
-   "title": "At $11,000, Will This 2002 Audi TT ALMS Special Edition Get Your Motor Revving?",
-   "url": "https://www.jalopnik.com/2345270/2002-audi-tt-alms-special-edition-for-sale-11000/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-15T13:25:00.000Z",
-   "makes": [
-    "audi"
-   ],
-   "topics": [],
-   "lead": "Is this Audi TT rare enough or old enough to be considered a classic? And would you consider paying the seller's asking price of $11,000?"
-  },
-  {
-   "id": "d2c5b03d87c6",
-   "title": "Japończyk marzył o europejskiej Corolli. To wcale nie jest dziwne",
-   "url": "https://autoblog.spidersweb.pl/toyota-corolla-ts-kombi-japonia-import",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-15T13:17:00.000Z",
-   "makes": [
-    "toyota"
-   ],
-   "topics": []
-  },
-  {
-   "id": "f1d6733b1673",
-   "title": "Przełom w sprawie aut spalinowych. Nowy plan przegłosowany przez Unię",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-koniec-zakazu-aut-spalinowych-przeglosowany-w-pe-ale-to-nie,nId,23588540",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-15T13:15:02.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "0c450145ef35",
-   "title": "Bosch just launched a super powerful e-bike charger for seriously fast top-ups",
-   "url": "https://electrek.co/2026/12/15/bosch-just-launched-a-super-powerful-e-bike-charger-for-seriously-fast-top-ups/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-15T13:13:21.000Z",
-   "makes": [],
-   "topics": [
-    "launch",
-    "ev"
-   ],
-   "lead": "If you’ve ever wished you could treat an e-bike charging stop more like a coffee break, Bosch’s new charger is getting us a lot closer."
-  },
-  {
-   "id": "c7376a743aa5",
-   "title": "Lancia steps up to WRC top class in 2027",
-   "url": "https://www.motorsport.com/wrc/news/lancia-steps-up-to-wrc-top-class-in-2027/10882961/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-15T13:02:07.000Z",
-   "makes": [
-    "lancia"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "e44ee3195956",
-   "title": "Tesla: koniec czekania na FSD/TAD w Europie. Unia zatwierdziła system, ale polscy kierowcy poczekają",
-   "url": "https://elektromobilni.pl/tesla-koniec-czekania-na-fsd-unia-zatwierdzila/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-15T13:00:00.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [
-    "test"
-   ]
-  },
-  {
-   "id": "a81b7ad429dd",
-   "title": "2028 Mercedes-AMG GLC53 EV Is Quicker Than An Aston Martin Vanquish With A Twin-Turbo V12",
-   "url": "https://www.jalopnik.com/2346136/2028-mercedes-amg-glc53-ev-reveal-details-specs/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-15T13:00:00.000Z",
-   "makes": [
-    "aston-martin",
-    "mercedes-benz"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "The electric GLC53 has a dual-motor setup putting out 671 horsepower and 797 lb-ft of torque, rocketing it to 60 mph in 3.3 seconds."
-  },
-  {
-   "id": "d585f7732c02",
-   "title": "Volkswagen Faces $1.2 Billion Tax Battle After Losing Court Appeal",
-   "url": "https://www.motor1.com/news/818907/volkswagen-india-tax-ruling/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-15T13:00:00.000Z",
-   "makes": [
-    "volkswagen"
-   ],
-   "topics": []
-  },
-  {
-   "id": "1cf2a751d74a",
-   "title": "Buick Electra is going global – but will this Chinese-built EV come to the US?",
-   "url": "https://electrek.co/2026/12/15/buick-electra-is-going-global-but-will-this-chinese-built-ev-come-to-the-us/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-15T12:46:18.000Z",
-   "makes": [
-    "buick"
-   ],
-   "topics": [
-    "launch",
-    "ev"
-   ],
-   "lead": "GM announced plans to launch its Buick Electra plug-in vehicles globally this morning, marking the start of the global expansion of the company’s Made-in-China electric cars and ultimately begging…"
-  },
-  {
-   "id": "1b6d428bba72",
-   "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
-   "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-15T12:42:18.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [],
-   "lead": "Tesla Assisted Driving, the system Tesla sells as “Full Self-Driving (Supervised)” in the US, can now come to all 27 EU countries after member states voted in favor of an EU-wide approval today. It…"
-  },
-  {
-   "id": "9a719df2a7ed",
-   "title": "Włoskie nadwozie, chińska technologia. Takie będą nowe Maserati",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-wloskie-nadwozie-chinska-technologia-takie-beda-nowe-maserat,nId,23588328",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-15T12:40:18.000Z",
-   "makes": [
-    "maserati"
-   ],
-   "topics": []
-  },
-  {
-   "id": "cda45238ea1b",
-   "title": "Tesla hit with Canada-wide class action over HW3 self-driving promise",
-   "url": "https://electrek.co/2026/12/15/tesla-hw3-canada-class-action-fsd-quebec/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-15T12:36:36.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [],
-   "lead": "Tesla is facing a proposed Canada-wide class action over its claim that cars with Hardware 2, 2.5, and 3 had everything they needed for “Full Self-Driving.” The application, filed in Quebec Superior…"
-  },
-  {
-   "id": "7e0dcf455154",
-   "title": "Benzyna 95 do 5,88 zł. Oto ceny paliw na środę",
-   "url": "https://autokult.pl/benzyna-95-do-5-88-zl-oto-ceny-paliw-na-srode,7361892984879136a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-15T12:24:18.000Z",
    "makes": [],
    "topics": []
   }
