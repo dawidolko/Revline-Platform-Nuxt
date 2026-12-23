@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T02:18:45.047Z",
+ "generatedAt": "2026-12-23T09:57:04.816Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -18,9 +18,8 @@
   },
   {
    "id": "elektrowoz",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "autokult",
@@ -61,7 +60,7 @@
   {
    "id": "jalopnik",
    "ok": true,
-   "count": 20
+   "count": 0
   },
   {
    "id": "cleantechnica",
@@ -92,6 +91,313 @@
   }
  ],
  "items": [
+  {
+   "id": "66b40d86c933",
+   "title": "Nowy SUV Toyoty nadchodzi. Nie odróżnisz od Ravki",
+   "url": "https://autoblog.spidersweb.pl/toyota-corolla-cross-2028-wizualizacja-co-wiadomo",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-23T09:43:00.000Z",
+   "makes": [
+    "toyota"
+   ],
+   "topics": []
+  },
+  {
+   "id": "ffbdb580a500",
+   "title": "Toyota zainwestuje w Chinach dwa miliardy. Fabryka Lexusa w Szanghaju ruszy za rok",
+   "url": "https://elektromobilni.pl/toyota-zainwestuje-w-chinach-dwa-miliardy-usd/",
+   "source": "elektromobilni",
+   "lang": "pl",
+   "published": "2026-12-23T09:30:00.000Z",
+   "makes": [
+    "byd",
+    "ford",
+    "lexus",
+    "toyota"
+   ],
+   "topics": []
+  },
+  {
+   "id": "149c7eaa85bb",
+   "title": "Why Laurent Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
+   "url": "https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-23T09:28:49.000Z",
+   "makes": [
+    "audi",
+    "ferrari",
+    "mercedes-benz"
+   ],
+   "topics": [
+    "launch"
+   ]
+  },
+  {
+   "id": "af4a81023385",
+   "title": "Nowa droga ekspresowa S10 powiększy się o 13,5 km. Jest zgoda na budowę w Wielkopolsce",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/kiedy-droga-s10-bedzie-gotowa-zielone-swiatlo-w-wielkopolsce-to-135-km/m9vdcls",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-23T09:22:05.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "9f103681af74",
+   "title": "Kontrola ciężarówki przez ITD zakończona nałożeniem 92 mandatów na kolosalną kwotę",
+   "url": "https://moto.wp.pl/kontrola-ciezarowki-przez-itd-zakonczona-nalozeniem-92-mandatow-na-kolosalna-kwote-7364677551073696a",
+   "source": "wp-moto",
+   "lang": "pl",
+   "published": "2026-12-23T09:14:44.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "6013e6665d59",
+   "title": "Kolosalna kara dla kierowcy ciężarówki. Dostał aż 92 mandaty",
+   "url": "https://autokult.pl/kolosalna-kara-dla-kierowcy-ciezarowki-dostal-az-92-mandaty,7364674264701408a",
+   "source": "autokult",
+   "lang": "pl",
+   "published": "2026-12-23T09:06:02.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "5009d707e1f6",
+   "title": "Pierwsze Jelcze z nowej fabryki. Dostaną więcej polskich części",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-pierwsze-jelcze-z-nowej-fabryki-dostana-wiecej-polskich-czes,nId,23592122",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-23T08:33:29.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "8eba4235f8e7",
+   "title": "Chińskie samochody nie lubią gwiazdek. Wolą wyjść na zero",
+   "url": "https://autoblog.spidersweb.pl/chinskie-samochody-testy-zderzeniowe-ancap-gwiazdki",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-23T08:31:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "ed119b3853ee",
+   "title": "Kolejny odcinek drogi S11 otwarty. Znika \"dziura\" na mapie",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/kolejny-odcinek-s11-otwarty-znika-dziura-pomiedzy-kolobrzegiem-a-szczecinkiem/7g5e08q",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-23T08:29:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "0d2b02ad6b9f",
+   "title": "Nowa ekspresówka gotowa na święta. Kierowcy mogą już korzystać",
+   "url": "https://autokult.pl/nowa-ekspresowka-gotowa-na-swieta-kierowcy-moga-juz-korzystac,7364662538586528a",
+   "source": "autokult",
+   "lang": "pl",
+   "published": "2026-12-23T08:18:49.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "516f3e281620",
+   "title": "XPENG & BMW Factories Show Different Advanced Manufacturing Approaches",
+   "url": "https://cleantechnica.com/2026/12/23/xpeng-bmw-factories-show-different-advanced-manufacturing-approaches/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-23T08:15:40.000Z",
+   "makes": [
+    "audi",
+    "bmw",
+    "xpeng"
+   ],
+   "topics": [],
+   "lead": "Over the past few months, I had the opportunity to tour two of the most advanced vehicle assembly factories in the world with BMW and XPENG. Both factories produce premium vehicles intended for…"
+  },
+  {
+   "id": "aad271eace96",
+   "title": "Kolejne fabryki Stellantis wstrzymują produkcję. Tym razem we Francji",
+   "url": "https://autokult.pl/kolejne-fabryki-stellantis-wstrzymuja-produkcje-tym-razem-we-francji,7364655163206048a",
+   "source": "autokult",
+   "lang": "pl",
+   "published": "2026-12-23T08:01:21.000Z",
+   "makes": [
+    "citroen"
+   ],
+   "topics": []
+  },
+  {
+   "id": "0a79db5791b3",
+   "title": "BMW kończy produkcję i4. Elektryczny sedan znika po pięciu latach",
+   "url": "https://elektromobilni.pl/bmw-konczy-produkcje-i4-elektryczny/",
+   "source": "elektromobilni",
+   "lang": "pl",
+   "published": "2026-12-23T08:00:00.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "3495bddf8c61",
+   "title": "Te marki aut przegrywają najmocniej w Europie. Na jedną popyt spadł aż o 37 proc.",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/te-marki-aut-notuja-najwieksze-spadki-popytu-w-europie-jedna-z-nich-az-o-37-proc/lyhfhnp",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-23T07:48:37.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "bc559b45e411",
+   "title": "Peugeot 2008: dobrze się sprzedaje. Stellantis: czas na przerwę",
+   "url": "https://autoblog.spidersweb.pl/stellantis-peugeot-fabryka-vigo-hiszpania-przerwa",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-23T07:22:00.000Z",
+   "makes": [
+    "peugeot"
+   ],
+   "topics": []
+  },
+  {
+   "id": "d9771fba690d",
+   "title": "Od dziś wielka akcja policji. Na drogach pojawi się nawet 4 tys. funkcjonariuszy",
+   "url": "https://autokult.pl/od-dzis-wielka-akcja-policji-na-drogach-pojawi-sie-nawet-4-tys-funkcjonariuszy,7364649333565856a",
+   "source": "autokult",
+   "lang": "pl",
+   "published": "2026-12-23T07:17:01.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "2de2afc7e025",
+   "title": "Chrysler Pacifica kontra usterki i awarie. Lubią ją dzieci i mechanicy",
+   "url": "https://autoblog.spidersweb.pl/chrysler-pacifica-opinie-usterki-awarie",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-23T06:49:00.000Z",
+   "makes": [
+    "chrysler"
+   ],
+   "topics": []
+  },
+  {
+   "id": "096c5b96a9aa",
+   "title": "Wraca świąteczna akcja policji. I potrwa prawie cały tydzień. W 2026 r. weszły nowe przepisy dla kierowców",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/swiateczna-akcja-policji-2026-mandaty-utrata-prawa-jazdy-i-nowe-przepisy/k3y0yx1",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-23T06:45:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "a61e21cb0ac7",
+   "title": "Zachodnie marki wycofały się z Rosji. Ale Rosjanie nadal kupują ich samochody. I to niemal nowe",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/jakie-samochody-mozna-kupic-w-rosji-zachodnie-marki-nadal-sa-dostepne/b35d871",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-23T06:10:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "2f83ecdb629c",
+   "title": "Skoda Octavia i Toyota Corolla zaczynają pojedynek na hybrydy. Sprawdziłem ceny. Duża różnica",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/toyota-corolla-hybrid-kontra-skoda-octavia-hybrid-porownanie-ceny-osiagi-i-spalanie/twcpzlz",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-23T05:46:00.000Z",
+   "makes": [
+    "skoda",
+    "toyota"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "58aa3225f2e5",
+   "title": "Świąteczna pułapka na parkingach. Problem dotyczy co piątego kierowcy",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-swiateczna-pulapka-na-parkingach-problem-dotyczy-co-piatego,nId,23591732",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-23T05:25:02.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "d9d29b4eb22e",
+   "title": "Czy tani Opel to dobry Opel? Mamy najnowszy raport awaryjności dwóch modeli",
+   "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/opel-crossland-x-i-meriva-b-mam-nowy-raport-awarii-i-usterek-sporo-tego/kcqw1re",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-23T05:13:00.000Z",
+   "makes": [
+    "opel"
+   ],
+   "topics": []
+  },
+  {
+   "id": "af80d91c9a44",
+   "title": "Volkswagen ma zwolnić 100 tys. osób. Niemcy chcą strajku i podwyżki",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-volkswagen-ma-zwolnic-100-tys-osob-niemcy-chca-strajku-i-pod,nId,23591622",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-23T05:00:02.000Z",
+   "makes": [
+    "volkswagen"
+   ],
+   "topics": []
+  },
+  {
+   "id": "26f3fd1f0088",
+   "title": "From 5 Cities to 15: How Waymo Scaled in 2026",
+   "url": "https://cleantechnica.com/2026/12/22/from-5-cities-to-15-how-waymo-scaled-in-2026/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-23T04:57:42.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "In 2026, we brought fully autonomous transportation to millions more people in more places. We’re closing out the year celebrating that progress, what it means for our riders, and how it sets Waymo…"
+  },
+  {
+   "id": "1862f9cb01f7",
+   "title": "1.2 TSI, 1.4 TSI i 1.8 TSI są w tysiącach aut. Mechanicy mówią, których unikać",
+   "url": "https://motoryzacja.interia.pl/porady/eksploatacja/news-1-2-tsi-1-4-tsi-i-1-8-tsi-sa-w-tysiacach-aut-mechanicy-mowia,nId,23591725",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-23T04:50:02.000Z",
+   "makes": [
+    "audi",
+    "skoda",
+    "volkswagen"
+   ],
+   "topics": []
+  },
+  {
+   "id": "e337f26e3d15",
+   "title": "Robot Meets Robotaxi: Hyundai Motor Group Teases Campaign Celebrating Motional Driverless Operations in Las Vegas",
+   "url": "https://cleantechnica.com/2026/12/22/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-23T02:38:51.000Z",
+   "makes": [
+    "hyundai"
+   ],
+   "topics": [
+    "launch"
+   ],
+   "lead": "Boston Dynamics’ humanoid robot Atlas® and the Motional IONIQ 5 robotaxi meet in a campaign teaser video set in Boston, where Hyundai Motor Group’s physical AI capabilities have a strong foundation…"
+  },
   {
    "id": "6dd6769a459d",
    "title": "XPENG Opens Its YOYO Robotaxi Service to the Public in Guangzhou",
@@ -853,16 +1159,6 @@
    "topics": []
   },
   {
-   "id": "096c5b96a9aa",
-   "title": "Wraca świąteczna akcja policji. I potrwa prawie cały tydzień. W 2026 r. weszły nowe przepisy dla kierowców",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/swiateczna-akcja-policji-2026-mandaty-utrata-prawa-jazdy-i-nowe-przepisy/k3y0yx1",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-22T13:28:16.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
    "id": "84f99983c6b5",
    "title": "Decyzja w sprawie CPN dopiero po świętach. Rząd zapowiada termin",
    "url": "https://autokult.pl/decyzja-w-sprawie-cpn-dopiero-po-swietach-rzad-zapowiada-termin,7364386053966240a",
@@ -1475,21 +1771,6 @@
     "ev"
    ],
    "lead": "Od momentu, gdy Stany Zjednoczone ruszyły z atakami na Iran (luty 2026), rośnie eksport czystych technologii z Chin. W czerwcu 2026..."
-  },
-  {
-   "id": "2f83ecdb629c",
-   "title": "Skoda Octavia i Toyota Corolla zaczynają pojedynek na hybrydy. Sprawdziłem ceny. Duża różnica",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/toyota-corolla-hybrid-kontra-skoda-octavia-hybrid-porownanie-ceny-osiagi-i-spalanie/twcpzlz",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-22T05:46:00.000Z",
-   "makes": [
-    "skoda",
-    "toyota"
-   ],
-   "topics": [
-    "ev"
-   ]
   },
   {
    "id": "fa782b11be3c",
@@ -10963,302 +11244,6 @@
    "topics": [
     "ev"
    ]
-  },
-  {
-   "id": "bba90340da3b",
-   "title": "M-Sport Ford bolsters driver line-up for WRC 2027",
-   "url": "https://www.motorsport.com/wrc/news/m-sport-ford-bolsters-driver-line-up-for-wrc-2027/10883202/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-16T13:03:05.000Z",
-   "makes": [
-    "ford"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "a17d1f95a9c8",
-   "title": "Jest ciąg dalszy sporu BYD-a i JLR-a. Chińczycy chcą walczyć o swoje",
-   "url": "https://autokult.pl/jest-ciag-dalszy-sporu-byd-a-i-jlr-a-chinczycy-chca-walczyc-o-swoje,7362247853254784a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-16T13:01:46.000Z",
-   "makes": [
-    "byd",
-    "jaguar"
-   ],
-   "topics": []
-  },
-  {
-   "id": "f155d34b5d75",
-   "title": "Miała być Izera, będzie nowa marka. Polska podpisała umowę z Foxconnem",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/polska-fabryka-samochodow-w-jaworznie-emp-i-foxconn-podpisaly-umowe/gf6vdjh",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-16T13:00:43.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "307bb7216ba7",
-   "title": "Toyota Recalls 147,000 Tundra Hybrid And Sequoia SUVs Over Engine Stalling Risk",
-   "url": "https://www.motor1.com/news/819051/toyota-tundra-hybrid-sequoia-recalls/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-16T13:00:00.000Z",
-   "makes": [
-    "toyota"
-   ],
-   "topics": [
-    "ev",
-    "recall"
-   ]
-  },
-  {
-   "id": "7abfb0c925f2",
-   "title": "4,500 EVs later, bakery giant Bimbo has learned that the truck is easy part",
-   "url": "https://electrek.co/2026/12/16/4500-evs-later-bakery-giant-bimbo-has-learned-that-the-truck-is-easy-part/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-16T12:55:18.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Over the last few years, the world’s largest bakery has built one of the world’s largest EV delivery fleets, deploying more than 4,500 electric trucks across three continents – along the way, Bimbo…"
-  },
-  {
-   "id": "675dc3fe7e7b",
-   "title": "Foxconn w Jaworznie: 1,8 mld euro dla EMP i do 450 tys. aut elektrycznych rocznie",
-   "url": "https://elektromobilni.pl/foxconn-w-jaworznie-umowa-joint-venture-emp/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-16T12:54:27.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "cdff4254b177",
-   "title": "Karun Chandhok reveals his \"favourite\" for Fred Vasseur replacement at Ferrari",
-   "url": "https://www.motorsport.com/f1/news/karun-chandhok-backs-massimo-rivola-for-ferrari-job-citing-past-fernando-alonso-praise-over-le-mans/10882959/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-16T12:53:37.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "6938ccde93f2",
-   "title": "Czy auto polskiej marki byłoby hitem w Polsce? Przesądzą o tym nasze dwie narodowe cechy",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/czy-auto-polskiej-marki-byloby-hitem-w-polsce-przesadza-o-tym-dwie-narodowe-cechy/6r8bdhr",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-16T12:52:42.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "0080303ec4d8",
-   "title": "Nowe znaki na odcinkowych pomiarach prędkości. Kierowcy nie będą musieli już zgadywać",
-   "url": "https://autokult.pl/nowe-znaki-na-odcinkowych-pomiarach-predkosci-kierowcy-nie-beda-musieli-juz-zgadywac,7362252003657920a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-16T12:47:17.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "9604fb10a881",
-   "title": "Nowe znaki na polskich drogach. Koniec zgadywania przed kamerami OPP",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-nowe-znaki-na-polskich-drogach-koniec-zgadywania-przed-kamer,nId,23589047",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-16T12:45:34.000Z",
-   "makes": [],
-   "topics": [
-    "test"
-   ]
-  },
-  {
-   "id": "4808f5294680",
-   "title": "Stellantis wstrzymuje produkcję w dziewięciu fabrykach. Auta zalegają na placach",
-   "url": "https://autokult.pl/stellantis-wstrzymuje-produkcje-w-dziewieciu-fabrykach-auta-zalegaja-na-placach,7362249108957376a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-16T12:36:19.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "618df4503019",
-   "title": "BMW Has Already Built 100,000 iX3 EVs—And It’s Just Getting Started",
-   "url": "https://insideevs.com/news/819055/bmw-ix3-100000-units-built/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-16T12:33:08.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "bf4fc1af7373",
-   "title": "Rivian Offers $10,500 In Savings On The 2026 R1 Quad, But There's A Catch",
-   "url": "https://www.motor1.com/news/819046/rivian-2026-r1-quad-discount/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-16T12:30:00.000Z",
-   "makes": [
-    "rivian"
-   ],
-   "topics": []
-  },
-  {
-   "id": "5a4fde258320",
-   "title": "Nowa opłata paliwowa od stycznia 2027. Ministerstwo podnosi stawki",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-nowa-oplata-paliwowa-od-stycznia-2027-ministerstwo-podnosi-s,nId,23588341",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-16T12:23:58.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "9d6b3f0118e3",
-   "title": "James Bond z BMW zatrzymany. Zmieniał tablice przyciskiem",
-   "url": "https://autoblog.spidersweb.pl/bmw-podmiana-tablic-rejestracyjnych-walencja",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-16T12:21:00.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": []
-  },
-  {
-   "id": "62758ebf7c1f",
-   "title": "Co trzecia hybryda plug-in premium pochodzi od jednego producenta. Rynek ma wyraźnego lidera",
-   "url": "https://www.auto-swiat.pl/wiadomosci/audi-liderem-rynku-hybryd-plug-in-premium-w-polsce-co-stoi-za-sukcesem-marki/2cjbe18",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-16T12:20:00.000Z",
-   "makes": [
-    "audi"
-   ],
-   "topics": [
-    "ev",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "bbce3962d8b4",
-   "title": "Not Just North America: Stellantis Is Pausing Production At European Plants, Too",
-   "url": "https://www.motor1.com/news/819036/stellantis-production-pause-european-factories/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-16T12:00:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "afaa408b02b0",
-   "title": "Droga ekspresowa S19 Via Carpatia bez ostatniego wąskiego gardła. Ważny odcinek koło lotniska w Jasionce",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/droga-s19-sokolow-malopolski-jasionka-gotowa-koniec-waskiego-gardla/1zpdh70",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-16T11:55:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "4362e771fb08",
-   "title": "The reasons behind Honda failing to keep pace with MotoGP rivals in 2026",
-   "url": "https://www.motorsport.com/motogp/news/the-reasons-behind-honda-failing-to-keep-pace-with-motogp-rivals-in-2026/10883109/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-16T11:53:34.000Z",
-   "makes": [
-    "honda"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "fea8b0dcd49c",
-   "title": "Nowe Twingo nie wie, czy trzymasz nogi na desce, więc dostało dwie gwiazdki bezpieczeństwa",
-   "url": "https://autokult.pl/nowe-twingo-nie-wie-czy-trzymasz-nogi-na-desce-wiec-dostalo-dwie-gwiazdki-bezpieczenstwa,7362238001178752a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-16T11:51:12.000Z",
-   "makes": [
-    "renault"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "585e7a1e8dab",
-   "title": "Hybrydy plug-in wyprzedziły elektryki. Tak zmienia się polski rynek",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-hybrydy-plug-in-wyprzedzily-elektryki-tak-zmienia-sie-polski,nId,23589004",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-16T11:48:49.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "3f4281045628",
-   "title": "Publikacja Komisji Europejskiej w sprawie Tesla AD/FSD pod koniec stycznia 2027. Oficjalnie",
-   "url": "https://elektrowoz.pl/drogi/publikacja-komisji-europejskiej-w-sprawie-tesla-ad-fsd-pod-koniec-stycznia-2027-oficjalnie/",
-   "source": "elektrowoz",
-   "lang": "pl",
-   "published": "2026-12-16T11:46:09.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [],
-   "lead": "Belgijska polityk, Annick De Ridder, poinformowała na Iksie, że decyzja wykonawcza Komisji Europejskiej dopuszczająca eksploatację Tesla FSD/TAD na europejskich drogach będzie..."
-  },
-  {
-   "id": "596aa925c288",
-   "title": "Silnik Firefly wciąż żyje. Fiat musi go kochać",
-   "url": "https://autoblog.spidersweb.pl/fiat-argo-x-cena-wersje-silniki",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-16T11:38:00.000Z",
-   "makes": [
-    "fiat"
-   ],
-   "topics": []
-  },
-  {
-   "id": "9f5fa1721354",
-   "title": "UK-Built 2027 Toyota GR Corolla Arrives With New Color And A Price Increase",
-   "url": "https://www.motor1.com/news/819037/2027-toyota-gr-corolla-pricing/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-16T11:30:00.000Z",
-   "makes": [
-    "toyota"
-   ],
-   "topics": []
   }
  ]
 }
