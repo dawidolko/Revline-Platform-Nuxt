@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T21:56:43.882Z",
+ "generatedAt": "2026-12-23T02:18:45.047Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -92,6 +92,58 @@
   }
  ],
  "items": [
+  {
+   "id": "6dd6769a459d",
+   "title": "XPENG Opens Its YOYO Robotaxi Service to the Public in Guangzhou",
+   "url": "https://cleantechnica.com/2026/12/22/xpeng-opens-its-yoyo-robotaxi-service-to-the-public-in-guangzhou/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-23T01:56:39.000Z",
+   "makes": [
+    "xpeng"
+   ],
+   "topics": [
+    "test"
+   ],
+   "lead": "XPENG YOYO opens its Level 4 Robotaxi service to the public in designated areas of Guangzhou, China. Since internal testing began in July 2026, XPENG YOYO has served more than 5,000 internal users…"
+  },
+  {
+   "id": "0b63f1494594",
+   "title": "US clean energy investment plans blew past 2025’s total in just 9 months",
+   "url": "https://electrek.co/2026/12/22/us-clean-energy-investment-plans-blew-past-2025s-total-in-just-9-months/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-23T00:33:46.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "US clean energy companies announced 80% more investment in the first nine months of 2026 than they did in all of 2025. And they’re canceling a lot fewer projects, too."
+  },
+  {
+   "id": "4e57ed5edadd",
+   "title": "Nissan's Nismo Festival Looks Like An Enthusiast's Dream",
+   "url": "https://www.carscoops.com/2349061/nismo-fest-2026/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-22T23:00:00.000Z",
+   "makes": [
+    "nissan"
+   ],
+   "topics": [],
+   "lead": "Around 25,000 Nissan fans gathered at Fuji Speedway to celebrate the brand, admire restored classics, and see some new cars for the first time."
+  },
+  {
+   "id": "2244bd9724e2",
+   "title": "GM starts bringing its new AI assistant to Cadillac Lyriq drivers",
+   "url": "https://electrek.co/2026/12/22/gm-starts-bringing-new-ai-assistant-to-cadillac-lyriq-drivers/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-22T22:17:19.000Z",
+   "makes": [
+    "cadillac"
+   ],
+   "topics": [],
+   "lead": "General Motors is giving drivers another reason to talk to their cars. Its new AI-powered OnStar Assistant is now rolling out to the 2027 Cadillac Lyriq , bringing more natural conversations, vehicle…"
+  },
   {
    "id": "f5fa27f60a01",
    "title": "Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version",
@@ -11207,60 +11259,6 @@
     "toyota"
    ],
    "topics": []
-  },
-  {
-   "id": "172576a131b0",
-   "title": "Toto Wolff dislikes team orders: “That shines a shadow onto a championship”",
-   "url": "https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-16T11:04:03.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "6ba53098ef9e",
-   "title": "The New Twingo Gets Only Two Stars In Crash Test. Here's What Renault Says",
-   "url": "https://www.motor1.com/news/819042/renault-twingo-crash-test-two-stars/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-16T11:00:00.000Z",
-   "makes": [
-    "renault"
-   ],
-   "topics": [
-    "test"
-   ]
-  },
-  {
-   "id": "6c112f0cc2bd",
-   "title": "BYD odświeżył swojego najpopularniejszego SUV-a. Jest już w polskiej ofercie",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/byd-odswiezyl-najpopularniejszego-suv-a-nowy-seal-u-juz-w-polskiej-ofercie/fq5z8m7",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-16T10:52:15.000Z",
-   "makes": [
-    "byd"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "ccca84fc8f7f",
-   "title": "E-rejestracja pojazdów od 18 stycznia, ale jest ryzyko kolejek",
-   "url": "https://autokult.pl/e-rejestracja-pojazdow-od-18-stycznia-ale-jest-ryzyko-kolejek,7362218399676544a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-16T10:50:12.000Z",
-   "makes": [],
-   "topics": [
-    "test"
-   ]
   }
  ]
 }
