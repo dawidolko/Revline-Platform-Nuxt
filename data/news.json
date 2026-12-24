@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T17:43:39.420Z",
+ "generatedAt": "2026-12-24T22:52:50.049Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -70,7 +70,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 143
+   "count": 140
   },
   {
    "id": "motor1",
@@ -89,6 +89,154 @@
   }
  ],
  "items": [
+  {
+   "id": "22385c5d3e15",
+   "title": "One of the US’s largest solar farms just added 2 million panels",
+   "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-24T22:31:06.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Indiana’s Mammoth Solar has added another 900 megawatts (MW) of solar capacity, bringing the giant solar farm to 1.3 gigawatts (GW)."
+  },
+  {
+   "id": "e70f87584aa8",
+   "title": "Saying Goodbye To Two Automotive Legends",
+   "url": "https://www.jalopnik.com/2355120/saying-goodbye-two-automotive-legends-lexus-lc500-volvo-v60/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-24T21:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Just because we progressed past the need for wagons and gas-hungry convertibles doesn't mean we can't miss them."
+  },
+  {
+   "id": "269c8853ce16",
+   "title": "Hyundai's Hydrogen Nexo Drives 912 Miles To Beat Toyota's Record",
+   "url": "https://www.carscoops.com/2350398/hyundai-nexo-hydrogen-fuel-cell-vehicle-guinness-record/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-24T21:00:00.000Z",
+   "makes": [
+    "hyundai",
+    "toyota"
+   ],
+   "topics": [],
+   "lead": "Hydrogen fuel remains fringe automotive tech, yet this record proves hypermiling can push a seemingly stock FCEV to impressive lengths on real public roads."
+  },
+  {
+   "id": "6ca53d115c6f",
+   "title": "To zdecydowanie najlepsze i najtrwalsze samochody na rynku. Po 100 tys. km dostały szóstkę",
+   "url": "https://www.auto-swiat.pl/uzywane/testy-dlugodystansowe/to-najlepsze-i-najtrwalsze-samochody-na-rynku-kazde-przejechalo-100-tys-km/hs5tl3m",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-24T20:01:00.000Z",
+   "makes": [],
+   "topics": [
+    "test"
+   ]
+  },
+  {
+   "id": "87e9829c00f3",
+   "title": "Auto stoi w garażu, a przebieg rośnie. Tak Volkswagen liczy kilometry",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-volkswagen-i-cupra-naliczaja-kilometry-na-postoju-chodzi-o-g,nId,23592179",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-24T19:34:19.000Z",
+   "makes": [
+    "cupra",
+    "volkswagen"
+   ],
+   "topics": []
+  },
+  {
+   "id": "3445d76da4e7",
+   "title": "Jedno z ulubionych aut Polaków pojawiło się 30 lat temu. W gamie TDI, VR5 i W8",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/vw-passat-b5-konczy-30-lat-mial-vr5-i-w8-ale-polacy-i-tak-najwyzej-cenili-tdi/fjj16bn",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-24T19:32:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "9cf5cd960e5a",
+   "title": "Volkswagen bohatersko walczy sam ze sobą. I trzymam kciuki, żeby nie było za późno",
+   "url": "https://www.auto-swiat.pl/testy/testy-nowych-samochodow/czy-nowe-volkswageny-to-dobre-samochody-niemcy-walcza-o-powrot-do-formy/xdlxpte",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-24T19:02:00.000Z",
+   "makes": [
+    "volkswagen"
+   ],
+   "topics": []
+  },
+  {
+   "id": "63f7dbf5c32c",
+   "title": "The Condor T Is A Wild Armored Luxury Truck That You Can Actually Buy",
+   "url": "https://www.carscoops.com/2350332/alpine-armoring-condor-t-armored-luxury-truck/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-24T19:00:00.000Z",
+   "makes": [
+    "alpine"
+   ],
+   "topics": [],
+   "lead": "The Alpine Armoring Condor T looks like it could've served in Desert Storm. However, it's at the opposite end of luxury from a Humvee, and better armored, too."
+  },
+  {
+   "id": "901e3f9c09e3",
+   "title": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
+   "url": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-24T18:40:01.000Z",
+   "makes": [
+    "hyundai"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Hyundai is getting ready to pull the wraps off its new IONIQ P in less than a month, but we’re already getting a sneak peek inside."
+  },
+  {
+   "id": "e13cd50892ce",
+   "title": "Oto nowe części do starego Jaguara. Chyba nie mają co robić",
+   "url": "https://autoblog.spidersweb.pl/jaguar-e-type-handling-kit",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-24T18:10:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "9493945533ab",
+   "title": "Szef Chery Poland dla \"Auto Świata\": Polscy klienci są jednymi z najbardziej świadomych w Europie",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/omoda-robi-u-nas-kariere-polscy-klienci-sa-jednymi-z-najbardziej-swiadomych-w-europie/vt369g0",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-24T18:09:00.000Z",
+   "makes": [
+    "chery",
+    "omoda"
+   ],
+   "topics": []
+  },
+  {
+   "id": "180f834983ff",
+   "title": "Lewis Hamilton gives cheeky response when Las Vegas fans held out cash",
+   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-24T18:00:03.000Z",
+   "makes": [
+    "ferrari"
+   ],
+   "topics": [
+    "motorsport"
+   ]
+  },
   {
    "id": "77d3a35c50fe",
    "title": "Red Bull rivals “did well politically” to get F1 engine upgrades, says Bernie Collins",
@@ -11110,154 +11258,6 @@
    "topics": [
     "launch",
     "ev"
-   ]
-  },
-  {
-   "id": "658e83c41f9b",
-   "title": "Congress passes bill that will make cars more costly, hasten US auto’s demise",
-   "url": "https://electrek.co/2026/12/17/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-17T17:57:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "The US Congress has passed a bill that would ban Chinese autos from even entering the US for the next 15 years, the latest sign of America’s absolute surrender of the global US auto industry to…"
-  },
-  {
-   "id": "6d38f578c74d",
-   "title": "BMW's Design Boss Is Stepping Down After Giving Us The i8, Neue Klasse 3 Series And Some Very Big Grilles",
-   "url": "https://www.carscoops.com/2349534/bmw-design-boss-adrian-van-hooydonk-steps-down/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-17T17:56:58.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": [],
-   "lead": "Van Hooydonk's designs, especially around the Neue Klasse vehicles, will continue on for the foreseeable future."
-  },
-  {
-   "id": "60208f708875",
-   "title": "Stellantis Isn't Paying Its Bills",
-   "url": "https://www.jalopnik.com/2349522/stellantis-isnt-paying-its-bills/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-17T17:54:11.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "CEO Antonio Filosa is working hard to reassure investors of the company's liquidity by pointing to tougher measures on the way that are meant to reduce costs."
-  },
-  {
-   "id": "015f565f51da",
-   "title": "Poważne kłopoty Stellantisa. Opóźnienia w płatnościach, kurs akcji nurkuje",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-powazne-klopoty-stellantisa-opoznienia-w-platnosciach-kurs-a,nId,23589389",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-17T17:44:15.000Z",
-   "makes": [
-    "fiat",
-    "jeep",
-    "opel",
-    "peugeot",
-    "renault"
-   ],
-   "topics": []
-  },
-  {
-   "id": "cb3e4be7de16",
-   "title": "How a grandfather's F1 surprise kept getting bigger: \"Best present I've ever had\"",
-   "url": "https://www.motorsport.com/f1/news/how-a-grandfathers-f1-surprise-kept-getting-bigger-best-present-ive-ever-had/10883546/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-17T17:29:23.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "5d14da9c3481",
-   "title": "1970 Plymouth Hemi 'Cuda For Sale With Just 2,453 Miles Shown Packs 426 V8 And Purple Paint",
-   "url": "https://www.jalopnik.com/2349369/1970-plymouth-hemi-cuda-for-sale-426-v8-low-mileage/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-17T17:15:00.000Z",
-   "makes": [],
-   "topics": [
-    "test"
-   ],
-   "lead": "This '70 Hemi 'Cuda has only driven a handful of miles, but that's not surprising when you consider that most of it was a quarter-mile at a time."
-  },
-  {
-   "id": "594f137c15ef",
-   "title": "Renault z Chińczykami pokazują silnik F20. Silnik spalinowy będzie udawał prąd",
-   "url": "https://autoblog.spidersweb.pl/silnik-horse-powertrain-f20-hybryda",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-17T17:12:00.000Z",
-   "makes": [
-    "renault"
-   ],
-   "topics": []
-  },
-  {
-   "id": "adde4efae164",
-   "title": "Drogowy gigant jak labirynt. Chiński węzeł ma 5 poziomów i 15 wiaduktów",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-drogowy-gigant-jak-labirynt-chinski-wezel-ma-5-poziomow-i-15,nId,23589486",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-17T17:11:03.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "653d80934dac",
-   "title": "Lia Block opens up on Singapore F1 Academy win and why it confirmed her return to rallying",
-   "url": "https://www.motorsport.com/f1-academy/news/lia-block-opens-up-on-singapore-f1-academy-win-and-why-it-confirmed-her-return-to-rallying/10883538/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-17T17:10:55.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "28213db2868e",
-   "title": "Audi Confirms A 'Rugged SUV' For America",
-   "url": "https://www.motor1.com/news/819243/audi-rugged-suv-scout-platform/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-17T17:06:03.000Z",
-   "makes": [
-    "audi"
-   ],
-   "topics": []
-  },
-  {
-   "id": "6b1516c37cbe",
-   "title": "Dutch Renewable Diesel Prices Show Why Barges Need More Than Biofuels",
-   "url": "https://cleantechnica.com/2026/12/17/dutch-renewable-diesel-prices-show-why-barges-need-more-than-biofuels/",
-   "source": "cleantechnica",
-   "lang": "en",
-   "published": "2026-12-17T17:01:52.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "Dutch barge operators began 2026 with an expensive surprise. On January 15, Koninklijke Binnenvaart Nederland reported renewable diesel at about €1.40 per litre, up from €0.70 the previous year…"
-  },
-  {
-   "id": "4d99feab5903",
-   "title": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
-   "url": "https://www.motorsport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883498/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-17T17:00:03.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": [
-    "launch",
-    "motorsport"
    ]
   }
  ]
