@@ -1,8 +1,44 @@
 {
- "generatedAt": "2026-12-23T17:16:27.521Z",
+ "generatedAt": "2026-12-24T17:44:08.640Z",
  "source": "us",
- "sourceUpdated": "Wed, 23 Dec 2026 08:08:19 GMT",
+ "sourceUpdated": "Thu, 24 Dec 2026 08:04:06 GMT",
  "items": [
+  {
+   "id": "26V830000",
+   "source": "us",
+   "date": "2026-12-17",
+   "makes": [
+    "land-rover"
+   ],
+   "brand": "Jaguar Land Rover North America, LLC",
+   "models": [
+    {
+     "make": "land-rover",
+     "name": "RANGE ROVER",
+     "years": [
+      2027
+     ]
+    },
+    {
+     "make": "land-rover",
+     "name": "RANGE ROVER SPORT",
+     "years": [
+      2027
+     ]
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "SUSPENSION",
+     "hazard": "Jaguar Land Rover North America, LLC (Land Rover) is recalling certain 2027 Land Rover Range Rover and Land Rover Range Rover Sport vehicles. The rear suspension toe links may have been improperly heat-treated during manufacturing, possibly allowing them to bend or break.",
+     "consequence": "Improperly heat-treated rear toe links that bend or break while driving can cause a sudden change in rear wheel alignment and a loss of vehicle control, increasing the risk of a crash.",
+     "remedy": "Dealers will inspect and replace the rear suspension toe links, as necessary, free of charge. Owner notification letters are expected to be mailed February 12, 2027. Owners may contact Land Rover's customer service at 800-637-6837. Land Rover's number for this recall is D178. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning December 31, 2026."
+    }
+   },
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V830000",
+   "units": 15107,
+   "component": "SUSPENSION:REAR"
+  },
   {
    "id": "26V828000",
    "source": "us",
@@ -433,7 +469,7 @@
      "product": "ELECTRICAL SYSTEM",
      "hazard": "Honda (American Honda Motor Co.) is recalling certain 2024-2026 NC750X motorcycles. An improperly crimped wiring connector in the alternating current generator (ACG) stator may overheat, causing an electrical short circuit.",
      "consequence": "A short circuit may cause a fire, increasing the risk of injury or a crash.",
-     "remedy": "Owners are advised not to ride their motorcycle until the remedy is complete. Dealers will replace the ACG stator, free of charge. Interim owner letters explaining the safety risk are expected to be mailed February 5, 2027. Additional letters will be sent once the final remedy is available. Owners may contact Honda customer service at 1-866-784-1870. Honda's number for this recall is KV6. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning December 21, 2026."
+     "remedy": "Owners are advised not to ride their motorcycle until the remedy is complete. Dealers will replace the ACG stator, free of charge. Interim owner notification letters explaining the safety risk are expected to be mailed February 5, 2027. Additional letters will be sent once the final remedy is available. Owners may contact Honda customer service at 1-866-784-1870. Honda's number for this recall is KV6. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning December 21, 2026."
     }
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V819000",
@@ -705,7 +741,7 @@
    ],
    "text": {
     "en": {
-     "product": "ELECTRONIC STABILITY CONTROL (ESC)",
+     "product": "SERVICE BRAKES, HYDRAULIC",
      "hazard": "BMW of North America, LLC (BMW) is recalling certain 2027 IX3 50 XDrive electric vehicles. An extra spring inside the Integrated Brake System's Electronic Control Unit may cause a short circuit, disabling power-assisted braking, ABS, and Dynamic Stability Control.",
      "consequence": "Loss of power-assisted braking can lengthen stopping distances, and loss of ABS or Dynamic Stability Control can affect handling and control, increasing the risk of a crash.",
      "remedy": "Dealers will replace the integrated braking systemâs control unit, free of charge. Owner notification letters are expected to be mailed February 1, 2027. Owners may contact BMW customer service at 1-800-525-7417. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning February 1, 2027."
@@ -713,7 +749,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V808000",
    "units": 4,
-   "component": "ELECTRONIC STABILITY CONTROL (ESC):CONTROL MODULE; SERVICE BRAKES, HYDRAULIC:POWER ASSIST:ELECTRIC:CONTROL MODULE; SERVICE BRAKES, HYDRAULIC:ANTILOCK/TRACTION CONTROL/ELECTRONIC LIMITED SLIP:CONTROL UNIT/MODULE"
+   "component": "SERVICE BRAKES, HYDRAULIC:ANTILOCK/TRACTION CONTROL/ELECTRONIC LIMITED SLIP:CONTROL UNIT/MODULE; SERVICE BRAKES, HYDRAULIC:POWER ASSIST:ELECTRIC:CONTROL MODULE; ELECTRONIC STABILITY CONTROL (ESC):CONTROL MODULE"
   },
   {
    "id": "26V807000",
@@ -891,7 +927,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V801000",
    "units": 17,
-   "component": "SERVICE BRAKES, HYDRAULIC:CRITICAL FASTENERS; SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:DISC:CALIPER"
+   "component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:DISC:CALIPER; SERVICE BRAKES, HYDRAULIC:CRITICAL FASTENERS"
   },
   {
    "id": "26V791000",
@@ -1480,12 +1516,12 @@
      "product": "AIR BAGS",
      "hazard": "Honda (American Honda Motor Co.) is recalling certain 2013 Acura RDX, ILX, 2012-2013 Honda CR-V, Civic, and 2013 Accord vehicles equipped with certain Takata front and passenger air bag inflators. The inflators may rupture due to propellant degradation occurring after long-term exposure to high absolute humidity and high temperature variation.",
      "consequence": "An inflator rupture may result in sharp metal fragments striking the driver or other occupants resulting in serious injury or death.",
-     "remedy": "Dealers will replace the front driver or passenger air bag inflator, free of charge. Interim letters notifying owners of the safety risk are expected to be mailed December 18, 2026. Additional letters will be sent once the final remedy is available. Owners may contact Honda's customer service at 1-888-234-2138. Honda's numbers for this recall are BQK, MQJ, KQI, and QQH. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning November 22, 2026."
+     "remedy": "Dealers will replace the front driver or passenger air bag inflator, free of charge. Owner notification letters were mailed December 18, 2026. Owners may contact Honda's customer service at 1-888-234-2138. Honda's numbers for this recall are BQK, MQJ, KQI, and QQH. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning November 22, 2026."
     }
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V765000",
    "units": 810592,
-   "component": "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE; AIR BAGS:FRONTAL:DRIVER SIDE:INFLATOR MODULE"
+   "component": "AIR BAGS:FRONTAL:DRIVER SIDE:INFLATOR MODULE; AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE"
   },
   {
    "id": "26V764000",
@@ -1706,7 +1742,7 @@
      "product": "STEERING",
      "hazard": "Volvo Trucks North America (Volvo Trucks) is recalling certain 2027 VNL (4), VNR (4), and VN vehicles. Due to a manufacturing error, the front steering knuckles may crack and break, which can result in a loss of vehicle steering control.",
      "consequence": "A loss of vehicle steering control increases the risk of a crash.",
-     "remedy": "Dealers will inspect and replace the front steering knuckles as necessary, free of charge. Owner notification letters are expected to be mailed January 18, 2027. Owners may contact Volvo Trucks' customer service at 800-528-6586. Volvo Trucks' number for this recall is RVXX2617. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning November 26, 2026."
+     "remedy": "Dealers will inspect and replace the front steering knuckles as necessary, free of charge. Owner notification letters were mailed December 21, 2026. Owners may contact Volvo Trucks' customer service at 800-528-6586. Volvo Trucks' number for this recall is RVXX2617. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning November 26, 2026."
     }
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V758000",
@@ -1988,7 +2024,7 @@
      "product": "POWER TRAIN",
      "hazard": "Volvo Trucks North America (Volvo Trucks) is recalling certain 2027 VNL (4), VNR (4), and VN vehicles. The driveline may be missing a snap ring in the slip yoke assembly, possibly causing the driveline to separate from the vehicle.",
      "consequence": "A driveline separation can cause a loss of drive power, increasing the risk of a crash. Detached components can become a road hazard for other vehicles, increasing the risk of a crash.",
-     "remedy": "Dealers will inspect and replace the driveline as necessary, free of charge. Owner notification letters are expected to be mailed January 11, 2027. Owners may contact Volvo Trucks' customer service at 800-528-6586. Volvo Trucks' number for this recall is RVXX2614. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning November 19, 2026."
+     "remedy": "Dealers will inspect and replace the driveline as necessary, free of charge. Owner notification letters were mailed December 11, 2026. Owners may contact Volvo Trucks' customer service at 800-528-6586. Volvo Trucks' number for this recall is RVXX2614. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning November 19, 2026."
     }
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V746000",
@@ -2017,7 +2053,7 @@
      "product": "ELECTRICAL SYSTEM",
      "hazard": "Acura (American Honda Motor Co.) is recalling certain 2024 Acura ZDX vehicles equipped with all-wheel drive. A software error may unexpectedly activate the anti-lock brake system (ABS) and release brake pressure.",
      "consequence": "A loss of brake pressure may reduce braking ability, extending the distance needed to stop and increasing the risk of a crash.",
-     "remedy": "The electronic brake control module software will be updated over-the-air (OTA) or by a dealer, free of charge. Owner notification letters are expected to be mailed December 14, 2026. Owners may contact Acura customer service at 1-800-382-2238. Acura's number for this recall is CQC. This recall expands previous NHTSA recall number 24V614."
+     "remedy": "The electronic brake control module software will be updated over-the-air (OTA) or by a dealer, free of charge. Owner notification letters were mailed December 21, 2026. Owners may contact Acura customer service at 1-800-382-2238. Acura's number for this recall is CQC. This recall expands previous NHTSA recall number 24V614."
     }
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V735000",
@@ -2474,7 +2510,7 @@
      "product": "STEERING",
      "hazard": "Honda (American Honda Motor Co.) is recalling certain 2021-2025 Acura TLX, 2022-2024 Acura MDX, and 2023-2025 Pilot vehicles. The software for the electric power steering (EPS) assist may cause the EPS system to enter a failsafe mode, resulting in a loss of power steering assist.",
      "consequence": "A loss of power steering assist can increase the risk of a crash or injury.",
-     "remedy": "Dealers will reprogram the EPS control unit, free of charge. Owner notification letters are expected to be mailed December 14, 2026. Owners may contact Honda's customer service at 1-866-784-1870. Honda's numbers for this recall are KQB and TQA. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning November 11, 2026."
+     "remedy": "Dealers will reprogram the EPS control unit, free of charge. Owner notification letters were mailed December 21, 2026. Owners may contact Honda's customer service at 1-866-784-1870. Honda's numbers for this recall are KQB and TQA. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning November 11, 2026."
     }
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V721000",
@@ -2904,7 +2940,7 @@
      "product": "SEATS",
      "hazard": "Toyota Motor Engineering & Manufacturing (Toyota) is recalling certain 2022-2026 Sienna Hybrid 7-passenger vehicles. The second-row seat backs may fail to remain secured in the event of a crash.",
      "consequence": "A seat back that is not secured may fail to properly protect an occupant during a crash, increasing the risk of injury.",
-     "remedy": "Dealers will update the supplemental restraint system (SRS) electronic control unit (ECU) software. For vehicles equipped with the \"Mobility as a Service\" (MaaS) package, dealers will replace the two second-row seat backs. Repairs will be performed free of charge. Owner notification letters are expected to be mailed December 7, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 26TB24 and 26TA24."
+     "remedy": "Dealers will update the supplemental restraint system (SRS) electronic control unit (ECU) software. For vehicles equipped with the \"Mobility as a Service\" (MaaS) package, dealers will replace the two second-row seat backs. Repairs will be performed free of charge. Owner notification letters were mailed December 18, 2026. Owners may contact Toyota's customer service at 1-800-331-4331. Toyota's numbers for this recall are 26TB24 and 26TA24."
     }
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V690000",
@@ -4214,7 +4250,7 @@
    ],
    "text": {
     "en": {
-     "product": "BACK OVER PREVENTION",
+     "product": "EQUIPMENT",
      "hazard": "Ford Motor Company (Ford) is recalling certain 2026 Ranger vehicles equipped with a 10.1-inch center stack screen. The screen may lose power and fail to display the rearview camera image. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 111, \"Rear Visibility.\"",
      "consequence": "A rearview camera image that does not display reduces the driver's view behind the vehicle, increasing the risk of a crash.",
      "remedy": "Dealers will inspect and replace the center display screen, free of charge. Interim letters notifying owners of the safety risk were mailed October 7, 2026. Additional letters will be sent when the remedy is available. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 26C42. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on September 25, 2026."
@@ -4222,7 +4258,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V605000",
    "units": 11405,
-   "component": "BACK OVER PREVENTION:DISPLAY FUNCTION; EQUIPMENT:ELECTRICAL:INFOTAINMENT"
+   "component": "EQUIPMENT:ELECTRICAL:INFOTAINMENT; BACK OVER PREVENTION:DISPLAY FUNCTION"
   },
   {
    "id": "26V600000",
@@ -6295,7 +6331,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V500000",
    "units": 43913,
-   "component": "STEERING: STEERING WHEEL/HANDLE BAR; STEERING:CRITICAL FASTENERS"
+   "component": "STEERING:CRITICAL FASTENERS; STEERING: STEERING WHEEL/HANDLE BAR"
   },
   {
    "id": "26V496000",
@@ -21408,7 +21444,7 @@
    ],
    "text": {
     "en": {
-     "product": "ELECTRONIC STABILITY CONTROL (ESC); SERVICE BRAKES, HYDRAULIC",
+     "product": "SERVICE BRAKES, HYDRAULIC",
      "hazard": "Ford Motor Company (Ford) is recalling certain 2025 Maverick and Escape vehicles. The cover for the electric brake booster's ECU may cause the printed circuit board to overheat and result in a loss of vehicle stability control systems (anti-lock braking, electronic stability control, and traction control) or a loss of brake power assist.",
      "consequence": "Loss of vehicle stability control or brake power assist can increase the risk of a crash.",
      "remedy": "Dealers will replace the electric brake booster, free of charge. Owner notification letters were mailed on November 28, 2025. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25SC6. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on November 17, 2025."
@@ -21416,7 +21452,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V787000",
    "units": 2,
-   "component": "ELECTRONIC STABILITY CONTROL (ESC); SERVICE BRAKES, HYDRAULIC:POWER ASSIST"
+   "component": "SERVICE BRAKES, HYDRAULIC:POWER ASSIST; ELECTRONIC STABILITY CONTROL (ESC)"
   },
   {
    "id": "25V785000",
@@ -30211,7 +30247,7 @@
    ],
    "text": {
     "en": {
-     "product": "FORWARD COLLISION AVOIDANCE",
+     "product": "BACK OVER PREVENTION",
      "hazard": "Chrysler (FCA US, LLC) is recalling certain 2024-2025 Dodge Charger vehicles. The amplifier may be missing software, which can prevent the amplifier from emitting exterior sound, including pedestrian warnings. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 141, \"Minimum Sound Requirements for Hybrid Electric Vehicles.\"",
      "consequence": "A vehicle that does not emit sound may fail to alert pedestrians of a moving vehicle, increasing the risk of a crash or injury.",
      "remedy": "Dealers will inspect and update the amplifier software, as necessary free of charge. Owner notification letters were mailed June 26, 2025. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 44C."
@@ -30219,7 +30255,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V389000",
    "units": 8390,
-   "component": "FORWARD COLLISION AVOIDANCE: WARNINGS:EXTERNAL/PEDESTRIAN ALERT; BACK OVER PREVENTION:WARNINGS:EXTERNAL/PEDESTRIAN ALERT"
+   "component": "BACK OVER PREVENTION:WARNINGS:EXTERNAL/PEDESTRIAN ALERT; FORWARD COLLISION AVOIDANCE: WARNINGS:EXTERNAL/PEDESTRIAN ALERT"
   },
   {
    "id": "25V388000",
@@ -35297,7 +35333,7 @@
    ],
    "text": {
     "en": {
-     "product": "POWER TRAIN",
+     "product": "ELECTRICAL SYSTEM",
      "hazard": "Ford Motor Company (Ford) is recalling certain 2021-2024 Bronco Sport and 2022-2023 Maverick vehicles previously repaired incorrectly under recall number 24V-267. The body and power train control modules may fail to detect a change in the 12-volt battery state of charge.",
      "consequence": "An undetected low battery charge can result in a loss of electrical accessories such as hazard lights, or cause a loss of drive power, increasing the risk of a crash.",
      "remedy": "Dealers will recalibrate the body control module and power train control module, free of charge. Owner notification letters were mailed April 23, 2025. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25S26."
@@ -35305,7 +35341,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V158000",
    "units": 48041,
-   "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:CONTROL MODULE (TCM/PCM/TECM); ELECTRICAL SYSTEM:BODY CONTROL MODULE/BCM"
+   "component": "ELECTRICAL SYSTEM:BODY CONTROL MODULE/BCM; POWER TRAIN:AUTOMATIC TRANSMISSION:CONTROL MODULE (TCM/PCM/TECM)"
   },
   {
    "id": "25V157000",
@@ -36245,7 +36281,7 @@
    ],
    "text": {
     "en": {
-     "product": "ELECTRICAL SYSTEM",
+     "product": "POWER TRAIN",
      "hazard": "Kia America, Inc. (Kia) is recalling certain 2025 EV9 vehicles. The rear gear drive unit (GDU) motor shaft may have been improperly welded and become damaged, causing a loss of drive power.",
      "consequence": "A loss of drive power increases the risk of a crash.",
      "remedy": "Dealers will replace the rear GDU, free of charge. Owner notification letters were mailed March 7, 2025. Owners may contact Kia customer service at 800-333-4542. Kia's number for this recall is SC337."
@@ -36253,7 +36289,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V115000",
    "units": 342,
-   "component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM; POWER TRAIN:DRIVELINE:DRIVESHAFT"
+   "component": "POWER TRAIN:DRIVELINE:DRIVESHAFT; ELECTRICAL SYSTEM:PROPULSION SYSTEM"
   },
   {
    "id": "25V109000",
@@ -36725,7 +36761,7 @@
    ],
    "text": {
     "en": {
-     "product": "EXTERIOR LIGHTING",
+     "product": "ELECTRICAL SYSTEM",
      "hazard": "Ford Motor Company (Ford) is recalling certain 2022-2024 Maverick vehicles previously repaired incorrectly under recall number 24V-293. The body control module (BCM) may inadvertently deactivate one or both rear tail lights.",
      "consequence": "Rear tail lights that fail to illuminate can reduce the vehicle's visibility to other drivers, increasing the risk of a crash.",
      "remedy": "Dealers will update the body control module software, free of charge. Owner notification letters were mailed March 28, 2025. Owners may contact Ford customer service at 866-436-7332. Ford's number for this recall is 25S07."
@@ -36733,7 +36769,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V095000",
    "units": 2711,
-   "component": "EXTERIOR LIGHTING:TAIL LIGHTS; ELECTRICAL SYSTEM:BODY CONTROL MODULE:SOFTWARE"
+   "component": "ELECTRICAL SYSTEM:BODY CONTROL MODULE:SOFTWARE; EXTERIOR LIGHTING:TAIL LIGHTS"
   },
   {
    "id": "25V094000",
@@ -38157,7 +38193,7 @@
    ],
    "text": {
     "en": {
-     "product": "ELECTRICAL SYSTEM",
+     "product": "SEATS; ELECTRICAL SYSTEM",
      "hazard": "Kia America, Inc. (Kia) is recalling certain 2023-2025 Niro EV, Plug-in Hybrid (PHEV), and Hybrid vehicles. The floor wiring assembly beneath the front passenger seat may become damaged, which can prevent the front air bags and seat belts from deploying properly or cause an unintended side curtain air bag deployment.",
      "consequence": "Air bags and seat belts that deploy improperly or an air bag deploying unintentionally can increase the risk of injury in a crash.",
      "remedy": "Dealers will inspect, replace and reroute the floor wiring assembly, as necessary, free of charge. In addition, dealers will install wiring covers. Owner notification letters were mailed February 27, 2025. Owners may contact Kia customer service at 1-800-333-4542. Kia's number for this recall is SC332."
@@ -38165,7 +38201,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V024000",
    "units": 80255,
-   "component": "ELECTRICAL SYSTEM:WIRING; SEATS"
+   "component": "SEATS; ELECTRICAL SYSTEM:WIRING"
   },
   {
    "id": "25V023000",
@@ -38659,7 +38695,7 @@
    ],
    "text": {
     "en": {
-     "product": "BACK OVER PREVENTION",
+     "product": "ELECTRICAL SYSTEM; BACK OVER PREVENTION",
      "hazard": "Tesla, Inc. (Tesla) is recalling certain 2024-2025 Model 3, Model S, 2023-2025 Model X, and Model Y vehicles. The computer circuit board may short, resulting in the loss of the rearview camera image. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \"Rear Visibility.\"",
      "consequence": "A rearview camera that does not display an image reduces the driver's rear view, increasing the risk of a crash.",
      "remedy": "Tesla released an over-the-air (OTA) software update, free of charge. Tesla will also identify any vehicles that experienced a circuit board failure, or stress that may lead to a circuit board failure, and replace the affected computers, free of charge. Owner notification letters were mailed March 7, 2025. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-25-00-001."
@@ -38667,7 +38703,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V002000",
    "units": 239382,
-   "component": "BACK OVER PREVENTION:SOFTWARE; ELECTRICAL SYSTEM"
+   "component": "ELECTRICAL SYSTEM; BACK OVER PREVENTION:SOFTWARE"
   },
   {
    "id": "25V001000",
@@ -38711,80 +38747,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V001000",
    "units": 1452,
-   "component": "BACK OVER PREVENTION:SOFTWARE; BACK OVER PREVENTION:DISPLAY FUNCTION"
-  },
-  {
-   "id": "24V969000",
-   "source": "us",
-   "date": "2024-12-23",
-   "makes": [
-    "nissan"
-   ],
-   "brand": "Nissan North America, Inc.",
-   "models": [
-    {
-     "make": "nissan",
-     "name": "KICKS",
-     "years": [
-      2025
-     ]
-    }
-   ],
-   "text": {
-    "en": {
-     "product": "ELECTRICAL SYSTEM",
-     "hazard": "Nissan North America, Inc. (Nissan) is recalling certain 2025 Kicks vehicles. The \"Shift-to-Park\" warning may not activate as intended when the vehicle is shut off and still in a gear other than \"Park.\" As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 114, \"Theft Protection and Rollaway Prevention.\"",
-     "consequence": "When the vehicle is not in \"Park\" and the ignition is shut off, the vehicle could move unexpectedly, increasing the risk of a vehicle rollaway and crash.",
-     "remedy": "Dealers will reconfigure the body control module (BCM) to activate the \"Shift-to-Park\" warning, free of charge. Some owner notification letters were mailed January 29, 2025. The remaining owner notification letters will be mailed at a future date, anticipated, May 7, 2025. Owners may contact Nissan customer service at 1-800-867-7669. Nissan's number for this recall is PMA42."
-    }
-   },
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=24V969000",
-   "units": 89,
-   "component": "ELECTRICAL SYSTEM:BODY CONTROL MODULE/BCM"
-  },
-  {
-   "id": "24V967000",
-   "source": "us",
-   "date": "2024-12-23",
-   "makes": [
-    "tesla"
-   ],
-   "brand": "Tesla, Inc.",
-   "models": [
-    {
-     "make": "tesla",
-     "name": "MODEL S",
-     "years": [
-      2021,
-      2022,
-      2023,
-      2024,
-      2025
-     ]
-    },
-    {
-     "make": "tesla",
-     "name": "MODEL X",
-     "years": [
-      2021,
-      2022,
-      2023,
-      2024,
-      2025
-     ]
-    }
-   ],
-   "text": {
-    "en": {
-     "product": "AIR BAGS",
-     "hazard": "Tesla, Inc. (Tesla) is recalling certain 2021-2025 Model S and Model X vehicles. The driver's air bag could tear during deployment. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 208, \"Occupant Crash Protection\" and 212, \"Windshield Mounting.\"",
-     "consequence": "A torn air bag may not adequately protect an occupant in a crash, increasing the risk of injury.",
-     "remedy": "Tesla service will replace the air bag assembly, free of charge. Owner notification letters were mailed February 21, 2025. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-24-20-001."
-    }
-   },
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=24V967000",
-   "units": 487,
-   "component": "AIR BAGS:FRONTAL:DRIVER SIDE:CUSHION"
+   "component": "BACK OVER PREVENTION:DISPLAY FUNCTION; BACK OVER PREVENTION:SOFTWARE"
   }
  ]
 }
