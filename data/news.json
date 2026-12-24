@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T02:37:36.442Z",
+ "generatedAt": "2026-12-24T10:19:44.661Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -24,7 +24,7 @@
   {
    "id": "autokult",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "id": "onet-moto",
@@ -89,6 +89,396 @@
   }
  ],
  "items": [
+  {
+   "id": "0bd1f5621fb7",
+   "title": "This $500,000 Cummins-Powered Dodge Power Wagon Restomod Makes Luxury SUVs Look Soft",
+   "url": "https://www.carscoops.com/2350159/desert-power-wagons-cummins-snow-camo-suv/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-24T10:05:00.000Z",
+   "makes": [
+    "dodge"
+   ],
+   "topics": [],
+   "lead": "Desert Power Wagons wrapped its latest build in snow camo and WWII-era style, then packed it with serious hardware and luxury most SUVs can't match."
+  },
+  {
+   "id": "8c16d958b68a",
+   "title": "Max Verstappen and Gianpiero Lambiase revisit Red Bull’s decisive 2021 Abu Dhabi finale",
+   "url": "https://www.motorsport.com/f1/news/lambiase-had-given-up-all-hope-in-abu-dhabi-2021/10883603/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-24T10:00:01.000Z",
+   "makes": [],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "b3b505b5dabd",
+   "title": "Court Dismisses JLR Lawsuit Against BYD In Legal Battle Over Ti 7 SUV",
+   "url": "https://www.motor1.com/news/819998/jaguar-land-rover-byd-ti7/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-24T09:52:37.000Z",
+   "makes": [
+    "byd",
+    "jaguar",
+    "land-rover"
+   ],
+   "topics": []
+  },
+  {
+   "id": "76e190d60866",
+   "title": "Orlen obniżył ceny paliw. Policzyłem, komu opłaca się większy rabat",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-orlen-wprowadzil-rabaty-na-paliwo-uwaga-na-33-litry-i-kaucje,nId,23592563",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-24T09:51:40.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "b06ad57ca6d5",
+   "title": "Koenigsegg bał się tej zmiany. W końcu mamy koniec świata",
+   "url": "https://autoblog.spidersweb.pl/koenigsegg-bal-sie-tej-zmiany-w-koncu-mamy-koniec-swiata",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-24T09:40:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "1a5421ab954c",
+   "title": "Aston Martin's New $1.3 Million Supercar Just Ran A 9-Second Quarter-Mile",
+   "url": "https://www.motor1.com/news/819995/aston-martin-valhalla-drag-record/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-24T09:13:30.000Z",
+   "makes": [
+    "aston-martin"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "0717141ec5ab",
+   "title": "Świąteczne promocje od operatorów sieci ładowania. Gdzie „zatankujemy” taniej?",
+   "url": "https://elektromobilni.pl/swiateczne-promocje-od-operatorow-sieci-ladowania-gdzie-zatankujemy-taniej/",
+   "source": "elektromobilni",
+   "lang": "pl",
+   "published": "2026-12-24T09:00:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "b8884489771a",
+   "title": "Najnowsze badania pokazują, czy Polacy są zadowoleni z chińskich aut. Dominuje jedna odpowiedź",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/czy-polacy-sa-zadowoleni-ze-swoich-chinskich-aut-dominuje-jedna-odpowiedz/8eh5f4h",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-24T08:53:32.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "014f1b3caa37",
+   "title": "Nissan Reportedly Ditches Plans For An All-Electric GT-R",
+   "url": "https://www.motor1.com/news/819991/nissan-gtr-r36-electric-hybrid/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-24T08:40:15.000Z",
+   "makes": [
+    "nissan"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "bc15e51957b9",
+   "title": "What Formula 1 teams are still allowed to do between Christmas and New Year",
+   "url": "https://www.motorsport.com/f1/news/what-formula-1-teams-are-still-allowed-to-do-between-christmas-and-new-year/10884716/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-24T08:39:51.000Z",
+   "makes": [],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "0e17d78965b8",
+   "title": "Świąteczne zakazy ruchu dla ciężarówek bez zmian. W Wigilię nie obowiązują",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/swiateczne-zakazy-ruchu-dla-ciezarowek-co-z-wigilia/ynmrc7r",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-24T08:30:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "5cc0749cf0ce",
+   "title": "Chiński SUV niemal rozerwany na pół. Marka wchodzi do Polski",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-chinski-suv-z-peknietym-nadwoziem-czy-ten-model-trafi-do-pol,nId,23592366",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-24T08:12:47.000Z",
+   "makes": [
+    "chery"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "c26fdd433487",
+   "title": "Feds May Let Cars Hit Pedestrians During Emergency Braking Tests",
+   "url": "https://www.motor1.com/news/819986/nhtsa-pedestrian-aeb-contact-rules/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-24T08:09:03.000Z",
+   "makes": [],
+   "topics": [
+    "test"
+   ]
+  },
+  {
+   "id": "3641feaa615b",
+   "title": "Clint Eastwood wsławił jednego z najlepszych Fordów. Oto tajemnica sławy Gran Torino",
+   "url": "https://autoblog.spidersweb.pl/clint-eastwood-wslawil-jednego-z-najlepszych-fordow-oto-tajemnica-slawy-gran-torino",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-24T07:59:00.000Z",
+   "makes": [
+    "ford"
+   ],
+   "topics": []
+  },
+  {
+   "id": "46014347ff89",
+   "title": "Full 2027 Bathurst 12 Hour entry list",
+   "url": "https://www.motorsport.com/intercontinental-gt-challenge/news/full-2027-bathurst-12-hour-entry-list-10884708/10884708/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-24T07:55:25.000Z",
+   "makes": [],
+   "topics": [
+    "launch"
+   ]
+  },
+  {
+   "id": "e6d347bd73f5",
+   "title": "Quiz o autach z PRL. Wskaż, co jest \"naj\". Wynik 6/10? Będzie z tym trudno",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/quiz-o-autach-z-prl-wskaz-co-jest-naj-wynik-610-oj-jest-trudno/31h7mgd",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-24T07:55:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "eba0cb524b6c",
+   "title": "Amerykanie mogą jeździć Dusterami 2.0 z manualem. To jest życie",
+   "url": "https://autoblog.spidersweb.pl/dacia-duster-2-0-manual-usa-na-sprzedaz",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-24T07:22:00.000Z",
+   "makes": [
+    "dacia"
+   ],
+   "topics": []
+  },
+  {
+   "id": "e58acbc86933",
+   "title": "Nissan Reportedly Turns To Toyota For Help With Its Hybrid Future",
+   "url": "https://www.motor1.com/news/819980/toyota-nissan-hybrid-talks/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-24T07:20:00.000Z",
+   "makes": [
+    "nissan",
+    "toyota"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "514ed9d8b085",
+   "title": "Kradli auta w Niemczech, sprzedawali w Polsce. Kupujący nic nie wiedzieli",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-kradli-auta-w-niemczech-sprzedawali-w-polsce-kupujacy-nic-ni,nId,23591906",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-24T07:17:25.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "f88ad83c9384",
+   "title": "Nissan Still Hasn't Built A New Silvia, So Its Students Welded One Out Of A 370Z And An Ariya",
+   "url": "https://www.carscoops.com/2356113/nissan-students-build-silvia-from-370z-ariya/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-24T07:12:11.000Z",
+   "makes": [
+    "nissan"
+   ],
+   "topics": [],
+   "lead": "With no new Silvia in sight, Nissan's own students spent six months on their take. It wears a color with GT-R roots and has two sedans for company."
+  },
+  {
+   "id": "0b366e9fd190",
+   "title": "Wino bezalkoholowe kontra alkomat. Oto co wskazało urządzenie",
+   "url": "https://autokult.pl/wino-bezalkoholowe-kontra-alkomat-oto-co-wskazalo-urzadzenie,7364651553307104a",
+   "source": "autokult",
+   "lang": "pl",
+   "published": "2026-12-24T07:12:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "8b28e9e2c145",
+   "title": "Ta Honda przydałaby się w polskiej gamie tej marki. Dla części z nas to idealna opcja",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/honda-odyssey-jaka-szkoda-ze-nie-jest-oficjalnie-dostepna-w-polsce/cw4xk4w",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-24T07:01:00.000Z",
+   "makes": [
+    "honda"
+   ],
+   "topics": []
+  },
+  {
+   "id": "8a445579dbbb",
+   "title": "Nowa ekspresówka tuż przed świętami. Kierowcy mogą korzystać",
+   "url": "https://moto.wp.pl/nowa-ekspresowka-tuz-przed-swietami-kierowcy-moga-korzystac-7364718717401504a",
+   "source": "wp-moto",
+   "lang": "pl",
+   "published": "2026-12-24T07:00:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "5707a8498de9",
+   "title": "Nowe znaki już w 51 miejscach. Dlaczego drogowcy montują je parami?",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-nowe-znaki-juz-w-51-miejscach-dlaczego-drogowcy-montuja-je-p,nId,23592316",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-24T06:41:59.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "531572e385aa",
+   "title": "Trzeci pas ruchu na A4. Ruszają przygotowania do rozbudowy",
+   "url": "https://motoryzacja.interia.pl/polskie-drogi/news-trzeci-pas-ruchu-na-a4-ruszaja-przygotowania-do-rozbudowy,nId,23592412",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-24T06:37:35.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "7fcf5613a5d7",
+   "title": "Audi Gets Green Light To Test Level 4 Self-Driving Cars On The Autobahn",
+   "url": "https://www.motor1.com/news/819979/audi-level-4-autobahn-testing/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-24T06:35:00.000Z",
+   "makes": [
+    "audi"
+   ],
+   "topics": [
+    "test"
+   ]
+  },
+  {
+   "id": "8f3467ea5236",
+   "title": "Co z awaryjnością hybryd po długim dystansie? Rozebraliśmy siedem hybryd po 100 tys. km",
+   "url": "https://www.auto-swiat.pl/uzywane/uzywane-hybrydy-nasze-wyniki-testow-niezawodnosci-7-modeli-po-100-tys-km/wn1hwtn",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-24T06:17:00.000Z",
+   "makes": [],
+   "topics": [
+    "test",
+    "ev"
+   ]
+  },
+  {
+   "id": "e6e0e21795a3",
+   "title": "Obciążenie dachu w autach. Nie chodzi tylko o masę ładunku",
+   "url": "https://motoryzacja.interia.pl/porady/news-obciazenie-dachu-w-autach-nie-chodzi-tylko-o-mase-ladunku,nId,23592013",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-24T06:15:02.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "1ee0d9356709",
+   "title": "Dlaczego autobusy w PRL były czerwono-kremowe? Nie był to przypadek. I nie wszystkie takie były",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/dlaczego-autobusy-w-prl-byly-bialo-czerwone-to-nie-przypadek/pm6k4yc",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-24T05:46:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "1ea7862c4f37",
+   "title": "Który SUV Volvo jest najlepszy? Porównuję XC60 i XC90. Na jednego mechanicy każą uważać",
+   "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/ktory-suv-volvo-jest-najlepszy-porownuje-xc60-i-xc90-ceny-awarie-i-usterki/frqrzew",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-24T05:16:00.000Z",
+   "makes": [
+    "volvo"
+   ],
+   "topics": [
+    "launch"
+   ]
+  },
+  {
+   "id": "5828ee106a40",
+   "title": "Honda's HRC Civic Type R Is Headed For Production, And It Debuts In January",
+   "url": "https://www.carscoops.com/2356091/honda-civic-type-r-hrc-production/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-24T05:08:45.000Z",
+   "makes": [
+    "honda"
+   ],
+   "topics": [
+    "launch"
+   ],
+   "lead": "Honda's racing arm has spent the past year sharpening an already serious hot hatch. The new version will share the stage with two other Type Rs.",
+   "launchDate": "2027-01"
+  },
+  {
+   "id": "7c7c384efa4f",
+   "title": "Przejazd na czerwonym, by puścić na karetkę. Można?",
+   "url": "https://www.auto-swiat.pl/porady/prawo/czy-mozna-przejechac-na-czerwonym-swietle-zeby-przepuscic-karetke/tn5zk0d",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-24T04:51:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "85cc59ef7449",
+   "title": "Ważna aktualizacja Android Auto. Kierowcy zyskają nowe funkcje",
+   "url": "https://motoryzacja.interia.pl/porady/news-wazna-aktualizacja-android-auto-kierowcy-zyskaja-nowe-funkcj,nId,23592002",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-24T04:25:00.000Z",
+   "makes": [],
+   "topics": []
+  },
   {
    "id": "6449760df2b7",
    "title": "OSLO martwi się robotaxi. „Mogą obniżyć ceny, odciągnąć ludzi od publicznego transportu i zwiększyć korki”",
@@ -512,18 +902,6 @@
     "volvo"
    ],
    "topics": []
-  },
-  {
-   "id": "1b9c9a7adab9",
-   "title": "Full 2027 Bathurst 12 Hour entry list",
-   "url": "https://www.motorsport.com/intercontinental-gt-challenge/news/full-2027-bathurst-12-hour-entry-list/10884546/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-23T17:48:24.000Z",
-   "makes": [],
-   "topics": [
-    "launch"
-   ]
   },
   {
    "id": "5f2c4a546306",
@@ -2058,16 +2436,6 @@
     "ev"
    ],
    "lead": "BMW is pulling the plug on another electric car, but with more range, faster charging, and an overhauled interior, you might like what’s coming next even more."
-  },
-  {
-   "id": "0e17d78965b8",
-   "title": "Świąteczne zakazy ruchu dla ciężarówek bez zmian. W Wigilię nie obowiązują",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/swiateczne-zakazy-ruchu-dla-ciezarowek-co-z-wigilia/ynmrc7r",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-22T19:02:00.000Z",
-   "makes": [],
-   "topics": []
   },
   {
    "id": "a48c4b3a3a3c",
@@ -10885,393 +11253,6 @@
     "mercedes-benz"
    ],
    "topics": []
-  },
-  {
-   "id": "951e7ee58d64",
-   "title": "Otmar Szafnauer flags two major roadblocks to Christian Horner taking over at Ferrari",
-   "url": "https://www.motorsport.com/f1/news/otmar-szafnauer-flags-two-major-roadblocks-to-christian-horner-taking-over-at-ferrari/10883107/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-17T13:00:03.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "c057bf6820c0",
-   "title": "Candela raises another €25 million to scale its flying electric ferries around the world",
-   "url": "https://electrek.co/2026/12/17/candela-raises-another-e25-million-to-scale-its-flying-electric-ferries-around-the-world/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-17T13:00:00.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Swedish electric boat maker Candela has raised another €25 million as it prepares to significantly ramp up production of its P-12 electric hydrofoil ferry, adding fresh capital at a time when the…"
-  },
-  {
-   "id": "16149b64d835",
-   "title": "Ferrari track engineering chief reportedly set to leave after Fred Vasseur exit",
-   "url": "https://www.motorsport.com/f1/news/ferrari-track-engineering-chief-reportedly-set-to-leave-after-fred-vasseur-exit/10883475/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-17T12:58:12.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": []
-  },
-  {
-   "id": "da97819e4474",
-   "title": "Toyota wraca do pomysłu sprzed 50 lat. Testuje silnik za plecami kierowcy",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-toyota-wraca-do-pomyslu-sprzed-50-lat-testuje-silnik-za-plec,nId,23589603",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-17T12:51:23.000Z",
-   "makes": [
-    "toyota"
-   ],
-   "topics": [
-    "test",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "f6e1324afb91",
-   "title": "Co dalej z programem CPN? Minister zapowiada decyzję przed świętami",
-   "url": "https://autokult.pl/co-dalej-z-programem-cpn-minister-zapowiada-decyzje-przed-swietami,7362607273269504a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-17T12:49:32.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "047b51428fde",
-   "title": "Fatalne wyniki sprzedaży nowych aut w Chinach. Znam kluczowe powody",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/sprzedaz-nowych-aut-w-chinach-spadla-o-22-proc-w-okresie-i-xi-2026-r-oto-powody/7yrcgr2",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-17T12:40:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "a0f5e2c46177",
-   "title": "Gianpiero Lambiase had \"given up all hope\" before Max Verstappen's Abu Dhabi 2021 title",
-   "url": "https://www.motorsport.com/f1/news/gianpiero-lambiase-had-given-up-all-hope-before-max-verstappens-abu-dhabi-2021-title/10883470/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-17T12:33:22.000Z",
-   "makes": [],
-   "topics": [
-    "launch"
-   ]
-  },
-  {
-   "id": "fa3f6732ace3",
-   "title": "Hakerzy zaatakowali Orlen. Problemy z płatnościami na stacjach",
-   "url": "https://autokult.pl/hakerzy-zaatakowali-orlen-problemy-z-platnosciami-na-stacjach,7362603357862112a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-17T12:31:59.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "222da08aef13",
-   "title": "Porsche Turns The 911 GT3 Cup Into A Rally Car With 75 Modifications",
-   "url": "https://www.motor1.com/news/819194/porsche-911-gt3-cup-rally/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-17T12:30:00.000Z",
-   "makes": [
-    "porsche"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "ed8ecf393cdb",
-   "title": "Mercedes-AMG pokazał nowe GLC 53 i C 53. 200 KM więcej, setka w 3,3 s",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/premiery/news-mercedes-amg-pokazal-nowe-glc-53-i-c-53-200-km-wiecej-setka,nId,23589560",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-17T12:06:59.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "e3c098c405b5",
-   "title": "Wraca promocja na paliwa na stacjach BP. Znamy szczegóły",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/wraca-promocja-na-paliwa-na-stacjach-bp-tyle-zaoszczedzisz/b2jwt5g",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-17T12:04:35.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "2685ecf43a85",
-   "title": "Milence staje u bram Polski. 170 zł zamiast 300 zł za 100 km na trasie przez Świecko",
-   "url": "https://elektromobilni.pl/milence-staje-u-bram-polski-170-zl-za-100-km/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-17T12:00:00.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "801801f9ffcb",
-   "title": "Mazda Reopens Takata Recall For 142,024 Cars With Risky Replacement Airbags",
-   "url": "https://www.motor1.com/news/819184/mazda-takata-recall-previously-repaired/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-17T12:00:00.000Z",
-   "makes": [
-    "mazda"
-   ],
-   "topics": [
-    "recall"
-   ]
-  },
-  {
-   "id": "07608d19f622",
-   "title": "Will Audi’s 2027 F1 season actually be a write-off?",
-   "url": "https://www.motorsport.com/f1/news/will-audis-2027-f1-season-actually-be-a-write-off/10883255/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-17T11:47:44.000Z",
-   "makes": [
-    "audi",
-    "ford"
-   ],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "dffad76c3cbc",
-   "title": "'Days of Thunder' name may not be used for Tom Cruise's NASCAR movie sequel",
-   "url": "https://www.motorsport.com/nascar-cup/news/days-of-thunder-name-may-not-be-used-for-tom-cruises-nascar-movie-sequel/10883358/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-17T11:40:03.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "fa3900de452a",
-   "title": "Haas announces Kokoro Sato as F1 Academy’s first Japanese driver",
-   "url": "https://www.motorsport.com/f1-academy/news/haas-announces-kokoro-sato-as-f1-academys-first-japanese-driver/10883459/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-17T11:40:00.000Z",
-   "makes": [
-    "toyota"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "cfcee263398a",
-   "title": "Dziś mieli zamknąć zjazd z A4 w Krakowie. Nagła zmiana planów GDDKiA",
-   "url": "https://motoryzacja.interia.pl/polskie-drogi/news-dzis-mieli-zamknac-zjazd-z-a4-w-krakowie-nagla-zmiana-planow,nId,23589536",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-17T11:39:26.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "58dd85964dc7",
-   "title": "Oto nowy szybki SUV BMW. 612 KM to zdecydowanie za mało",
-   "url": "https://autoblog.spidersweb.pl/bmw-x4-m-ix4-2027-prototyp-zdjecia",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-17T11:30:00.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": []
-  },
-  {
-   "id": "75da54157ce3",
-   "title": "Nowy Maxus T60 wjeżdża do Polski. Diesel pod maską i niemiecki automat",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/premiery/news-nowy-maxus-t60-wjezdza-do-polski-diesel-pod-maska-i-niemieck,nId,23589483",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-17T11:25:04.000Z",
-   "makes": [],
-   "topics": [
-    "launch"
-   ]
-  },
-  {
-   "id": "c2bc8214732f",
-   "title": "Volvo Could Hand Over Two Factories To Chinese Owner Geely",
-   "url": "https://www.motor1.com/news/819175/volvo-geely-ghent-chengdu-plants/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-17T11:15:00.000Z",
-   "makes": [
-    "volvo"
-   ],
-   "topics": []
-  },
-  {
-   "id": "d64ae7973f6b",
-   "title": "Audi przechodzi do ofensywy. Powstanie nowa fabryka i 4500 miejsc pracy",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-audi-przechodzi-do-ofensywy-powstanie-nowa-fabryka-i-4500-mi,nId,23589168",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-17T11:08:51.000Z",
-   "makes": [
-    "audi",
-    "volkswagen"
-   ],
-   "topics": []
-  },
-  {
-   "id": "8dfe11845baf",
-   "title": "This Compact All-In-One Powertrain Can Turn An EV Into A Hybrid Cheaply And Quickly",
-   "url": "https://insideevs.com/news/819176/all-in-one-powertrain-turns-evs-to-hybrid-horse-f20/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-17T11:06:13.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "b7dbc5bc51f2",
-   "title": "Elektryki tanieją w oczach. Za sam rabat można kupić drugi samochód",
-   "url": "https://autokult.pl/elektryki-tanieja-w-oczach-za-sam-rabat-mozna-kupic-drugi-samochod,7362569015924992a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-17T11:05:50.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "7fa8ea624ccc",
-   "title": "Inside Ferrari's intriguing Christmas lunch as F1 team boss search ramps up",
-   "url": "https://www.motorsport.com/f1/news/inside-ferraris-intriguing-christmas-lunch-as-its-f1-team-boss-search-ramps-up/10883423/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-17T11:05:28.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "4fba0322cc4d",
-   "title": "John Elkann delivers ‘punchy’ warning in Fred Vasseur exit announcement to senior staff",
-   "url": "https://www.motorsport.com/f1/news/john-elkann-delivers-punchy-warning-as-fred-vasseur-resigns-in-front-of-40-senior-staff/10883052/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-17T11:02:26.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": []
-  },
-  {
-   "id": "5da0c02de5e4",
-   "title": "Jeden zakręt, kilka sekund i dziesiątki decyzji. Tak naprawdę wygląda szybka jazda",
-   "url": "https://www.auto-swiat.pl/porsche-experience-jak-wyglada-nauka-sportowej-jazdy-na-torze/q0vxw54",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-17T11:00:00.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "46cf4827543f",
-   "title": "Te auta nie przetrwały testów długodystansowych. W dwóch trzeba było wymienić silniki",
-   "url": "https://www.auto-swiat.pl/uzywane/testy-dlugodystansowe/najgorsze-samochody-w-testach-100-000-km-w-dwoch-trzeba-bylo-wymienic-silniki/dt4g2r3",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-17T10:59:00.000Z",
-   "makes": [],
-   "topics": [
-    "test"
-   ]
-  },
-  {
-   "id": "1e799e25cde1",
-   "title": "Audi z nową fabryką. Chce nadążyć za stawką",
-   "url": "https://autoblog.spidersweb.pl/volkswagen-audi-fabryka-usa-zgoda",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-17T10:51:00.000Z",
-   "makes": [
-    "audi"
-   ],
-   "topics": []
-  },
-  {
-   "id": "4c311370641f",
-   "title": "Craig Slater: Ferrari ‘would be silly not to evaluate’ Christian Horner",
-   "url": "https://www.motorsport.com/f1/news/craig-slater-ferrari-would-be-silly-not-to-evaluate-christian-horner/10882972/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-17T10:35:19.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "04a2382698c8",
-   "title": "Nowe ceny paliw od 17 grudnia. Na stacjach znów jest taniej",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-nowe-ceny-paliw-od-17-grudnia-na-stacjach-znow-jest-taniej,nId,23588798",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-17T10:32:39.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "964616495705",
-   "title": "BYD Denza Z Crushes Porsche's Nürburgring EV Record",
-   "url": "https://www.motor1.com/news/819172/denza-z-racing-nurburgring-record/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-17T10:30:00.000Z",
-   "makes": [
-    "byd",
-    "porsche"
-   ],
-   "topics": [
-    "test",
-    "ev"
-   ]
   }
  ]
 }
