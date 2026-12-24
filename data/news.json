@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T21:57:39.674Z",
+ "generatedAt": "2026-12-24T02:37:36.442Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -70,7 +70,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 145
+   "count": 147
   },
   {
    "id": "motor1",
@@ -89,6 +89,117 @@
   }
  ],
  "items": [
+  {
+   "id": "6449760df2b7",
+   "title": "OSLO martwi się robotaxi. „Mogą obniżyć ceny, odciągnąć ludzi od publicznego transportu i zwiększyć korki”",
+   "url": "https://elektrowoz.pl/transport/oslo-martwi-sie-robotaxi-moga-obnizyc-ceny-odciagnac-ludzi-od-publicznego-transportu-i-zwiekszyc-korki/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2026-12-24T00:53:01.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Stolica Norwegii przymierza się do uregulowania segmentu autonomicznych taksówek. Miasto obawia się, że ich obecność spowoduje obniżenie cen za usługi transportu..."
+  },
+  {
+   "id": "8e5ae230c5b1",
+   "title": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
+   "url": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-24T00:48:52.000Z",
+   "makes": [],
+   "topics": [
+    "test",
+    "ev"
+   ],
+   "lead": "Somewhere, a guy in Pit Vipers is recording a Facebook video from the front seat of his pickup claiming that Chinese EVs are inherently unsafe. Unfortunately for him, of the nineteen Chinese models…"
+  },
+  {
+   "id": "9523a29724d6",
+   "title": "Fernando Alonso pokes fun at Lando Norris losing No. 1 in F1 Secret Santa",
+   "url": "https://www.motorsport.com/f1/news/fernando-alonso-pokes-fun-at-lando-norris-losing-no-1-in-f1-secret-santa/10884690/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-23T23:53:00.000Z",
+   "makes": [],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "5008320c3b00",
+   "title": "You Can't Charge The Tesla Cybercab At Home. Here's The Workaround",
+   "url": "https://insideevs.com/news/819973/tesla-cybercab-delivery-charging-supercharging/",
+   "source": "insideevs",
+   "lang": "en",
+   "published": "2026-12-23T23:04:06.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": []
+  },
+  {
+   "id": "a948d302f88c",
+   "title": "This German Firm Wants To Turn The Revuelto Into A Legitimate Hypercar",
+   "url": "https://www.carscoops.com/2349120/grail-automotive-galahad-hypercar/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-23T23:00:00.000Z",
+   "makes": [
+    "lamborghini"
+   ],
+   "topics": [],
+   "lead": "Grail Automotive, best known for its exhaust systems, is teasing a supercar that would make the Lamborghini Revuelto it's based on seem slow in comparison."
+  },
+  {
+   "id": "42bf43e3baf8",
+   "title": "Sweden has a clever way to get more solar power when the sun is low",
+   "url": "https://electrek.co/2026/12/23/sweden-has-a-clever-way-to-get-more-solar-power-when-the-sun-is-low/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-23T22:52:34.000Z",
+   "makes": [],
+   "topics": [
+    "test"
+   ],
+   "lead": "Sweden is about to put a solar tracking system to the test that’s designed to make the most of the sun when it’s low in the sky – and let the wind do the work when it gets blustery."
+  },
+  {
+   "id": "56c03a999509",
+   "title": "America’s most affordable new EV is finally rolling off the assembly line [video]",
+   "url": "https://electrek.co/2026/12/23/americas-most-affordable-new-ev-is-finally-rolling-off-the-assembly-line-video/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-23T22:06:41.000Z",
+   "makes": [],
+   "topics": [
+    "launch",
+    "ev"
+   ],
+   "lead": "After years of teasers, prototypes, grand openings, and promises of a back-to-basics pickup that won’t cost a fortune, Slate Auto’s electric trucks are finally rolling off the company’s new Indiana…"
+  },
+  {
+   "id": "c39f330ee8f0",
+   "title": "The US Air Force is using solar panels that can outsmart shade",
+   "url": "https://electrek.co/2026/12/23/us-air-force-is-using-solar-panels-that-can-outsmart-shade/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-23T21:59:46.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "The US Air Force is now generating electricity with solar panels that can draw more power from sunlight, even when they’re partially shaded or dirty."
+  },
+  {
+   "id": "14c973422b08",
+   "title": "Even A Batmobile Has Serious Competition At This Auction",
+   "url": "https://www.carscoops.com/2355942/batmobile-tucson-auto-museum-auction/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-23T21:55:42.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "The chance to own a genuine Batmobile may be too much to resist. However, a rare post-war three-wheeler and an Italian-American mashup make it a tough choice."
+  },
   {
    "id": "18556c810504",
    "title": "The 8 cheapest EVs to lease right now, starting under $400/month",
@@ -446,7 +557,7 @@
   },
   {
    "id": "8d44ab62b379",
-   "title": "Tesla Just Delivered Its First Self-Driving Cybercab To A Customer",
+   "title": "Tesla Just Sold Someone A Car With No Steering Wheel",
    "url": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/",
    "source": "insideevs",
    "lang": "en",
@@ -11161,115 +11272,6 @@
     "test",
     "ev"
    ]
-  },
-  {
-   "id": "afb5e7351684",
-   "title": "Był drogowym szeryfem dla sławy i pieniędzy. W końcu sam stracił prawo jazdy",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/donosil-na-tysiace-kierowcow-lamiacych-przepisy-sad-mu-nie-darowal/ed2lm93",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-17T10:24:14.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "5f983549c60e",
-   "title": "Zakazali chińskich aut na 15 lat. Senat nie miał żadnej litości",
-   "url": "https://autoblog.spidersweb.pl/chinskie-samochody-zakaz-15-lat",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-17T10:16:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "3bbd53373a8e",
-   "title": "Renault And Geely Launch New Powertrain That Turns EVs Into Hybrids",
-   "url": "https://www.motor1.com/news/819171/horse-powertrain-turns-evs-into-hybrids/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-17T10:12:20.000Z",
-   "makes": [
-    "renault"
-   ],
-   "topics": [
-    "launch",
-    "ev"
-   ]
-  },
-  {
-   "id": "4d9934b1005c",
-   "title": "SCT w Krakowie: radni powiedzieli „nie” zamrożeniu opłat. Od stycznia zapłacisz dużo więcej",
-   "url": "https://elektromobilni.pl/sct-w-krakowie-radni-powiedzieli-nie/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-17T10:10:04.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "bde1cc98234a",
-   "title": "Volkswagen przegrał w sądzie. Niemcy mogą stracić ponad 10 mld zł",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-volkswagen-przegral-w-sadzie-niemcy-moga-stracic-ponad-10-ml,nId,23587886",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-17T10:04:31.000Z",
-   "makes": [
-    "audi",
-    "skoda",
-    "volkswagen"
-   ],
-   "topics": []
-  },
-  {
-   "id": "54edbb638e40",
-   "title": "Jeep Idling Toledo South Plant Starting February 15 To Retool For Ram Dakota",
-   "url": "https://www.carscoops.com/2348913/toledo-retool-ram-dakota/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-17T10:00:00.000Z",
-   "makes": [
-    "jeep",
-    "ram"
-   ],
-   "topics": [],
-   "lead": "The Ram Dakota is getting closer to its North American return, but the Ohio plant that builds the Jeep Gladiator needs some major work before then."
-  },
-  {
-   "id": "57cad6952a67",
-   "title": "AMG unveils 2027 driver line-up as two DTM drivers extend deals",
-   "url": "https://www.motorsport.com/dtm/news/amg-unveils-2027-driver-line-up-as-two-dtm-drivers-extend-deals/10883412/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-17T09:49:02.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": [
-    "launch"
-   ]
-  },
-  {
-   "id": "dabb4d47c044",
-   "title": "Niemiecki youtuber rozpłakał się podczas testu chińskiego SUV-a. Wyjaśnił dlaczego",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/tworca-autogefuhl-plakal-podczas-testu-li-auto-l8-nagranie-wywolalo-burze/dp0mvxm",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-17T09:41:00.000Z",
-   "makes": [],
-   "topics": [
-    "test"
-   ]
-  },
-  {
-   "id": "e73f61b8228f",
-   "title": "US Moves Closer To Chinese Vehicle Ban As Senate Approves Legislation",
-   "url": "https://www.motor1.com/news/819166/senate-chinese-vehicle-ban-house/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-17T09:32:00.000Z",
-   "makes": [],
-   "topics": []
   }
  ]
 }
