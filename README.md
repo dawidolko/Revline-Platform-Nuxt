@@ -14,11 +14,9 @@ Revline gathers motoring headlines from many publishers into one feed and lets y
 ![WCAG](https://img.shields.io/badge/WCAG%202.2-AA-16A34A)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-**[Live site](https://revline.dawidolko.pl/)** · [Screenshots](#-screenshots) · [Getting started](#-getting-started)
+**[Live site](https://revline.dawidolko.pl/)** · [Screenshots](#screenshots) · [Getting started](#getting-started)
 
----
-
-## Key Features
+## Features
 
 - **One feed, your makes**: headlines from Polish and international publishers, filtered by make, topic and language
 - **Recalls**: EU Safety Gate and NHTSA recalls with the hazard and the remedy, in Polish and English
@@ -30,8 +28,6 @@ Revline gathers motoring headlines from many publishers into one feed and lets y
 - **Inner pages**: photo banners, an "On this page" sidebar with scroll-spy, pagination in the address, makes with their logos
 - **Garage with reminders**: recalls, next service dates and news for your makes, all kept in the browser
 - **Bilingual and accessible**: Polish at `/`, English at `/en/`, the same English paths in both (`/garage/`, `/en/garage/`), WCAG 2.2 AA in both themes, no tracking
-
----
 
 ## Screenshots
 
@@ -54,8 +50,6 @@ Revline gathers motoring headlines from many publishers into one feed and lets y
 | Mobile home, light                                     | Mobile home, dark                                | Mobile garage                                             |
 | ------------------------------------------------------ | ------------------------------------------------ | --------------------------------------------------------- |
 | ![Home on a phone](docs/screenshots/mobile-light.webp) | ![Home, dark](docs/screenshots/mobile-dark.webp) | ![Garage on a phone](docs/screenshots/garage-mobile.webp) |
-
----
 
 ## Design
 
@@ -130,8 +124,10 @@ Revline is free and has no ads. You can support it through [GitHub Sponsors](htt
 
 ## License
 
-MIT. The data belongs to its sources.
+[MIT](LICENSE) © [Dawid Olko](https://dawidolko.pl). The data belongs to its sources.
 
 ## Author
 
-[Dawid Olko](https://dawidolko.pl), Fullstack / AI Developer.
+**Dawid Olko**, Fullstack / AI Developer
+
+[Website](https://dawidolko.pl) · [Portfolio](https://olkodawid.dawidolko.pl) · [CV](https://cv.dawidolko.pl) · [LinkedIn](https://www.linkedin.com/in/dawidolko/) · [GitHub](https://github.com/dawidolko)
