@@ -106,10 +106,6 @@ span.plate {
   padding: 0.15rem 0.45rem;
 }
 
-a.plate-small {
-  min-height: 24px;
-}
-
 .plate-off {
   background: transparent;
   color: var(--ink-soft);

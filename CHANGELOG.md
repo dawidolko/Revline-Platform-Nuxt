@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- The small number plates of the makes in the news are 28 px high, so they stay easy to tap wherever they stand; at 24 px a browser could round them down.
 - The update notice fits a phone: the words and the close button on one row, "Refresh" over the full width below, so nothing runs out of the box at 320 px.
 
 ## 1.3.0 (2026-12-07)
