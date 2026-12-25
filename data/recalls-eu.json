@@ -1,9 +1,232 @@
 {
- "generatedAt": "2026-12-23T17:16:18.930Z",
+ "generatedAt": "2026-12-25T17:45:22.749Z",
  "source": "eu",
- "sourceUpdated": "2026-12-18",
- "lastReport": "Report-2026-50",
+ "sourceUpdated": "2026-12-25",
+ "lastReport": "Report-2026-51",
  "items": [
+  {
+   "id": "SR/03923/26",
+   "source": "eu",
+   "date": "2026-12-23",
+   "makes": [
+    "renault"
+   ],
+   "brand": "Renault",
+   "models": [
+    {
+     "name": "KANGOO III"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Passenger car",
+     "hazard": "Due to a welding defect, the third-row rear seats may not be properly secured to the seat track. As a result, the seats could move out of position during hard braking or a collision, increasing the risk of injury to vehicle occupants. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 15/12/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Samochód osobowy",
+     "hazard": "Ze względu na wadę spawania tylne siedzenia trzeciego rzędu mogą nie być prawidłowo przymocowane do toru siedzenia. W rezultacie siedzenia mogą przesuwać się poza pozycję podczas twardego hamowania lub kolizji, zwiększając ryzyko obrażeń osób znajdujących się w pojeździe. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 15/12/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120317",
+   "level": "Serious risk",
+   "country": "France",
+   "production": "31.08.2026 - 29.09.2026"
+  },
+  {
+   "id": "SR/03969/26",
+   "source": "eu",
+   "date": "2026-12-22",
+   "makes": [
+    "alfa-romeo"
+   ],
+   "brand": "Alfa Romeo",
+   "models": [
+    {
+     "name": "Tonale MHEV"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Passenger car",
+     "hazard": "An excessively long front wiring harness branch may cause the Electronic Braking Actuator Module (EBAM) wiring to rub against the adjacent battery cables which could damage the cable insulation. This may result in contact between the 12 V positive battery cable and the EBAM ground cable, causing a short circuit and overheating, potentially leading to a fire in the engine compartment. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: Unknown",
+     "riskType": "Fire"
+    },
+    "pl": {
+     "product": "Samochód osobowy",
+     "hazard": "Zbyt długa gałąź przedniej wiązki przewodów może spowodować, że okablowanie elektronicznego modułu siłownika hamulcowego (EBAM) ociera się o sąsiednie kable akumulatora, co może uszkodzić izolację kabla. Może to skutkować kontaktem kabla akumulatora o napięciu dodatnim 12 V z kablem uziemiającym EBAM, powodując zwarcie i przegrzanie, co może prowadzić do pożaru w komorze silnika. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: Nieznany",
+     "riskType": "Pożar"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120385",
+   "level": "Serious risk",
+   "country": "Italy",
+   "production": "02.12.2025 - 29.04.2026"
+  },
+  {
+   "id": "SR/03968/26",
+   "source": "eu",
+   "date": "2026-12-22",
+   "makes": [
+    "fiat"
+   ],
+   "brand": "Fiat",
+   "models": [
+    {
+     "name": "GRANDE PANDA BEV/MHEV"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Passenger car",
+     "hazard": "The vehicles may be equipped with airbags and/or airbag control software that do not meet the manufacturer’s specifications. As a result, the airbags may not deploy as intended in the event of a collision, increasing the risk of injury to vehicle occupants. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 24/11/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Samochód osobowy",
+     "hazard": "Pojazdy mogą być wyposażone w poduszki powietrzne lub oprogramowanie do sterowania poduszkami powietrznymi, które nie są zgodne ze specyfikacjami producenta. W związku z tym poduszki powietrzne mogą nie być uruchamiane zgodnie z przeznaczeniem w przypadku kolizji, co zwiększa ryzyko obrażeń osób znajdujących się w pojeździe. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 24/11/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120407",
+   "level": "Serious risk",
+   "country": "France",
+   "production": "BEV: 23.09.2023 - 16.10.2024MHEV: 19.03.2025 - 17.04.2025"
+  },
+  {
+   "id": "SR/03965/26",
+   "source": "eu",
+   "date": "2026-12-22",
+   "makes": [
+    "ford"
+   ],
+   "brand": "Ford",
+   "models": [
+    {
+     "name": "EDGE"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Passenger car",
+     "hazard": "The propellant in the driver airbag may deteriorate over time. If the airbags deploy, it could result in fragments from the inflator injuring the vehicle's occupants. The product does not comply with the requirements laid down in the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Request to stop driving\nDate of entry into force: 21/10/2026\nType of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 21/10/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Samochód osobowy",
+     "hazard": "Materiał pędny w poduszce powietrznej kierowcy może z czasem ulec pogorszeniu. Jeśli poduszki powietrzne zostaną uruchomione, może to spowodować, że fragmenty nadmuchiwacza zranią osoby znajdujące się w pojeździe. Produkt nie spełnia wymogów określonych w rozporządzeniu w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Wniosek o zatrzymanie jazdy\nData wejścia w życie: 21/10/2026\nRodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 21/10/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120414",
+   "level": "Serious risk",
+   "country": "France",
+   "production": "14.08.2015 - 14.12.2017"
+  },
+  {
+   "id": "SR/03963/26",
+   "source": "eu",
+   "date": "2026-12-22",
+   "makes": [
+    "cadillac"
+   ],
+   "brand": "Cadillac",
+   "models": [
+    {
+     "name": "Vistiq"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Passenger car",
+     "hazard": "The power-folding third-row seats may not automatically reverse when an obstruction is detected during folding. As a result, passengers could become trapped under the seatback, increasing the risk of injury. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Other\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 16/12/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Samochód osobowy",
+     "hazard": "Składane siedzenia trzeciego rzędu nie mogą się automatycznie cofać po wykryciu przeszkody podczas składania. W rezultacie pasażerowie mogą zostać uwięzieni pod oparciem siedzenia, co zwiększa ryzyko obrażeń. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Inne\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 16/12/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120393",
+   "level": "Serious risk",
+   "country": "Germany",
+   "production": "29.08.2024 - 15.06.2026"
+  },
+  {
+   "id": "SR/03925/26",
+   "source": "eu",
+   "date": "2026-12-22",
+   "makes": [
+    "land-rover"
+   ],
+   "brand": "Land Rover",
+   "models": [
+    {
+     "name": "Range Rover, Range Rover sport"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Passenger car",
+     "hazard": "The rear toe link may have insufficient hardness, which could cause it to fail and affect the alignment of the rear wheels. This could impair vehicle handling and stability, increasing the risk of an accident. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 17/12/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Samochód osobowy",
+     "hazard": "Połączenie tylnego palca może mieć niewystarczającą twardość, co może spowodować jego awarię i wpłynąć na ustawienie tylnych kół. Może to zaszkodzić obsłudze i stabilności pojazdu, zwiększając ryzyko wypadku. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 17/12/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120415",
+   "level": "Serious risk",
+   "country": "Belgium"
+  },
+  {
+   "id": "SR/03867/26",
+   "source": "eu",
+   "date": "2026-12-22",
+   "makes": [
+    "bmw"
+   ],
+   "brand": "Bmw",
+   "models": [
+    {
+     "name": "1, 2, 3, 4, 5, X1, X3, X4, X5, X6, Z4"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Passenger car",
+     "hazard": "The material of the water pump’s electrical connector could degrade, with the result that the connector is improperly sealed. This can allow moisture to penetrate the connector and cause a short circuit, which may lead to local overheating and a vehicle fire. Even when a vehicle is parked and switched off, a vehicle fire cannot be ruled out. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 09/12/2026",
+     "riskType": "Fire"
+    },
+    "pl": {
+     "product": "Samochód osobowy",
+     "hazard": "Materiał złącza elektrycznego pompy wodnej może ulec pogorszeniu, w wyniku czego złącze jest niewłaściwie uszczelnione. Może to umożliwić przenikanie wilgoci przez złącze i spowodować zwarcie, które może prowadzić do lokalnego przegrzania i pożaru pojazdu. Nawet gdy pojazd jest zaparkowany i wyłączony, nie można wykluczyć pożaru pojazdu. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 09/12/2026",
+     "riskType": "Pożar"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120287",
+   "level": "Serious risk",
+   "country": "Germany",
+   "production": "01.12.2009 - 16.05.2019"
+  },
   {
    "id": "SR/03681/26",
    "source": "eu",
@@ -33,6 +256,448 @@
    "level": "Serious risk",
    "country": "France",
    "production": "01.09.2026 - 28.10.202604.02.2026 - 31.08.2026"
+  },
+  {
+   "id": "SR/03926/26",
+   "source": "eu",
+   "date": "2026-12-21",
+   "makes": [],
+   "brand": "FRANKIA, YUCON",
+   "models": [
+    {
+     "name": "F-Line, NOW 7.0 L, M-Line NEO, Platin, Microliner Yucon, Noctra"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Camper van",
+     "hazard": "Due to uncontrolled reverse current, the BC122 charger, which is permanently installed in camper vans, may overheat, even when it is disconnected from the power supply. Nearby combustible parts may ignite and cause the vehicle to catch fire. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 16/12/2026",
+     "riskType": "Fire"
+    },
+    "pl": {
+     "product": "Samochód dostawczy Camper",
+     "hazard": "Ze względu na niekontrolowany prąd wsteczny ładowarka BC122, która jest na stałe zainstalowana w furgonetkach kempingowych, może się przegrzać, nawet gdy jest odłączona od zasilania. W pobliżu palne części mogą się zapalić i spowodować pożar pojazdu. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 16/12/2026",
+     "riskType": "Pożar"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120420",
+   "level": "Serious risk",
+   "country": "Germany",
+   "production": "16.09.2024 - 02.12.2026"
+  },
+  {
+   "id": "SR/03924/26",
+   "source": "eu",
+   "date": "2026-12-21",
+   "makes": [],
+   "brand": "Setra",
+   "models": [
+    {
+     "name": "S 415 LE Business, S 416 LE Business, S 418 LE Business"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Bus",
+     "hazard": "An improperly fitted screw connection, combined with the material properties of the fuel tank may compromise the sealing of the fuel tank. As a result, fuel could leak onto the road, increasing the risk of an accident. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of a product from commercial users\nDate of entry into force: 15/12/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Bus",
+     "hazard": "Niewłaściwie zamontowane połączenie śrubowe w połączeniu z właściwościami materiałowymi zbiornika paliwa może zagrozić uszczelnieniu zbiornika paliwa. W rezultacie paliwo może wyciekać na drogę, zwiększając ryzyko wypadku. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Przywracanie produktu od użytkowników komercyjnych\nData wejścia w życie: 15/12/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120388",
+   "level": "Serious risk",
+   "country": "Germany",
+   "production": "30.10.2020 - 28.5.2024"
+  },
+  {
+   "id": "SR/03922/26",
+   "source": "eu",
+   "date": "2026-12-21",
+   "makes": [
+    "bmw"
+   ],
+   "brand": "BMW Motorrad",
+   "models": [
+    {
+     "name": "K 1600 GT - K 1600 GTL - K 1600 B"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Motorcycle",
+     "hazard": "The sealing of the reverse gear control unit may deteriorate over time, allowing moisture to enter the unit. This could cause corrosion of the internal electrical contacts, resulting in a loss of the reverse gear function. Electrical leakage between the corroded contacts could also cause the unit to overheat, potentially leading to a fire. The product does not comply with the Regulation on the approval and market surveillance of two- or three-wheel vehicles and quadricycles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 19/10/2026",
+     "riskType": "Fire"
+    },
+    "pl": {
+     "product": "Motocykl",
+     "hazard": "Uszczelnienie urządzenia sterującego biegiem wstecznym może z czasem ulec pogorszeniu, umożliwiając przedostanie się wilgoci do urządzenia. Może to spowodować korozję wewnętrznych styków elektrycznych, powodując utratę funkcji biegu wstecznego. Nieszczelność elektryczna między skorodowanymi stykami może również spowodować przegrzanie urządzenia, potencjalnie prowadząc do pożaru. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów dwu- lub trzykołowych oraz czterokołowców.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 19/10/2026",
+     "riskType": "Pożar"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119760",
+   "level": "Serious risk",
+   "country": "France",
+   "production": "04.10.2016 - 23.01.2025"
+  },
+  {
+   "id": "SR/03871/26",
+   "source": "eu",
+   "date": "2026-12-18",
+   "makes": [
+    "peugeot"
+   ],
+   "brand": "Peugeot",
+   "models": [
+    {
+     "name": "Rifter, Partner"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Passenger car / Passenger van",
+     "hazard": "The low AdBlue level warning may not be displayed on the instrument panel when the remaining range falls below 2 400 km. As a result, the driver may not be informed of the need to refill the AdBlue tank. If the remaining AdBlue range reaches 0 km, the engine may fail to restart once the vehicle has stopped, increasing the risk of an accident. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 07/12/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Samochód osobowy / furgonetka pasażerska",
+     "hazard": "Ostrzeżenie o niskim poziomie AdBlue może nie być wyświetlane na tablicy rozdzielczej, gdy pozostały zasięg spadnie poniżej 2400 km. W rezultacie kierowca może nie zostać poinformowany o konieczności ponownego napełnienia zbiornika AdBlue. Jeśli pozostały zasięg AdBlue osiągnie 0 km, silnik może nie uruchomić się ponownie po zatrzymaniu pojazdu, co zwiększa ryzyko wypadku. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 07/12/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120271",
+   "level": "Serious risk",
+   "country": "France",
+   "production": "06.02.2026 - 05.06.2026"
+  },
+  {
+   "id": "SR/03870/26",
+   "source": "eu",
+   "date": "2026-12-18",
+   "makes": [
+    "opel"
+   ],
+   "brand": "Opel/Vauxhall",
+   "models": [
+    {
+     "name": "Zafira, Vivaro, Mokka"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Passenger car / Light commercial vehicle",
+     "hazard": "The airbag control unit may contain a damaged component that can fail and may cause the unit to malfunction and triggering the airbag warning light on the dashboard. In the event of a collision, the airbags may not deploy as intended, increasing the risk of injury to vehicle occupants. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 09/12/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Samochód osobowy / lekki pojazd użytkowy",
+     "hazard": "Jednostka sterująca poduszką powietrzną może zawierać uszkodzony element, który może ulec awarii i może spowodować nieprawidłowe działanie urządzenia i uruchomienie światła ostrzegawczego poduszki powietrznej na desce rozdzielczej. W przypadku kolizji poduszki powietrzne mogą nie być uruchamiane zgodnie z przeznaczeniem, co zwiększa ryzyko obrażeń osób znajdujących się w pojeździe. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 09/12/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120302",
+   "level": "Serious risk",
+   "country": "France",
+   "production": "Mokka: 10.09.2026 - 16.09.2026Zafira, Vivaro: 17.07.2024 - 19.09.2026"
+  },
+  {
+   "id": "SR/03868/26",
+   "source": "eu",
+   "date": "2026-12-18",
+   "makes": [
+    "opel"
+   ],
+   "brand": "Opel/Vauxhall",
+   "models": [
+    {
+     "name": "Combo (K9)"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Light commercial vehicle",
+     "hazard": "The low AdBlue level warning may not be displayed on the instrument panel when the remaining range falls below 2 400 km. As a result, the driver may not be informed of the need to refill the AdBlue tank. If the remaining AdBlue range reaches 0 km, the engine may fail to restart once the vehicle has stopped, increasing the risk of an accident. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 07/12/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Lekki pojazd użytkowy",
+     "hazard": "Ostrzeżenie o niskim poziomie AdBlue może nie być wyświetlane na tablicy rozdzielczej, gdy pozostały zasięg spadnie poniżej 2400 km. W rezultacie kierowca może nie zostać poinformowany o konieczności ponownego napełnienia zbiornika AdBlue. Jeśli pozostały zasięg AdBlue osiągnie 0 km, silnik może nie uruchomić się ponownie po zatrzymaniu pojazdu, co zwiększa ryzyko wypadku. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 07/12/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120297",
+   "level": "Serious risk",
+   "country": "France",
+   "production": "09.02.2026 - 05.06.2026"
+  },
+  {
+   "id": "SR/03866/26",
+   "source": "eu",
+   "date": "2026-12-18",
+   "makes": [
+    "citroen"
+   ],
+   "brand": "Citroën",
+   "models": [
+    {
+     "name": "Berlingo (K9)"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Passenger car",
+     "hazard": "The low AdBlue level warning may not be displayed on the instrument panel when the remaining range falls below 2 400 km. As a result, the driver may not be informed of the need to refill the AdBlue tank. If the remaining AdBlue range reaches 0 km, the engine may fail to restart once the vehicle has stopped, increasing the risk of an accident. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 07/12/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Samochód osobowy",
+     "hazard": "Ostrzeżenie o niskim poziomie AdBlue może nie być wyświetlane na tablicy rozdzielczej, gdy pozostały zasięg spadnie poniżej 2400 km. W rezultacie kierowca może nie zostać poinformowany o konieczności ponownego napełnienia zbiornika AdBlue. Jeśli pozostały zasięg AdBlue osiągnie 0 km, silnik może nie uruchomić się ponownie po zatrzymaniu pojazdu, co zwiększa ryzyko wypadku. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 07/12/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120268",
+   "level": "Serious risk",
+   "country": "France",
+   "production": "30.01.2026 - 05.06.2026"
+  },
+  {
+   "id": "SR/03865/26",
+   "source": "eu",
+   "date": "2026-12-18",
+   "makes": [
+    "peugeot"
+   ],
+   "brand": "Peugeot",
+   "models": [
+    {
+     "name": "Traveller, Expert 4"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Passenger van",
+     "hazard": "The airbag control unit may contain a damaged component that can fail and may cause the unit to malfunction and triggering the airbag warning light on the dashboard. In the event of a collision, the airbags may not deploy as intended, increasing the risk of injury to vehicle occupants. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 09/12/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Samochód dostawczy dla pasażerów",
+     "hazard": "Jednostka sterująca poduszką powietrzną może zawierać uszkodzony element, który może ulec awarii i może spowodować nieprawidłowe działanie urządzenia i uruchomienie światła ostrzegawczego poduszki powietrznej na desce rozdzielczej. W przypadku kolizji poduszki powietrzne mogą nie być uruchamiane zgodnie z przeznaczeniem, co zwiększa ryzyko obrażeń osób znajdujących się w pojeździe. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 09/12/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120305",
+   "level": "Serious risk",
+   "country": "France",
+   "production": "02.07.2024 - 19.06.2026"
+  },
+  {
+   "id": "SR/03863/26",
+   "source": "eu",
+   "date": "2026-12-18",
+   "makes": [
+    "fiat"
+   ],
+   "brand": "Fiat Professional",
+   "models": [
+    {
+     "name": "Scudo"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Light commercial vehicle",
+     "hazard": "The airbag control unit may contain a damaged component that can fail and may cause the unit to malfunction and triggering the airbag warning light on the dashboard. In the event of a collision, the airbags may not deploy as intended, increasing the risk of injury to vehicle occupants. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 09/12/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Lekki pojazd użytkowy",
+     "hazard": "Jednostka sterująca poduszką powietrzną może zawierać uszkodzony element, który może ulec awarii i może spowodować nieprawidłowe działanie urządzenia i uruchomienie światła ostrzegawczego poduszki powietrznej na desce rozdzielczej. W przypadku kolizji poduszki powietrzne mogą nie być uruchamiane zgodnie z przeznaczeniem, co zwiększa ryzyko obrażeń osób znajdujących się w pojeździe. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 09/12/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120300",
+   "level": "Serious risk",
+   "country": "France",
+   "production": "Scudo BEV: 09.09.2026 - 15.09.2026Scudo ICE: 16.10.2024 - 15.09.2026"
+  },
+  {
+   "id": "SR/03861/26",
+   "source": "eu",
+   "date": "2026-12-18",
+   "makes": [
+    "fiat"
+   ],
+   "brand": "Fiat/Fiat Professional",
+   "models": [
+    {
+     "name": "Doblo (K9)"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Passenger van",
+     "hazard": "The low AdBlue level warning may not be displayed on the instrument panel when the remaining range falls below 2 400 km. As a result, the driver may not be informed of the need to refill the AdBlue tank. If the remaining AdBlue range reaches 0 km, the engine may fail to restart once the vehicle has stopped, increasing the risk of an accident. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 07/12/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Samochód dostawczy dla pasażerów",
+     "hazard": "Ostrzeżenie o niskim poziomie AdBlue może nie być wyświetlane na tablicy rozdzielczej, gdy pozostały zasięg spadnie poniżej 2400 km. W rezultacie kierowca może nie zostać poinformowany o konieczności ponownego napełnienia zbiornika AdBlue. Jeśli pozostały zasięg AdBlue osiągnie 0 km, silnik może nie uruchomić się ponownie po zatrzymaniu pojazdu, co zwiększa ryzyko wypadku. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 07/12/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120299",
+   "level": "Serious risk",
+   "country": "France",
+   "production": "30.04.2026 - 05.06.2026"
+  },
+  {
+   "id": "SR/03860/26",
+   "source": "eu",
+   "date": "2026-12-18",
+   "makes": [
+    "toyota"
+   ],
+   "brand": "Toyota",
+   "models": [
+    {
+     "name": "Proace City &amp; Proace City Verso"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Passenger car / Passenger van",
+     "hazard": "The low AdBlue level warning may not be displayed on the instrument panel when the remaining range falls below 2 400 km. As a result, the driver may not be informed of the need to refill the AdBlue tank. If the remaining AdBlue range reaches 0 km, the engine may fail to restart once the vehicle has stopped, increasing the risk of an accident. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 07/12/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Samochód osobowy / furgonetka pasażerska",
+     "hazard": "Ostrzeżenie o niskim poziomie AdBlue może nie być wyświetlane na tablicy rozdzielczej, gdy pozostały zasięg spadnie poniżej 2400 km. W rezultacie kierowca może nie zostać poinformowany o konieczności ponownego napełnienia zbiornika AdBlue. Jeśli pozostały zasięg AdBlue osiągnie 0 km, silnik może nie uruchomić się ponownie po zatrzymaniu pojazdu, co zwiększa ryzyko wypadku. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 07/12/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120211",
+   "level": "Serious risk",
+   "country": "France",
+   "production": "04.05.2026 - 10.06.2026"
+  },
+  {
+   "id": "SR/03858/26",
+   "source": "eu",
+   "date": "2026-12-18",
+   "makes": [],
+   "brand": "DAB Motors",
+   "models": [
+    {
+     "name": "DAB Motors ONE"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Motorcycle",
+     "hazard": "The attachment between the frame and the shock absorber may break under vertical stress. In addition, insufficient clearance may cause the gas cartridge of the rear shock absorber to come into contact with the suspension arm. These defects could cause the rider to lose control of the vehicle and fall, increasing the risk of injury. The product does not comply with the Regulation on the approval and market surveillance of two- or three-wheel vehicles and quadricycles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 04/12/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Motocykl",
+     "hazard": "Mocowanie między ramą a amortyzatorem może pęknąć pod naprężeniem pionowym. Ponadto niewystarczający prześwit może spowodować, że wkład gazowy tylnego amortyzatora zetknie się z ramieniem zawieszenia. Wady te mogą spowodować utratę kontroli nad pojazdem i upadek, zwiększając ryzyko obrażeń. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów dwu- lub trzykołowych oraz czterokołowców.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 04/12/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120209",
+   "level": "Serious risk",
+   "country": "France",
+   "production": "05.2025 - 11.2026"
+  },
+  {
+   "id": "SR/03819/26",
+   "source": "eu",
+   "date": "2026-12-18",
+   "makes": [
+    "ds"
+   ],
+   "brand": "DS",
+   "models": [
+    {
+     "name": "DS3 Crossback"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Passenger car",
+     "hazard": "The airbag control unit may contain a damaged component that can fail and may cause the unit to malfunction and triggering the airbag warning light on the dashboard. In the event of a collision, the airbags may not deploy as intended, increasing the risk of injury to vehicle occupants. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Manufacturer\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 09/12/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Samochód osobowy",
+     "hazard": "Jednostka sterująca poduszką powietrzną może zawierać uszkodzony element, który może ulec awarii i może spowodować nieprawidłowe działanie urządzenia i uruchomienie światła ostrzegawczego poduszki powietrznej na desce rozdzielczej. W przypadku kolizji poduszki powietrzne mogą nie być uruchamiane zgodnie z przeznaczeniem, co zwiększa ryzyko obrażeń osób znajdujących się w pojeździe. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Producent\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 09/12/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120303",
+   "level": "Serious risk",
+   "country": "France",
+   "production": "10.09.2026 - 16.09.2026"
+  },
+  {
+   "id": "SR/03815/26",
+   "source": "eu",
+   "date": "2026-12-18",
+   "makes": [
+    "porsche"
+   ],
+   "brand": "Porsche",
+   "models": [
+    {
+     "name": "911, PANAMERA"
+    }
+   ],
+   "text": {
+    "en": {
+     "product": "Passenger car",
+     "hazard": "A pinched wiring harness may cause the driver's airbag in the steering wheel to deploy unexpectedly and without warning. This could injure vehicle occupants or cause the driver to lose control of the vehicle, increasing the risk of an accident. The product does not comply with the Regulation on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.",
+     "remedy": "Type of economic operator taking notified measure(s): Other\nCategory of measure(s): Recall of the product from end users\nDate of entry into force: 04/12/2026",
+     "riskType": "Injuries"
+    },
+    "pl": {
+     "product": "Samochód osobowy",
+     "hazard": "Uszczypnięta wiązka przewodów może spowodować nieoczekiwane i bez ostrzeżenia uruchomienie poduszki powietrznej kierowcy w kierownicy. Może to zranić osoby znajdujące się w pojeździe lub spowodować utratę kontroli nad pojazdem przez kierowcę, zwiększając ryzyko wypadku. Produkt nie jest zgodny z rozporządzeniem w sprawie homologacji i nadzoru rynku pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów.",
+     "remedy": "Rodzaj podmiotu gospodarczego podejmującego zgłoszone środki: Inne\nKategoria środków: Odzyskanie produktu od użytkowników końcowych\nData wejścia w życie: 04/12/2026",
+     "riskType": "Urazy"
+    }
+   },
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120196",
+   "level": "Serious risk",
+   "country": "Germany",
+   "production": "27.01.2022 - 04.11.2026"
   },
   {
    "id": "SR/03807/26",

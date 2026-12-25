@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-24T17:44:08.640Z",
+ "generatedAt": "2026-12-25T17:45:32.355Z",
  "source": "us",
- "sourceUpdated": "Thu, 24 Dec 2026 08:04:06 GMT",
+ "sourceUpdated": "Fri, 25 Dec 2026 08:11:24 GMT",
  "items": [
   {
    "id": "26V830000",
@@ -414,7 +414,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V821000",
    "units": 106405,
-   "component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL; ELECTRICAL SYSTEM:SOFTWARE"
+   "component": "ELECTRICAL SYSTEM:SOFTWARE; ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL"
   },
   {
    "id": "26V820000",
@@ -2795,7 +2795,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V695000",
    "units": 45,
-   "component": "ELECTRICAL SYSTEM:STARTER ASSEMBLY; ELECTRICAL SYSTEM:12V/24V/48V BATTERY:CABLES"
+   "component": "ELECTRICAL SYSTEM:12V/24V/48V BATTERY:CABLES; ELECTRICAL SYSTEM:STARTER ASSEMBLY"
   },
   {
    "id": "26V693000",
@@ -8031,7 +8031,7 @@
    ],
    "text": {
     "en": {
-     "product": "SERVICE BRAKES, HYDRAULIC",
+     "product": "ELECTRONIC STABILITY CONTROL (ESC); SERVICE BRAKES, HYDRAULIC",
      "hazard": "BMW of North America, LLC (BMW) is recalling certain 2025 Mini Cooper S, Mini Countryman S All4, X2, 2024 Rolls-Royce Spectre, 2023-2025 i7, 7 Series, X7, 2024-2025 i5, 5 Series, 2023-2024 XM, X1, 2024-2025 X6, and X5 vehicles. The integrated brake (IB) system may malfunction and result in a loss of power brake assist or cause the Antilock Brake (ABS) and Dynamic Stability Control (DSC) systems to not function properly.",
      "consequence": "A loss of power brake assist can extend the distance required to stop the vehicle. Additionally, malfunctioning ABS and/or DSC systems can cause a loss of vehicle control. Either of these scenarios can increase the risk of a crash.",
      "remedy": "The Integrated brake system will be inspected and, if necessary, replaced, free of charge. Owner notification letters are expected to be mailed August 21, 2026. Owners may contact BMW customer service at 1-800-525-7417 or Rolls-Royce customer service at 1-877-877-3735. Vehicle Identification Numbers (VINs) involved in this recall will become searchable on NHTSA.gov beginning August 21, 2026. Vehicles previously repaired under recall 24V739 or 24V104 will need to have the new remedy completed."
@@ -8039,7 +8039,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V422000",
    "units": 428,
-   "component": "SERVICE BRAKES, HYDRAULIC:POWER ASSIST:ELECTRIC:CONTROL MODULE; ELECTRONIC STABILITY CONTROL (ESC)"
+   "component": "ELECTRONIC STABILITY CONTROL (ESC); SERVICE BRAKES, HYDRAULIC:POWER ASSIST:ELECTRIC:CONTROL MODULE"
   },
   {
    "id": "26V421000",
@@ -11878,7 +11878,7 @@
    ],
    "text": {
     "en": {
-     "product": "WHEELS",
+     "product": "SERVICE BRAKES, HYDRAULIC",
      "hazard": "Tesla, Inc. (Tesla) is recalling certain 2024-2026 Cybertruck vehicles equipped with 18-inch steel wheels. The brake rotor stud holes may crack and allow the stud to separate from the wheel hub.",
      "consequence": "Wheel stud separation can cause a loss of vehicle control, increasing the risk of a crash.",
      "remedy": "Tesla Service will replace the front and rear brake rotors, hubs, and lug nuts, free of charge. Owner notification letters were mailed June 20, 2026. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-26-33-003."
@@ -11886,7 +11886,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V255000",
    "units": 173,
-   "component": "WHEELS:LUGS/NUTS/BOLTS/STUDS; SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:DISC:ROTOR"
+   "component": "SERVICE BRAKES, HYDRAULIC:FOUNDATION COMPONENTS:DISC:ROTOR; WHEELS:LUGS/NUTS/BOLTS/STUDS"
   },
   {
    "id": "26V254000",
@@ -15851,7 +15851,7 @@
    ],
    "text": {
     "en": {
-     "product": "BACK OVER PREVENTION",
+     "product": "ELECTRICAL SYSTEM",
      "hazard": "Honda (American Honda Motor Co.) is recalling certain 2024 Acura ZDX and Prologue vehicles. Due to a software error, the instrument panel display may fail. Additionally, a software error may cause the rearview camera to display a blank screen when the vehicle is in reverse. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) numbers 101, \"Control and Displays,\" 111, \"Rear Visibility,\" and 305, \"Electric-Powered Vehicles.\"",
      "consequence": "An instrument panel display that fails to show critical safety information, such as the speedometer or warning lights, increases the risk of a crash or injury. Additionally, the loss of the rearview camera image can reduce the driver's rear visibility, increasing the risk of a crash or injury.",
      "remedy": "Dealers will update the vehicle radio control module software, free of charge. Owner letters were mailed April 22, 2026. Owners may contact Honda's customer service at 1-888-234-2138. Honda's numbers for this recall are TNL and XNK. Vehicle Identification Numbers (VINs) involved in this recall will be searchable on NHTSA.gov beginning March 4, 2026."
@@ -15859,7 +15859,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V112000",
    "units": 65135,
-   "component": "BACK OVER PREVENTION:SOFTWARE; ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL"
+   "component": "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL; BACK OVER PREVENTION:SOFTWARE"
   },
   {
    "id": "26V110000",
@@ -21444,7 +21444,7 @@
    ],
    "text": {
     "en": {
-     "product": "SERVICE BRAKES, HYDRAULIC",
+     "product": "ELECTRONIC STABILITY CONTROL (ESC); SERVICE BRAKES, HYDRAULIC",
      "hazard": "Ford Motor Company (Ford) is recalling certain 2025 Maverick and Escape vehicles. The cover for the electric brake booster's ECU may cause the printed circuit board to overheat and result in a loss of vehicle stability control systems (anti-lock braking, electronic stability control, and traction control) or a loss of brake power assist.",
      "consequence": "Loss of vehicle stability control or brake power assist can increase the risk of a crash.",
      "remedy": "Dealers will replace the electric brake booster, free of charge. Owner notification letters were mailed on November 28, 2025. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25SC6. Vehicle Identification Numbers (VINs) involved in this recall became searchable on NHTSA.gov on November 17, 2025."
@@ -21452,7 +21452,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V787000",
    "units": 2,
-   "component": "SERVICE BRAKES, HYDRAULIC:POWER ASSIST; ELECTRONIC STABILITY CONTROL (ESC)"
+   "component": "ELECTRONIC STABILITY CONTROL (ESC); SERVICE BRAKES, HYDRAULIC:POWER ASSIST"
   },
   {
    "id": "25V785000",
@@ -24009,7 +24009,7 @@
    ],
    "text": {
     "en": {
-     "product": "ELECTRICAL SYSTEM",
+     "product": "POWER TRAIN",
      "hazard": "Lucid USA, Inc. (Lucid) is recalling certain 2024-2026 Air vehicles equipped with Pure Rear-Wheel Drive. Improperly secured bolts may allow the half-shaft to disconnect from the drive unit.",
      "consequence": "A disconnected half shaft can result in a loss of drive power, increasing the risk of a crash.",
      "remedy": "Lucid will remove, inspect, and install new bolts, free of charge. Owner notification letters were mailed December 3, 2025. Owners may contact Lucid at 1-888-995-8243. Lucid's number for this recall is SR-25-03-0."
@@ -24017,7 +24017,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V669000",
    "units": 225,
-   "component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:CRITICAL FASTENERS; POWER TRAIN:DRIVELINE:DRIVESHAFT"
+   "component": "POWER TRAIN:DRIVELINE:DRIVESHAFT; ELECTRICAL SYSTEM:PROPULSION SYSTEM:CRITICAL FASTENERS"
   },
   {
    "id": "25V668000",
@@ -30247,7 +30247,7 @@
    ],
    "text": {
     "en": {
-     "product": "BACK OVER PREVENTION",
+     "product": "FORWARD COLLISION AVOIDANCE",
      "hazard": "Chrysler (FCA US, LLC) is recalling certain 2024-2025 Dodge Charger vehicles. The amplifier may be missing software, which can prevent the amplifier from emitting exterior sound, including pedestrian warnings. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard number 141, \"Minimum Sound Requirements for Hybrid Electric Vehicles.\"",
      "consequence": "A vehicle that does not emit sound may fail to alert pedestrians of a moving vehicle, increasing the risk of a crash or injury.",
      "remedy": "Dealers will inspect and update the amplifier software, as necessary free of charge. Owner notification letters were mailed June 26, 2025. Owners may contact Chrysler customer service at 800-853-1403. Chrysler's number for this recall is 44C."
@@ -30255,7 +30255,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V389000",
    "units": 8390,
-   "component": "BACK OVER PREVENTION:WARNINGS:EXTERNAL/PEDESTRIAN ALERT; FORWARD COLLISION AVOIDANCE: WARNINGS:EXTERNAL/PEDESTRIAN ALERT"
+   "component": "FORWARD COLLISION AVOIDANCE: WARNINGS:EXTERNAL/PEDESTRIAN ALERT; BACK OVER PREVENTION:WARNINGS:EXTERNAL/PEDESTRIAN ALERT"
   },
   {
    "id": "25V388000",
@@ -35333,7 +35333,7 @@
    ],
    "text": {
     "en": {
-     "product": "ELECTRICAL SYSTEM",
+     "product": "POWER TRAIN",
      "hazard": "Ford Motor Company (Ford) is recalling certain 2021-2024 Bronco Sport and 2022-2023 Maverick vehicles previously repaired incorrectly under recall number 24V-267. The body and power train control modules may fail to detect a change in the 12-volt battery state of charge.",
      "consequence": "An undetected low battery charge can result in a loss of electrical accessories such as hazard lights, or cause a loss of drive power, increasing the risk of a crash.",
      "remedy": "Dealers will recalibrate the body control module and power train control module, free of charge. Owner notification letters were mailed April 23, 2025. Owners may contact Ford customer service at 1-866-436-7332. Ford's number for this recall is 25S26."
@@ -35341,7 +35341,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V158000",
    "units": 48041,
-   "component": "ELECTRICAL SYSTEM:BODY CONTROL MODULE/BCM; POWER TRAIN:AUTOMATIC TRANSMISSION:CONTROL MODULE (TCM/PCM/TECM)"
+   "component": "POWER TRAIN:AUTOMATIC TRANSMISSION:CONTROL MODULE (TCM/PCM/TECM); ELECTRICAL SYSTEM:BODY CONTROL MODULE/BCM"
   },
   {
    "id": "25V157000",
@@ -36088,7 +36088,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V125000",
    "units": 13769,
-   "component": "ELECTRICAL SYSTEM:PROPULSION SYSTEM:DC/DC CONVERTER; ELECTRICAL SYSTEM:12V/24V/48V BATTERY"
+   "component": "ELECTRICAL SYSTEM:12V/24V/48V BATTERY; ELECTRICAL SYSTEM:PROPULSION SYSTEM:DC/DC CONVERTER"
   },
   {
    "id": "25V124000",
@@ -36468,7 +36468,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V104000",
    "units": 15,
-   "component": "VISIBILITY:GLASS, SIDE/REAR; VISIBILITY:WINDSHIELD"
+   "component": "VISIBILITY:WINDSHIELD; VISIBILITY:GLASS, SIDE/REAR"
   },
   {
    "id": "25V103000",
@@ -36761,7 +36761,7 @@
    ],
    "text": {
     "en": {
-     "product": "ELECTRICAL SYSTEM",
+     "product": "EXTERIOR LIGHTING",
      "hazard": "Ford Motor Company (Ford) is recalling certain 2022-2024 Maverick vehicles previously repaired incorrectly under recall number 24V-293. The body control module (BCM) may inadvertently deactivate one or both rear tail lights.",
      "consequence": "Rear tail lights that fail to illuminate can reduce the vehicle's visibility to other drivers, increasing the risk of a crash.",
      "remedy": "Dealers will update the body control module software, free of charge. Owner notification letters were mailed March 28, 2025. Owners may contact Ford customer service at 866-436-7332. Ford's number for this recall is 25S07."
@@ -36769,7 +36769,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V095000",
    "units": 2711,
-   "component": "ELECTRICAL SYSTEM:BODY CONTROL MODULE:SOFTWARE; EXTERIOR LIGHTING:TAIL LIGHTS"
+   "component": "EXTERIOR LIGHTING:TAIL LIGHTS; ELECTRICAL SYSTEM:BODY CONTROL MODULE:SOFTWARE"
   },
   {
    "id": "25V094000",
@@ -38068,7 +38068,7 @@
    ],
    "text": {
     "en": {
-     "product": "ELECTRICAL SYSTEM",
+     "product": "FUEL SYSTEM, GASOLINE",
      "hazard": "Honda (American Honda Motor Co.) is recalling certain 2022-2025 Acura MDX Type-S, 2023-2025 Honda Pilot, and 2021-2025 Acura TLX Type-S vehicles. A software error in the fuel injection electronic control unit (FI-ECU) may cause an engine stall or a loss of power.",
      "consequence": "An engine stall or loss of power can increase the risk of a crash or injury.",
      "remedy": "Dealers will reprogram the FI-ECU software, free of charge. Owner notification letters were mailed March 17, 2025. Owners may contact Honda's customer service at 1-888-234-2138. Honda's numbers for this recall are EL1 and AL0."
@@ -38076,7 +38076,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V031000",
    "units": 294612,
-   "component": "ELECTRICAL SYSTEM:SOFTWARE; FUEL SYSTEM, GASOLINE:FUEL INJECTION SYSTEM"
+   "component": "FUEL SYSTEM, GASOLINE:FUEL INJECTION SYSTEM; ELECTRICAL SYSTEM:SOFTWARE"
   },
   {
    "id": "25V028000",
@@ -38437,7 +38437,7 @@
    ],
    "text": {
     "en": {
-     "product": "BACK OVER PREVENTION",
+     "product": "EQUIPMENT",
      "hazard": "Jaguar Land Rover North America, LLC (Land Rover) is recalling certain 2023 Discovery Sport, 2023-2024 Defender, and 2023 Range Rover Evoque vehicles. The touchscreen in the center console may go blank at vehicle startup, resulting in the rearview camera image not displaying as intended. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \"Rear Visibility.\"",
      "consequence": "A rearview camera that does not display an image can reduce the driver's rear view, increasing the risk of a crash.",
      "remedy": "Dealers will update the touchscreen software, free of charge. Owner notification letters were mailed March 3, 2025. Owners may contact Land Rover's customer service at 1-800-637-6837. Land Rover's number for this recall is N972."
@@ -38445,7 +38445,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V016000",
    "units": 28370,
-   "component": "BACK OVER PREVENTION:SOFTWARE; EQUIPMENT:ELECTRICAL:INFOTAINMENT:VIDEO (TOUCH)SCREEN/MONITOR/UNIT"
+   "component": "EQUIPMENT:ELECTRICAL:INFOTAINMENT:VIDEO (TOUCH)SCREEN/MONITOR/UNIT; BACK OVER PREVENTION:SOFTWARE"
   },
   {
    "id": "25V015000",
@@ -38695,7 +38695,7 @@
    ],
    "text": {
     "en": {
-     "product": "ELECTRICAL SYSTEM; BACK OVER PREVENTION",
+     "product": "BACK OVER PREVENTION",
      "hazard": "Tesla, Inc. (Tesla) is recalling certain 2024-2025 Model 3, Model S, 2023-2025 Model X, and Model Y vehicles. The computer circuit board may short, resulting in the loss of the rearview camera image. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 111, \"Rear Visibility.\"",
      "consequence": "A rearview camera that does not display an image reduces the driver's rear view, increasing the risk of a crash.",
      "remedy": "Tesla released an over-the-air (OTA) software update, free of charge. Tesla will also identify any vehicles that experienced a circuit board failure, or stress that may lead to a circuit board failure, and replace the affected computers, free of charge. Owner notification letters were mailed March 7, 2025. Owners may contact Tesla customer service at 1-877-798-3752. Tesla's number for this recall is SB-25-00-001."
@@ -38703,7 +38703,7 @@
    },
    "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V002000",
    "units": 239382,
-   "component": "ELECTRICAL SYSTEM; BACK OVER PREVENTION:SOFTWARE"
+   "component": "BACK OVER PREVENTION:SOFTWARE; ELECTRICAL SYSTEM"
   },
   {
    "id": "25V001000",
