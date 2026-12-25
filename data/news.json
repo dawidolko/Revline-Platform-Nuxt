@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T22:52:50.049Z",
+ "generatedAt": "2026-12-25T03:05:26.408Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -70,7 +70,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 140
+   "count": 141
   },
   {
    "id": "motor1",
@@ -89,6 +89,43 @@
   }
  ],
  "items": [
+  {
+   "id": "96cc27082a21",
+   "title": "Tesla Delivers 1st Customer Cybercab Just Before Christmas",
+   "url": "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-25T01:08:23.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": [],
+   "lead": "Tesla’s Cybercab is truly alive. The first customer Cybercab has been delivered to a buyer in Austin, Texas. Just a couple days before Christmas, the Cybercab reportedly drove itself to the…"
+  },
+  {
+   "id": "1ed302f7876d",
+   "title": "HWA Is Building A New AMG Hammer With A 789 HP Twin-Turbo V8",
+   "url": "https://www.carscoops.com/2350399/hwa-mercedes-benz-amg-hammer/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-24T23:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "The AMG Hammer was a flying brick with supercar performance for its time. German builder HWA is building an updated version with modern performance."
+  },
+  {
+   "id": "4333351c34da",
+   "title": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
+   "url": "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-24T23:00:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "If your parents have ever called to tell you the power’s out and then promptly gotten off the phone to save their battery, then they gave you a pretty good clue about what to give them for Christmas."
+  },
   {
    "id": "22385c5d3e15",
    "title": "One of the US’s largest solar farms just added 2 million panels",
@@ -11220,45 +11257,6 @@
     "ev"
    ],
    "lead": "Renault oficjalnie wprowadziło do sprzedaży nowe Renault Megane E-Tech Electric. Z punktu widzenia użytkownika najważniejsza zmiana to wzrost pojemności baterii z..."
-  },
-  {
-   "id": "096dcb38ba8d",
-   "title": "Zatrzymał pijanego kierowcę po stłuczce. Staranował mu samochód",
-   "url": "https://autoblog.spidersweb.pl/pijany-kierowca-obywatelskie-zatrzymanie-trasa-s8",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-17T18:09:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "f05a01e280ec",
-   "title": "Ferrari urged to put Lewis Hamilton \"in the room\" to pick Fred Vasseur’s replacement by F1 pundit",
-   "url": "https://www.motorsport.com/f1/news/karun-chandhok-urges-ferrari-to-put-lewis-hamilton-in-the-room-to-pick-fred-vasseurs-replacement/10883097/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-17T18:00:03.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "9b68c85930a3",
-   "title": "Citroen 2CV wraca jako tani elektryk. Ma wyglądać niemal tak samo jak koncept",
-   "url": "https://elektromobilni.pl/citroen-2cv-wraca-tani-elektryk-jak-koncept/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-17T18:00:00.000Z",
-   "makes": [
-    "citroen"
-   ],
-   "topics": [
-    "launch",
-    "ev"
-   ]
   }
  ]
 }
