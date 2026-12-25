@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T03:05:26.408Z",
+ "generatedAt": "2026-12-25T10:29:00.228Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -89,6 +89,242 @@
   }
  ],
  "items": [
+  {
+   "id": "13e7619eaedf",
+   "title": "Gianpiero Lambiase recalls first impression of Max Verstappen: \"I could be this kid's dad\"",
+   "url": "https://www.motorsport.com/f1/news/lambiase-on-verstappens-first-win-i-could-be-this-kids-dad/10883613/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-25T10:05:01.000Z",
+   "makes": [],
+   "topics": [
+    "motorsport",
+    "recall"
+   ]
+  },
+  {
+   "id": "ba41c715ba9b",
+   "title": "Russia's Stretched Lada Limo Gets A Massive 10 HP Boost And A Price Cut",
+   "url": "https://www.carscoops.com/2350333/russia-stretched-lada-aura-limo/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-25T10:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "The Lada Aura is nearly 10 inches longer than the Vesta it's based on. For 2027 it gets a new engine, new features, and a significant price cut."
+  },
+  {
+   "id": "5a7fba5e40d4",
+   "title": "Studenci zespawali następcę Silvii. Nissan nie ma odwagi",
+   "url": "https://autoblog.spidersweb.pl/nissan-arca-silvia-projekt-studencki",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-25T09:47:00.000Z",
+   "makes": [
+    "nissan"
+   ],
+   "topics": []
+  },
+  {
+   "id": "c8b13c7b8d98",
+   "title": "Moja czarna lista: pasek rozrządu pracujący w oleju. Takich silników unikaj. Oto powody",
+   "url": "https://www.auto-swiat.pl/porady/moja-czarna-lista-dlaczego-pasek-rozrzadu-w-oleju-nie-ma-prawa-dzialac/45phf40",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-25T09:44:33.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "566a50189bda",
+   "title": "70 wypadków jednego dnia, 27 następnego. Policja podała bilans Wigilii",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-policja-podala-bilans-wigilii-kierowce-po-alkoholu-zatrzymyw,nId,23592714",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-25T09:15:25.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "5ca2108a3a0d",
+   "title": "FIA on F1 2026 rules: \"Far more complex than we would like it to be\"",
+   "url": "https://www.motorsport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884868/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-25T09:00:02.000Z",
+   "makes": [],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "daf1eee543a0",
+   "title": "Najnowszy raport ACEA nie pozostawia złudzeń. „Elektryki” wyprzedzają „spalinowce”",
+   "url": "https://elektromobilni.pl/acea-najnowszy-raport-nie-pozostawia-zludzen/",
+   "source": "elektromobilni",
+   "lang": "pl",
+   "published": "2026-12-25T09:00:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "ce4bc4f446bf",
+   "title": "250 zł kary za dzień spóźnienia. Urzędnik musi ukarać kierowcę",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-250-zl-kary-za-dzien-spoznienia-urzednik-musi-ukarac-kierowc,nId,23592144",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-25T08:40:44.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "283e10928cd8",
+   "title": "Oto Volkswagen Magellan. Chińczycy rozpędzili się w kopiowaniu",
+   "url": "https://autoblog.spidersweb.pl/oto-volkswagen-magellan-chinczycy-rozpedzili-sie-w-kopiowaniu",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-25T08:01:00.000Z",
+   "makes": [
+    "volkswagen"
+   ],
+   "topics": []
+  },
+  {
+   "id": "fb49886e8f7e",
+   "title": "Od godz. 8 zakaz w całej Polsce. Dlaczego ciężarówki nadal jeżdżą?",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-swiateczny-zakaz-ruchu-ciezarowek-dlaczego-moga-jezdzic-nawe,nId,23592687",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-25T07:09:56.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "562f258215a0",
+   "title": "Francuski hatchback został sedanem. Nowy garniturek skroili mu na wschodzie",
+   "url": "https://autoblog.spidersweb.pl/francuski-hatchback-zostal-sedanem-nowy-garniturek-skroili-mu-na-wschodzie",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-25T06:50:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "32d0a0f6804d",
+   "title": "Zatrzymali mnie do kontroli trzeźwości na S2. Nie wiedziałem, że tempo jest tak błyskawiczne",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/jak-i-gdzie-policja-sprawdza-trzezwosc-kierowcow-zatrzymali-mnie-do-kontroli/3vzf0l2",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-25T06:37:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "03526c86cd7f",
+   "title": "Jeździłem Skodą Superb za ponad ćwierć miliona. Sam wybrałbym wersję tańszą o 92 tys. zł",
+   "url": "https://www.auto-swiat.pl/testy/testy-nowych-samochodow/jezdzilem-skoda-superb-za-262-tys-zl-tak-oszczedzilbym-92-tys-zl/dxxgrw9",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-25T06:30:00.000Z",
+   "makes": [
+    "skoda"
+   ],
+   "topics": []
+  },
+  {
+   "id": "ffb3f91026e9",
+   "title": "Przetestowałem BMW i3 Neue Klasse zimą. Zasięg imponuje, ale nie wszystko jest świetne",
+   "url": "https://www.auto-swiat.pl/testy/testy-nowych-samochodow/bmw-i3-neue-klasse-50-xdrive-test-zasieg-zima-zuzycie-energii-i-cena/pt136b8",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-25T06:01:00.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "730c5b5cb2b7",
+   "title": "Kiedy można usiąść za kierownicą po alkoholu? Jest prosty przelicznik",
+   "url": "https://autokult.pl/kiedy-mozna-usiasc-za-kierownica-po-alkoholu-jest-prosty-przelicznik,7364014649489888a",
+   "source": "autokult",
+   "lang": "pl",
+   "published": "2026-12-25T06:00:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "c44c6cff3a6c",
+   "title": "Alkomat pokazał 0,00. Posadzili ich za kierownicą i zaczęli liczyć błędy",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-alkomat-pokazal-0-00-dopiero-za-kierownica-zaczely-sie-probl,nId,23592612",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-25T05:50:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "c517d2111f12",
+   "title": "Który kierunkowskaz na takim skrzyżowaniu? Policjant wyjaśnia błąd kierowców",
+   "url": "https://motoryzacja.interia.pl/porady/znaki-drogowe/news-pierwszenstwo-lamane-a-kierunkowskaz-policjant-wyjasnia-zasa,nId,23592583",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-25T05:30:05.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "6ac3780c6dee",
+   "title": "Dwa Volvo XC60 i Audi Q5 w testach 100 tys. km. Mechanik musiał je rozebrać, żeby coś znaleźć",
+   "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/ktory-kilkuletni-suv-premium-jest-najlepszyvolvo-xc60-i-audi-q5-w-testach-100-tys-km/edszy5z",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-25T05:16:00.000Z",
+   "makes": [
+    "audi",
+    "volvo"
+   ],
+   "topics": [
+    "test"
+   ]
+  },
+  {
+   "id": "c33ebdf70368",
+   "title": "Podczas przeglądu auta sprawdzą spalanie. Rząd szykuje nowe przepisy",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-podczas-przegladu-auta-sprawdza-spalanie-rzad-szykuje-nowe-p,nId,23592346",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-25T05:00:05.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "c9e221506532",
+   "title": "Ograniczenie prędkości, które się nie kończy i ten znak kwadrat. Nie wpadnij w pułapkę mandatu",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/kiedy-ograniczenie-predkosci-sie-nie-konczy-to-min-znak-b-43-mandaty/zglc55e",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-25T04:55:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "694338137ff0",
+   "title": "Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?",
+   "url": "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-25T04:34:09.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": [],
+   "lead": "Two months ago, on October 24, I wrote “If Tesla’s Robotaxi Miles Keep Compounding at 20% a Week, the Math Gets Interesting Fast.” Tesla’s unsupervised Robotaxi miles were running at about 558,000 a…"
+  },
   {
    "id": "96cc27082a21",
    "title": "Tesla Delivers 1st Customer Cybercab Just Before Christmas",
@@ -10977,286 +11213,6 @@
    ],
    "topics": [],
    "lead": "The new Audi will be built at the Scout factory in Blythewood, South Carolina, using the body-on-frame off-road-capable platform Scout has already developed."
-  },
-  {
-   "id": "036677a3d7f8",
-   "title": "This Range Rover Restomod Packs A V12 And A Manual",
-   "url": "https://www.motor1.com/news/819256/range-rover-v12-coupe-restomod/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-17T20:30:00.000Z",
-   "makes": [
-    "land-rover"
-   ],
-   "topics": []
-  },
-  {
-   "id": "5c7ca60b2969",
-   "title": "Scout's Factory Will Also Build A Rugged Audi SUV",
-   "url": "https://insideevs.com/news/819255/scout-does-audi-factory-expansion/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-17T20:17:50.000Z",
-   "makes": [
-    "audi"
-   ],
-   "topics": []
-  },
-  {
-   "id": "262ae5ec8bc4",
-   "title": "Volvo wants to make charging your EV at home cheaper, with cash back",
-   "url": "https://electrek.co/2026/12/17/volvo-charging-ev-at-home-cheaper-with-cash-back/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-17T20:04:09.000Z",
-   "makes": [
-    "volvo"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Volvo wants to make charging your EV or PHEV at home more affordable by offering drivers cashback for plugging in."
-  },
-  {
-   "id": "d3a761e96a44",
-   "title": "After EU Ban, BYD Is Now Fighting JLR To Sell The Ti7 In The UK",
-   "url": "https://www.carscoops.com/2349745/byd-ti7-uk-ban/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-17T19:46:56.000Z",
-   "makes": [
-    "byd",
-    "jaguar",
-    "land-rover"
-   ],
-   "topics": [],
-   "lead": "JLR issued a cease and desist to block BYD from selling the Ti7 in the U.K., sparking a fierce home-turf court showdown over Defender design rights."
-  },
-  {
-   "id": "db74b97e174f",
-   "title": "Porsche Turns 911 GT3 Cup Into Ridiculous Rally Monster",
-   "url": "https://www.jalopnik.com/2349738/porsche-turns-911-gt3-cup-into-ridiculous-rally-monster/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-17T19:41:27.000Z",
-   "makes": [
-    "porsche"
-   ],
-   "topics": [
-    "motorsport"
-   ],
-   "lead": "Porsche Motorsport expects the Rally GT Kit to see action in more countries in 2027."
-  },
-  {
-   "id": "f691217937d3",
-   "title": "Ford Faces Five Class Action Suits Alleging It Withheld Information About Carbon Monoxide Leaks For Years",
-   "url": "https://www.jalopnik.com/2349730/ford-faces-five-class-action-suits-carbon-monoxide-leaks/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-17T19:35:59.000Z",
-   "makes": [
-    "ford"
-   ],
-   "topics": [
-    "test"
-   ],
-   "lead": "Ford first started reviewing the issue all the way back in January of 2023 and concluded that the defect \"did not pose an unreasonable risk to safety.\" Welp."
-  },
-  {
-   "id": "91209d2d7edc",
-   "title": "Czy kupiłbym chińskie auto? Spędziłem łącznie 210 dni z 30 modelami i nie mam wątpliwości",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/czy-kupilbym-chinskie-auto-po-jezdzie-25-modelami-nie-mam-juz-watpliwosci/wqs5q11",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-17T19:30:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "9511849c226e",
-   "title": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
-   "url": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-17T19:27:56.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [],
-   "lead": "Tesla says its driverless “Robotaxi” fleet has injured zero people. Count its crashes the way Waymo counts its own, and Tesla has two injury crashes. That puts the two companies at practically the…"
-  },
-  {
-   "id": "d213414ef644",
-   "title": "I Need A Bigger Crossover For Kids And Gear! What Car Should I Buy?",
-   "url": "https://www.jalopnik.com/2349685/need-bigger-crossover-kids-gear-wcsyb/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-17T19:25:00.000Z",
-   "makes": [
-    "lexus"
-   ],
-   "topics": [],
-   "lead": "Mark is from the Dallas area and has realised that while his kids are getting bigger, his small Lexus NX crossover is feeling a bit cramped."
-  },
-  {
-   "id": "3de5200ef1a9",
-   "title": "This game controller has a clutch, a handbrake and an H-pattern shifter",
-   "url": "https://www.motorsport.com/culture/news/this-home-built-handheld-controller-has-a-clutch-a-handbrake-and-an-h-pattern-shifter/10883550/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-17T19:05:02.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "413a0e0ed5f2",
-   "title": "Fred Vasseur’s shock exit sparks fresh questions over Ferrari’s 2027 F1 car",
-   "url": "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-17T19:00:04.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "257d27bc5864",
-   "title": "This Illinois Firm Is Building 700 HP Defender Restomods",
-   "url": "https://www.carscoops.com/2347294/monarch-land-rover-defender-100/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-17T19:00:00.000Z",
-   "makes": [
-    "land-rover"
-   ],
-   "topics": [],
-   "lead": "This custom-built luxury Defender will take you anywhere in the lap of luxury. It'll get there quickly, too, with a 700-hp LT4 V8 under the hood."
-  },
-  {
-   "id": "14907630a797",
-   "title": "Yozma launches IN 11 Pro e-dirt bike + $395 exclusive savings, Bluetti 1,005Wh Elite 100 Mini power station hits new $379 low, more",
-   "url": "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-17T19:00:00.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [
-    "launch",
-    "ev"
-   ],
-   "lead": "Leading out deals today is the exclusive pre-order launch deal for Yozma’s new IN 11 Pro Stunt-Ready Electric Dirt Bike with a FREE $50 bundle at $1,804 . Behind that we have two power station deals…"
-  },
-  {
-   "id": "c8af1c286404",
-   "title": "Nowe Renault Twingo dostało 2 gwiazdki w Euro NCAP. Wyjaśniamy, czy to wstyd",
-   "url": "https://autoblog.spidersweb.pl/renault-twingo-euro-ncap-dramat",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-17T18:58:00.000Z",
-   "makes": [
-    "renault"
-   ],
-   "topics": []
-  },
-  {
-   "id": "98067d8e4afb",
-   "title": "Nissan Leaf Base Model Canceled: Another Affordable EV Bites The Dust",
-   "url": "https://insideevs.com/news/819252/nissan-leaf-ev-cheapest-model-dead/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-17T18:45:54.000Z",
-   "makes": [
-    "nissan"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "1e634e7c0620",
-   "title": "The Electric Mercedes C-Class Is A Masterclass In Ride Quality",
-   "url": "https://insideevs.com/reviews/819242/mercedes-c-class-ev-review/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-17T18:44:17.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "bdfe0a03db84",
-   "title": "Pożyczyła córce samochód. Miesiąc później dostała pismo z rachunkiem od ubezpieczyciela",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/pozyczyla-corce-auto-kolizja-po-alkoholu-i-w-przeliczeniu-21-tys-zl-do-zwrotu/x60mrz8",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-17T18:33:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "57ffcc8b659d",
-   "title": "Peugeot Might Build An 805-HP, Street-Legal Rally Car",
-   "url": "https://www.motor1.com/news/819236/peugeot-et16-production-plans/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-17T18:30:00.000Z",
-   "makes": [
-    "peugeot"
-   ],
-   "topics": [
-    "ev",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "a477e8a7fabc",
-   "title": "Alex Bowman to drive No. 55 in 2027 Daytona 500 for Hendrick Motorsports",
-   "url": "https://www.motorsport.com/nascar-cup/news/alex-bowman-to-run-no-55-in-2027-daytona-500-for-hendrick-motorsports/10883554/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-17T18:25:11.000Z",
-   "makes": [
-    "chevrolet"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "76fb36b166ff",
-   "title": "Audi’s next SUV will have Scout DNA",
-   "url": "https://electrek.co/2026/12/17/audis-next-suv-scout-dna/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-17T18:22:54.000Z",
-   "makes": [
-    "audi"
-   ],
-   "topics": [],
-   "lead": "The upcoming SUV will combine Audi’s premium design and tech with the rugged, go-anywhere capability Scout is building its name around."
-  },
-  {
-   "id": "02f3bdfd4757",
-   "title": "Nowy Renault Megane E-Tech LFP ma większą baterię, szybciej się ładuje i jest tańszy. Na razie w innych krajach",
-   "url": "https://elektrowoz.pl/auta/nowy-renault-megane-e-tech-lfp-ma-wieksza-baterie-szybciej-sie-laduje-i-jest-tanszy-na-razie-w-innych-krajach/",
-   "source": "elektrowoz",
-   "lang": "pl",
-   "published": "2026-12-17T18:14:32.000Z",
-   "makes": [
-    "renault"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Renault oficjalnie wprowadziło do sprzedaży nowe Renault Megane E-Tech Electric. Z punktu widzenia użytkownika najważniejsza zmiana to wzrost pojemności baterii z..."
   }
  ]
 }
