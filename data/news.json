@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T17:44:56.083Z",
+ "generatedAt": "2026-12-25T22:52:58.487Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -18,8 +18,9 @@
   },
   {
    "id": "elektrowoz",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "autokult",
@@ -70,7 +71,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 137
+   "count": 128
   },
   {
    "id": "motor1",
@@ -89,6 +90,170 @@
   }
  ],
  "items": [
+  {
+   "id": "e3e88c9f911a",
+   "title": "This 1,000-HP Supercharged Cadillac Escalade Is Limited To Just 50 Units",
+   "url": "https://www.motor1.com/news/820057/cadillac-escalade-sxr-power/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-25T22:00:00.000Z",
+   "makes": [
+    "cadillac"
+   ],
+   "topics": []
+  },
+  {
+   "id": "c841c5d263ef",
+   "title": "DirtFish At Willow Springs Brings The Pure Euphoria Of Rally Driving To California",
+   "url": "https://www.jalopnik.com/2355845/dirtfish-willow-springs-rally-school-southern-california-review/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-25T21:45:00.000Z",
+   "makes": [],
+   "topics": [
+    "motorsport"
+   ],
+   "lead": "I came away from my brief DirtFish experience with a much better level of car control, especially on dirt but also in ways that apply to other forms of driving."
+  },
+  {
+   "id": "9d68c87fa1cb",
+   "title": "Turn Your Ford F-150 Into A 725-HP Sleeper With Roush's $10,000 Supercharger",
+   "url": "https://www.carscoops.com/2350401/ford-f-150-roush-supercharger-kit/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-25T21:00:00.000Z",
+   "makes": [
+    "ford"
+   ],
+   "topics": [],
+   "lead": "Anyone interested in adding massive power to their Coyote-powered Ford F-150, without shouting about it, needs to have a look at the Roush 725-hp kit."
+  },
+  {
+   "id": "7553563fa1fb",
+   "title": "Zrobiliśmy Test Jakości. Porównaliśmy VW i Skodę. Aż 12 pkt różnicy",
+   "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/skoda-czy-volkswagen-ktora-marka-jest-bardziej-niezawodna-raport-2026/2k3z2xv",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-25T20:01:00.000Z",
+   "makes": [
+    "skoda",
+    "volkswagen"
+   ],
+   "topics": [
+    "test"
+   ]
+  },
+  {
+   "id": "f0a91178de26",
+   "title": "China Records 10.8 Million Vehicle Recalls In 2026, Tesla Accounts For 53 Percent",
+   "url": "https://www.motor1.com/news/820053/china-recall-figure-explained/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-25T20:00:00.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": [
+    "recall"
+   ]
+  },
+  {
+   "id": "beef70881910",
+   "title": "How The Largest Pre-Nuclear Explosion In History Led To A Christmas Tradition Between The U.S. And Canada",
+   "url": "https://www.jalopnik.com/2354917/largest-pre-nuclear-explosion-let-to-christmas-tradition-between-us-and-canada/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-25T19:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "From one of the worst moments in our shared history, something good and enduring was created."
+  },
+  {
+   "id": "c1a1bf1cb31b",
+   "title": "Ograniczenia prędkości w Polsce. Te różnice zaskakują kierowców",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/ograniczenia-predkosci-w-polsce-dla-aut-osobowych-te-roznice-zaskakuja-kierowcow/8vhve0e",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-25T19:22:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "6c8b33e91f8c",
+   "title": "Które kilkuletnie kombi jest najlepsze? Porównałem Volvo V60, BMW serii 3 i Audi A4",
+   "url": "https://www.auto-swiat.pl/testy/testy-nowych-samochodow/ktore-kilkuletnie-kombi-jest-najlepsze-volvo-v60-bmw-serii-3-i-audi-a4-test/1q90941",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-25T19:02:00.000Z",
+   "makes": [
+    "audi",
+    "bmw",
+    "volvo"
+   ],
+   "topics": [
+    "test",
+    "ev"
+   ]
+  },
+  {
+   "id": "63f4f00b28b8",
+   "title": "A London Streetwear Brand Just Put Its Stamp On A One-Off Bentley Continental GT Speed",
+   "url": "https://www.carscoops.com/2350393/bentley-continental-gt-speed-convertible-picante/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-25T19:00:00.000Z",
+   "makes": [
+    "bentley"
+   ],
+   "topics": [],
+   "lead": "Though Bentley has previously collaborated with this London streetwear brand on apparel, this one-off is the first time the pair have developed a car."
+  },
+  {
+   "id": "ab365c902af7",
+   "title": "Pięć pytań dla kierowców. Przy trzecim może się zacząć rodzinna kłótnia",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-masz-prawo-jazdy-od-20-lat-sprobuj-odpowiedziec-na-piec-pyta,nId,23592772",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-25T18:23:14.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "a841a41b5441",
+   "title": "Elektryk czy hybryda plug-in? Porównałem dwie wersje Mercedesa GLC i mam swojego faworyta",
+   "url": "https://www.auto-swiat.pl/testy/testy-nowych-samochodow/elektryk-czy-hybryda-plug-in-porownalem-dwie-wersje-mercedesa-glc/y2zfl1c",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-25T18:09:00.000Z",
+   "makes": [
+    "mercedes-benz"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "20059788ff72",
+   "title": "Ile można przejechać, gdy komputer pokazuje 0 km? Jeździli aż zgasły silniki",
+   "url": "https://motoryzacja.interia.pl/porady/news-ile-mozna-przejechac-z-zasiegiem-0-km-sprawdzili-to-na-hamow,nId,23592732",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-25T18:00:05.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "649400e50120",
+   "title": "Michael Schumacher's One-Of-A-Kind Bugatti EB110 Is Heading To Auction",
+   "url": "https://www.motor1.com/news/820052/michael-schumacher-bugatti-eb110-auction/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-25T18:00:00.000Z",
+   "makes": [
+    "bugatti"
+   ],
+   "topics": []
+  },
   {
    "id": "1539d70bb9b9",
    "title": "1970 Camaro Z28 For Sale With 24,945 Miles Shown Is LT1 350 Powered Survivor",
@@ -11047,153 +11212,6 @@
    "source": "elektromobilni",
    "lang": "pl",
    "published": "2026-12-18T09:00:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "f8f61b44de3e",
-   "title": "Nissan Is Bringing A Flashy Z And A Nismo-Accessorized Skyline To Tokyo Auto Salon",
-   "url": "https://www.motor1.com/news/819300/nissan-tokyo-auto-salon-2027/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-18T09:00:00.000Z",
-   "makes": [
-    "nissan"
-   ],
-   "topics": []
-  },
-  {
-   "id": "a8073eb91324",
-   "title": "A4 Katowice - Kraków z nową organizacją ruchu. Powodem brak opłat",
-   "url": "https://autokult.pl/a4-katowice-krakow-z-nowa-organizacja-ruchu-powodem-brak-oplat,7362899362990368a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-18T08:58:48.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "ff59e8de6b6b",
-   "title": "Koniec z papierami przy rejestracji auta. Senat podjął decyzję",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-koniec-z-papierami-przy-rejestracji-auta-senat-podjal-decyzj,nId,23590027",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-18T08:58:18.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "0e67c2545a6e",
-   "title": "Mandaty za parkowanie mają wzrosnąć trzykrotnie. To może nie wystarczyć",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-300-zl-za-parkowanie-to-za-malo-inicjator-zmian-mowi-o-1000,nId,23589372",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-18T08:55:39.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "f447493c64e5",
-   "title": "Influencerka makowkamusic straciła prawo jazdy. Wyliczamy, za co dostała 25 punktów",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/influencerka-makowkamusic-stracila-prawo-jazdy-za-co-dostala-25-punktow/b9vlymy",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-18T08:44:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "211bc01f4084",
-   "title": "Nissan Just Killed The Cheapest Leaf",
-   "url": "https://www.motor1.com/news/819301/2027-nissan-leaf-cheapest-trim/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-18T08:30:00.000Z",
-   "makes": [
-    "nissan"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "0d48c498d57b",
-   "title": "GM EV Drivers Get Seamless Access To Over 2,300 New Fast Chargers",
-   "url": "https://insideevs.com/news/819309/chevrolet-cadillac-gmc-ev-seamless-red-e-charging/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-18T08:24:53.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "0919c51cb1b0",
-   "title": "BMW serii 3 o 69 500 zł taniej. Ludzie mylnie ślinią się do 330i",
-   "url": "https://autoblog.spidersweb.pl/bmw-serii-3-nowa-cena-promocja",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-18T08:22:00.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": []
-  },
-  {
-   "id": "3ebcafd7af72",
-   "title": "Warszawa montuje betonowe progi zwalniające. Kierowcy poczują różnicę",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/warszawa-montuje-betonowe-progi-zwalniajace-co-to-takiego/zjxfq47",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-18T08:21:35.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "9f431a19fef2",
-   "title": "Stellantis znów wstrzymuje produkcję. Tym razem w Europie",
-   "url": "https://autokult.pl/stellantis-znow-wstrzymuje-produkcje-tym-razem-w-europie,7362888769841408a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-18T08:01:02.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "64b7aadec637",
-   "title": "Electric BMW M3 Ditches Camo In New Teaser Ahead Of January Debut",
-   "url": "https://www.motor1.com/news/819295/electric-bmw-m3-teaser-design/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-18T08:00:00.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": [
-    "launch",
-    "ev"
-   ]
-  },
-  {
-   "id": "3c786a7051e5",
-   "title": "Porsche Experience – suma doświadczeń",
-   "url": "https://autokult.pl/porsche-experience-suma-doswiadczen,7362647926372608a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-18T07:47:44.000Z",
-   "makes": [
-    "porsche"
-   ],
-   "topics": []
-  },
-  {
-   "id": "7d20313a4ed7",
-   "title": "Chińskie samochody na celowniku USA. Senat chce zamknąć im rynek na lata",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-chinskie-samochody-na-celowniku-usa-senat-chce-zamknac-im-ry,nId,23589717",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-18T07:41:44.000Z",
    "makes": [],
    "topics": []
   }
