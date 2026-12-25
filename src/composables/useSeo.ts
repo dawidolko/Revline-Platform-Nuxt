@@ -68,7 +68,14 @@ export function useSeo(input: SeoInput | (() => SeoInput)) {
         { property: 'og:image', content: image, key: 'og:image' },
         { property: 'og:image:width', content: '1200', key: 'og:image:width' },
         { property: 'og:image:height', content: '630', key: 'og:image:height' },
-        { property: 'og:image:alt', content: 'Revline', key: 'og:image:alt' },
+        {
+          property: 'og:image:alt',
+          content:
+            locale.value === 'pl'
+              ? 'Strona główna Revline: wiadomości motoryzacyjne i wycofania z licznikami źródeł'
+              : 'The home page of Revline in Polish: motoring news and recalls with counts of its sources',
+          key: 'og:image:alt',
+        },
         {
           property: 'og:locale',
           content: locale.value === 'en' ? 'en_GB' : 'pl_PL',

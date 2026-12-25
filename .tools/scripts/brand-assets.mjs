@@ -1,7 +1,10 @@
 /*
  * Generates the brand assets from one SVG definition: favicons, the Apple and
- * PWA icons, the Open Graph image and the README banner. The generated files
- * are committed, so a normal build never runs this.
+ * PWA icons and the README banner. The generated files are committed, so a
+ * normal build never runs this.
+ *
+ * The picture of shared links (public/og-default.png) is not drawn here: standard/share in
+ * github.com/dawidolko/dawidolko photographs the site and adds the band.
  *
  *   node .tools/scripts/brand-assets.mjs
  */
@@ -69,12 +72,8 @@ header.writeUInt16LE(32, 12);
 header.writeUInt32LE(ico.length, 14);
 header.writeUInt32LE(22, 18);
 await writeFile(join(publicDir, 'favicon.ico'), Buffer.concat([header, ico]));
-const og = card(1200, 630, 'Motoring news, recalls and your garage');
-await sharp(Buffer.from(og), { density: 144 })
-  .resize(1200, 630)
-  .png({ compressionLevel: 9 })
-  .toFile(join(publicDir, 'og-default.png'));
-await sharp(Buffer.from(og), { density: 144 })
+const banner = card(1200, 630, 'Motoring news, recalls and your garage');
+await sharp(Buffer.from(banner), { density: 144 })
   .resize(1200, 630)
   .webp({ quality: 88 })
   .toFile(join(bannerDir, 'banner.webp'));
