@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Shared links have a new picture: the page itself above a band with the logo, the name and the address.
+- Production dates that the EU registry glues into one string (the Ligier recall, for example) stand on separate lines.
 
 ## 1.3.1 (2026-12-25)
 

@@ -14,6 +14,7 @@ import {
   SAFETY_GATE_FALLBACK as EU_FALLBACK,
   safeHref,
 } from '#shared/safe-url';
+import { productionPeriods } from '#shared/production';
 import type { MatchKind } from '#shared/match';
 import type { Recall } from '#shared/types';
 
@@ -29,6 +30,7 @@ const usModels = computed(() => (props.recall.source === 'us' ? props.recall.mod
 const level = computed(() => terms.level(props.recall));
 const country = computed(() => terms.country(props.recall));
 const components = computed(() => terms.components(props.recall));
+const periods = computed(() => [...new Set(productionPeriods(props.recall.production ?? ''))]);
 const serious = computed(() => /serious/i.test(props.recall.level ?? ''));
 </script>
 
@@ -80,7 +82,9 @@ const serious = computed(() => /serious/i.test(props.recall.level ?? ''));
         </div>
         <div v-if="recall.production" class="spec">
           <dt>{{ t('recall.production') }}</dt>
-          <dd>{{ recall.production }}</dd>
+          <dd>
+            <span v-for="period in periods" :key="period" class="spec-period">{{ period }}</span>
+          </dd>
         </div>
         <div v-if="recall.units" class="spec">
           <dt>{{ t('recall.units') }}</dt>
@@ -252,6 +256,10 @@ const serious = computed(() => /serious/i.test(props.recall.level ?? ''));
   font-weight: 600;
   font-size: 0.95rem;
   overflow-wrap: anywhere;
+}
+
+.spec-period {
+  display: block;
 }
 
 .spec-serious dd {
