@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T22:52:58.487Z",
+ "generatedAt": "2026-12-26T02:59:24.288Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -18,9 +18,8 @@
   },
   {
    "id": "elektrowoz",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "autokult",
@@ -90,6 +89,33 @@
   }
  ],
  "items": [
+  {
+   "id": "f62a438b6fd3",
+   "title": "This Porsche 911 Turbo Looks Like A Ferrari Testarossa In Disguise",
+   "url": "https://www.motor1.com/news/820061/porsche-969-turbo-rinspeed-storia/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-26T02:00:00.000Z",
+   "makes": [
+    "ferrari",
+    "porsche"
+   ],
+   "topics": [
+    "test"
+   ]
+  },
+  {
+   "id": "6df85a4deacd",
+   "title": "Mom Surprises Son With Dream Corvette Cleaned After Years",
+   "url": "https://www.motor1.com/news/820060/1981-chevrolet-corvette-restoration/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-26T00:00:00.000Z",
+   "makes": [
+    "chevrolet"
+   ],
+   "topics": []
+  },
   {
    "id": "e3e88c9f911a",
    "title": "This 1,000-HP Supercharged Cadillac Escalade Is Limited To Just 50 Units",
@@ -11190,30 +11216,6 @@
    "topics": [
     "ev"
    ]
-  },
-  {
-   "id": "a03d45788a51",
-   "title": "Key Ferrari F1 engineer Matteo Togninalli departs Maranello",
-   "url": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-18T09:16:42.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "1b91e7148310",
-   "title": "Ograniczenie prędkości na A2. 70 km/h na 92 km. GDDKiA wyjaśnia",
-   "url": "https://elektromobilni.pl/ograniczenie-predkosci-na-a2-70-kmh-gddkia/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-18T09:00:00.000Z",
-   "makes": [],
-   "topics": []
   }
  ]
 }
