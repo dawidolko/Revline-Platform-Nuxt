@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T02:59:24.288Z",
+ "generatedAt": "2026-12-26T09:56:12.294Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -18,8 +18,9 @@
   },
   {
    "id": "elektrowoz",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "autokult",
@@ -89,6 +90,155 @@
   }
  ],
  "items": [
+  {
+   "id": "a701e06e6d79",
+   "title": "Honda reveals why its \"unique technology\" no longer worked under F1's new rules",
+   "url": "https://www.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10884961/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-26T09:30:31.000Z",
+   "makes": [
+    "aston-martin",
+    "cadillac",
+    "honda"
+   ],
+   "topics": [
+    "launch",
+    "motorsport"
+   ]
+  },
+  {
+   "id": "3b1bba803741",
+   "title": "Ważna droga na wschodzie Polski. Kolejny odcinek S17 w realizacji, ale są też problemy",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/wazna-droga-na-wschodzie-polski-kolejny-odcinek-s17-w-realizacji-ale-sa-tez-problemy/2y3b777",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-26T09:10:36.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "e15c582526a5",
+   "title": "Elektryk za 450 zł miesięcznie? Leasing społeczny może trafić do Polski",
+   "url": "https://elektromobilni.pl/elektryk-za-450-zl-leasing-spoleczny-w-polsce/",
+   "source": "elektromobilni",
+   "lang": "pl",
+   "published": "2026-12-26T09:00:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "e69d0d7c7f5e",
+   "title": "Sypią się skargi na chińskie akumulatory. 15 tys. skarg w 10 miesięcy",
+   "url": "https://autoblog.spidersweb.pl/sypia-sie-skargi-na-chinskie-akumulatory-15-tys-skarg-w-10-miesiecy",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-26T08:58:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "323d9e96c2a6",
+   "title": "Miał zastąpić Autosana H9. Nie zastąpił, a świat zdążył o nim już zapomnieć",
+   "url": "https://autoblog.spidersweb.pl/autosan-h10-nastepca-h9",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-26T08:01:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "c7661d590d93",
+   "title": "Bilans pierwszego dnia świąt. Prawie 200 nietrzeźwych, 5 ofiar śmiertelnych",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-bilans-pierwszego-dnia-swiat-prawie-200-nietrzezwych-5-ofiar,nId,23592858",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-26T07:55:36.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "e641c67ad6b8",
+   "title": "Nie lubisz zmieniać aut? Wybierz jedną z tych trzech marek, to stracisz powody",
+   "url": "https://www.auto-swiat.pl/uzywane/jakie-samochody-uzywane-sie-nie-psuja-mechanicy-polecaja-trzy-marki/rrchrmv",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-26T06:10:00.000Z",
+   "makes": [
+    "toyota"
+   ],
+   "topics": []
+  },
+  {
+   "id": "fc5866f62a72",
+   "title": "Stał na czerwonym i odebrał telefon. Sąd nie miał wątpliwości",
+   "url": "https://motoryzacja.interia.pl/porady/przepisy-drogowe/news-czy-mozna-korzystac-z-telefonu-na-czerwonym-swietle-policjan,nId,23592757",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-26T05:45:04.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "af3352213182",
+   "title": "Wybrałem najciekawsze chińskie SUV-y z wyprzedaży rocznika. Nie brakuje cenowych niespodzianek",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/wybralem-chinskie-suv-y-z-wyprzedazy-rocznika-nie-brakuje-niespodzianek/h51pcbz",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-26T05:20:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "bfedf76175a6",
+   "title": "Zajął lewy pas i jedzie 110 km/h. Co mogę zrobić zgodnie z prawem?",
+   "url": "https://motoryzacja.interia.pl/porady/przepisy-drogowe/news-wyprzedzanie-prawym-pasem-na-autostradzie-czy-potrzeba-trzec,nId,23592704",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-26T05:15:03.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "ce1736add94e",
+   "title": "18 kierowców dziennie traci prawo jazdy. Nowe przepisy zbierają żniwo",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-18-kierowcow-dziennie-traci-prawo-jazdy-nowe-przepisy-zbiera,nId,23592410",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-26T05:00:03.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "eec07c90e87d",
+   "title": "Nawet nie wiedział, że wyprzedza – wpadł mandat 1500 zł i 15 punktów karnych. Pułapka w przepisach?",
+   "url": "https://www.auto-swiat.pl/porady/nieswiadome-wyprzedzanie-przed-przejsciem-dla-pieszych-mandat-i-punkty-karne/jz2egqf",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-26T04:55:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "037e0940180f",
+   "title": "Japan-China Automotive Venture Sets EV Kei Car for 2027 launch",
+   "url": "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-26T03:46:00.000Z",
+   "makes": [
+    "chery"
+   ],
+   "topics": [
+    "launch",
+    "ev"
+   ],
+   "lead": "Launched on Christmas Day, Chery-backed EMT prepares is dedicated electric kei car for Japan, targets gasoline-car pricing CHRISTMAS Day was specifically chosen by the automotive venture backed by…"
+  },
   {
    "id": "f62a438b6fd3",
    "title": "This Porsche 911 Turbo Looks Like A Ferrari Testarossa In Disguise",
@@ -11058,164 +11208,6 @@
    "published": "2026-12-18T10:30:00.000Z",
    "makes": [],
    "topics": []
-  },
-  {
-   "id": "26fa98ab9e3f",
-   "title": "Maserati Honors The Birdcage Race Car With Special GT2 Duo",
-   "url": "https://www.motor1.com/news/819333/maserati-gt2-birdcage-livery/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-18T10:30:00.000Z",
-   "makes": [
-    "maserati"
-   ],
-   "topics": []
-  },
-  {
-   "id": "a962960662e2",
-   "title": "Niedawno Volkswagen wskrzesił tę markę. Teraz zbudują SUV-a Audi",
-   "url": "https://autoblog.spidersweb.pl/audi-scout-terenowka-klasa-g-potwierdzona",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-18T10:22:00.000Z",
-   "makes": [
-    "audi",
-    "volkswagen"
-   ],
-   "topics": []
-  },
-  {
-   "id": "8777a5497b8f",
-   "title": "Gianpiero Lambiase names the one F1 radio call he regrets with Max Verstappen",
-   "url": "https://www.motorsport.com/f1/news/lambiase-names-the-one-radio-call-he-regrets-with-verstappen/10883585/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-18T10:12:07.000Z",
-   "makes": [
-    "mclaren"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "8b7a0e8c5672",
-   "title": "Audi chce skanować mózgi pasażerów. Będą czytać w myślach \"dla komfortu i bezpieczeństwa\"",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/audi-chce-skanowac-mozgi-pasazerow-nowy-patent-budzi-kontrowersje/z8htcdw",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-18T10:05:00.000Z",
-   "makes": [
-    "audi"
-   ],
-   "topics": []
-  },
-  {
-   "id": "61efbb4a0c46",
-   "title": "Droższe paliwo na święta. Są najnowsze prognozy",
-   "url": "https://autokult.pl/drozsze-paliwo-na-swieta-sa-najnowsze-prognozy,7362916708227456a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-18T10:01:38.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "7f0165b91b10",
-   "title": "Mazda Recalls RX-8 And Speed6 Over Takata Airbags",
-   "url": "https://www.carscoops.com/2348955/mazda-rx-8-speed6-takata-airbag-recall/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-18T10:00:00.000Z",
-   "makes": [
-    "mazda"
-   ],
-   "topics": [
-    "recall"
-   ],
-   "lead": "More than 142,000 older Mazdas are being recalled over Takata airbags. The RX-8 and MazdaSpeed6 aren't the only models owners will want to check."
-  },
-  {
-   "id": "9dffa5af1acf",
-   "title": "Spyker Has Sold Its First Car For Cryptocurrency",
-   "url": "https://www.motor1.com/news/819326/spyker-c8-preliator-crypto-payment/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-18T10:00:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "88177c68a8e6",
-   "title": "Kierowcy mają dość jazdy 70 km/h po A2. Drogowcy tłumaczą się z ograniczeń",
-   "url": "https://motoryzacja.interia.pl/polskie-drogi/news-kierowcy-maja-dosc-jazdy-70-km-h-po-a2-drogowcy-tlumacza-sie,nId,23590059",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-18T09:57:07.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "b84b9aaa1f19",
-   "title": "Porsche Couldn’t Hold Off China At The Nurburgring For Long",
-   "url": "https://insideevs.com/news/819329/denza-byd-nurburgring-lap-record/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-18T09:32:22.000Z",
-   "makes": [
-    "byd",
-    "porsche"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "def97d55e233",
-   "title": "Scout's Electric Trucks Could Have A Backup Plan For A Dead Battery",
-   "url": "https://www.motor1.com/news/819305/scout-ev-battery-failure-patents/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-18T09:30:00.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "9ca5809ee8a5",
-   "title": "Posypią się prawa jazdy. Wielka akcja policji w ten weekend",
-   "url": "https://autokult.pl/posypia-sie-prawa-jazdy-wielka-akcja-policji-w-ten-weekend,7362907131271520a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-18T09:22:16.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "ac49d09d4b89",
-   "title": "Policja zobaczyła, co zrobili na autostradzie. \"Łatwo ich znajdziemy\"",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/czechy-kierowcy-jechali-pod-prad-autostrada-d1-policja-znajdziemy-ich/rs8051q",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-18T09:22:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "40bb5a57d8df",
-   "title": "Hyundai EV Drivers Get Seamless Access To Over 20,000 Tesla Superchargers In Europe",
-   "url": "https://insideevs.com/news/819330/tesla-supercharger-europe-charge-myhyundai/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-18T09:18:37.000Z",
-   "makes": [
-    "hyundai",
-    "tesla"
-   ],
-   "topics": [
-    "ev"
-   ]
   }
  ]
 }
