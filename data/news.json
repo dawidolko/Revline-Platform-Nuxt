@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T16:23:38.956Z",
+ "generatedAt": "2026-12-26T20:52:46.932Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -70,7 +70,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 127
+   "count": 126
   },
   {
    "id": "motor1",
@@ -89,6 +89,263 @@
   }
  ],
  "items": [
+  {
+   "id": "12f425901fce",
+   "title": "Jeździsz przepisowo, a policja i tak może cię zatrzymać. Znaczenie ma marka auta",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/jakie-auta-policja-czesciej-zatrzymuje-do-kontroli-drogowej-sa-konkretne-marki/dcfm8d5",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-26T20:01:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "0cecd8512a33",
+   "title": "Bernie Collins credits Laurent Mekies with transforming Red Bull’s fortunes",
+   "url": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-26T20:00:04.000Z",
+   "makes": [
+    "aston-martin",
+    "mercedes-benz"
+   ],
+   "topics": [
+    "test",
+    "motorsport"
+   ]
+  },
+  {
+   "id": "ea8ed8092cb7",
+   "title": "Toyota Land Cruisers Are Expensive, But These Alternatives Cost Much Less",
+   "url": "https://www.carscoops.com/2351675/toyota-land-cruisers-expensive-alternatives-cheaper/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-26T20:00:00.000Z",
+   "makes": [
+    "toyota"
+   ],
+   "topics": [],
+   "lead": "The Toyota Land Cruiser is an iconic, but pricey, off-roader. Fortunately, there's a whole range of alternatives in SUV, pickup truck, and even crossover form."
+  },
+  {
+   "id": "af0476ed3dbe",
+   "title": "How Terrible Of An Idea Is It To Drive On Winter Tires All Year?",
+   "url": "https://www.jalopnik.com/2356110/how-terrible-idea-driving-winter-tires-all-year/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-26T19:05:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Winter tires use softer compounds and special tread to provide better grip, but applying the same logic to warm weather can be a big mistake."
+  },
+  {
+   "id": "767a4db8fc06",
+   "title": "Nowa rzeczywistość już tu jest. Dzieci jeździły same taksówkami autonomicznymi, Waymo zapłaci gigantyczną karę",
+   "url": "https://elektrowoz.pl/transport/nowa-rzeczywistosc-juz-tu-jest-dzieci-jezdzily-same-taksowkami-autonomicznymi-waymo-zaplaci-gigantyczna-kare/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2026-12-26T19:02:51.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "My się jeszcze zastanawiamy, czy mielibyśmy odwagę wysłać gdzieś dzieci autonomicznym pojazdem bez opiekuna, tymczasem w Kalifornii (Stany Zjednoczone) już to..."
+  },
+  {
+   "id": "b5cb84e8b5b3",
+   "title": "Wypił piwo bezalkoholowe \"alk. do 0,5 proc.\" i alkomat pokazał promile. Spokojnie",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/nie-pilem-a-wydmuchalem-promile-co-robic-jesli-jestes-niewinny-nic-sie-nie-stanie/0fr36ky",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-26T19:02:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "1eacc1be1082",
+   "title": "Why California Banned Lead Wheel Weights (And What Replaced Them)",
+   "url": "https://www.carscoops.com/2351676/california-lead-wheel-weight-ban-explained/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-26T19:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "If your wheel weights tend to disappear often, you might have California's lead weight ban to thank for that. The alternatives have not been the same."
+  },
+  {
+   "id": "cba01ff5ad68",
+   "title": "Najtańsze nowe samochody na koniec roku. Pisz list do sprzedawcy",
+   "url": "https://autoblog.spidersweb.pl/najtansze-nowe-samochody-na-koniec-roku-pisz-list",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-26T18:54:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "a7a64df043d4",
+   "title": "Widziałem na własne oczy crash test trzech Volvo. Manekiny były niewzruszone",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/czy-volvo-sa-bezpieczne-na-wlasne-oczy-widzialem-crash-test-trzech-samochodow/59jk55j",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-26T18:45:00.000Z",
+   "makes": [
+    "volvo"
+   ],
+   "topics": [
+    "test"
+   ]
+  },
+  {
+   "id": "ad0455ab1264",
+   "title": "How To Set Up Security Cameras In Your Car That Won't Drain Your Battery",
+   "url": "https://www.jalopnik.com/2355413/how-to-set-up-car-security-cameras-without-draining-battery/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-26T18:25:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "A security dashcam sounds great - until you realize that keeping it going when the car is off can empty your car's battery. Here's how to solve the problem."
+  },
+  {
+   "id": "632ab3b008bb",
+   "title": "To jedno z najtrwalszych aut w historii. Pewien egzemplarz ma ponad 7 mln km przebiegu",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/mercedes-w-123-konczy-50-lat-jednym-z-aut-przejechano-ponad-7-mln-km/nvd8yfw",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-26T18:01:00.000Z",
+   "makes": [
+    "mercedes-benz"
+   ],
+   "topics": [
+    "launch"
+   ]
+  },
+  {
+   "id": "995b4f9123f4",
+   "title": "Why 2003-2004 Ford Mustang SVT Cobras Are Rising In Value",
+   "url": "https://www.carscoops.com/2351678/why-2003-2004-terminator-new-edge-ford-mustang-svt-cobra-rising-value/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-26T18:00:00.000Z",
+   "makes": [
+    "ford"
+   ],
+   "topics": [
+    "launch"
+   ],
+   "lead": "Ford's American pony galloped past the competition when the Mustang SVT Cobra debuted in the '90s. From there it was just an exercise of improving on greatness."
+  },
+  {
+   "id": "50927507549c",
+   "title": "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open",
+   "url": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-26T17:48:12.000Z",
+   "makes": [
+    "mclaren"
+   ],
+   "topics": [
+    "test",
+    "motorsport"
+   ]
+  },
+  {
+   "id": "6c7bf9364032",
+   "title": "Porsche wyłącza aplikację w Taycanie z 2024 roku. Na razie drobnostka, prognoza pogody. Oszczędności, oszczędności?",
+   "url": "https://elektrowoz.pl/tech/porsche-wylacza-aplikacje-w-taycanie-z-2024-roku-na-razie-drobnostka-prognoza-pogody-oszczednosci-oszczednosci/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2026-12-26T17:27:15.000Z",
+   "makes": [
+    "porsche"
+   ],
+   "topics": [],
+   "lead": "Jeden z nabywców stosunkowo nowego Porsche Taycan 4S został zaskoczony informacją, że fabryczna aplikacja pogody w jego samochodzie przestanie działać. Zdziwił..."
+  },
+  {
+   "id": "6941c88d5332",
+   "title": "Zasada trzech sekund przy znaku STOP. Tak unikniesz mandatu",
+   "url": "https://motoryzacja.interia.pl/porady/news-zasada-trzech-sekund-przy-znaku-stop-tak-unikniesz-mandatu,nId,23592543",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-26T17:25:03.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "db79c823be4f",
+   "title": "Why Retrofitting Navy Ford-Class Carriers With Steam Catapults Would Be Too Expensive",
+   "url": "https://www.jalopnik.com/2355304/converting-navy-ford-class-carriers-to-steam-too-expensive/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-26T17:25:00.000Z",
+   "makes": [
+    "ford"
+   ],
+   "topics": [],
+   "lead": "President Donald Trump wants the U.S. Navy to abandon its carriers' electromagnetic catapults and return to steam technology. Here's why the bill would be high."
+  },
+  {
+   "id": "857eac2d9527",
+   "title": "1969 Pontiac GTO Judge For Sale With 23,218 Miles Shown Wraps 400 V8 And 4-Speed Stick In Carousel Red",
+   "url": "https://www.jalopnik.com/2354712/1969-pontiac-gto-judge-ram-air-for-sale-400-v8-4-speed-manual-fully-restored/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-26T17:15:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "The Pontiac GTO Judge made up only a small percentage of GTO production in the late 1960s and early '70s, but went a long way toward making the model's image."
+  },
+  {
+   "id": "dc91ed6d5e3b",
+   "title": "707-HP Dodge Challenger Hellcat Now Costs As Little As A Hyundai Santa Fe, Terrifyingly",
+   "url": "https://www.jalopnik.com/2356083/707-hp-dodge-challenger-hellcat-costs-same-hyundai-santa-fe/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-26T17:05:00.000Z",
+   "makes": [
+    "dodge",
+    "hyundai"
+   ],
+   "topics": [],
+   "lead": "Depreciation has finally done its thing and made this 700-horsepower supercharged monster as cheap as a new midsize economy SUV. Here's what that really means."
+  },
+  {
+   "id": "08761b122ca3",
+   "title": "Alpina's B6 3.5 S Was The Real OG M3",
+   "url": "https://www.carscoops.com/2351542/alpina-b6-3-5-s-bmw-e30-m3/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-26T17:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Unlike the standard 3 Series-based Alpina B6, the 1-of-62 B6 3.5 S used an E30 M3 chassis and swapped in a 3.5-liter inline-six for serious extra muscle."
+  },
+  {
+   "id": "0037df4545f4",
+   "title": "Ciekawy Żuk trafił na sprzedaż. To przedostatni wyprodukowany egzemplarz",
+   "url": "https://autoblog.spidersweb.pl/przedostatni-zuk-na-sprzedaz",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-26T16:45:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "cec455fbfded",
+   "title": "Mandat za nowe wykroczenie. Rząd zmieni przepisy o straży miejskiej",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-mandat-za-nowe-wykroczenie-rzad-zmieni-przepisy-o-strazy-mie,nId,23592223",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-26T16:35:02.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
   {
    "id": "62663fead2b2",
    "title": "Why Some Traffic Lights Have Dramatically Different Timing For Yellow",
@@ -10942,275 +11199,6 @@
    ],
    "topics": [
     "ev"
-   ]
-  },
-  {
-   "id": "017fd40fbb7b",
-   "title": "Obiektywnie to trzy najlepsze SUV-y w 2026 r. Wyróżniłem jeszcze jednego",
-   "url": "https://www.auto-swiat.pl/testy/porownania-samochodow/najlepsze-suv-y-2026-to-jedyny-taki-obiektywny-ranking-nowych-suv-ow/8tm0ezm",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-18T14:57:00.000Z",
-   "makes": [
-    "skoda",
-    "toyota",
-    "volvo"
-   ],
-   "topics": []
-  },
-  {
-   "id": "0b91aa89f51f",
-   "title": "Why Ferrari feels its final F1 upgrade was 'unnecessary' and could cost the team in 2027",
-   "url": "https://www.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883580/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-18T14:54:34.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "0e5ea7259e8e",
-   "title": "Misconceptions About Transport Are An Effective Lobby",
-   "url": "https://cleantechnica.com/2026/12/18/misconceptions-about-transport-are-an-effective-lobby/",
-   "source": "cleantechnica",
-   "lang": "en",
-   "published": "2026-12-18T14:52:53.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "Arie Bleijenberg explains how industry framing shapes transport myths Cheap transport is the main driver of freight transport growth and travel speed causes mobility growth. However, conventional…"
-  },
-  {
-   "id": "93e74685d5e5",
-   "title": "Chinese EV Makes German Car Reviewer Cry",
-   "url": "https://cleantechnica.com/2026/12/18/chinese-ev-makes-german-car-reviewer-cry/",
-   "source": "cleantechnica",
-   "lang": "en",
-   "published": "2026-12-18T14:48:03.000Z",
-   "makes": [],
-   "topics": [
-    "test",
-    "ev"
-   ],
-   "lead": "For those of us who follow the EV market fairly closely — the whole EV market, globally — we know well that the best electric vehicles in the world are in China. Chinese EV makers produce them, and…"
-  },
-  {
-   "id": "f625cf8701fb",
-   "title": "Congress Passes Bill Banning Chinese Vehicles Until At Least 2042, Now Heads To Trump",
-   "url": "https://www.jalopnik.com/2350381/congress-passes-bill-banning-chinese-vehicles/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-18T14:46:19.000Z",
-   "makes": [
-    "ford"
-   ],
-   "topics": [
-    "recall"
-   ],
-   "lead": "Plus, Stellantis' heavy cash burn is fueling investor fears, and Ford issues recalls 97, 98 and 99 of the year."
-  },
-  {
-   "id": "e880d310b9fc",
-   "title": "What's The Coolest Car Ever Made By Stellantis (Or The Companies That Came Before It)?",
-   "url": "https://www.jalopnik.com/2350011/whats-the-coolest-car-ever-made-by-stellantis-reader-question/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-18T14:25:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "Things aren't looking so hot, and it has led me to do some reminiscing about the history of this company and its various iterations."
-  },
-  {
-   "id": "f5a080f44433",
-   "title": "BMW X7 dostępne w atrakcyjnej ofercie BMW Comfort Lease 100%",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/bmw-x7-dostepne-w-atrakcyjnej-ofercie-bmw-comfort-lease-100/kd74xrj",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-18T14:09:00.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": []
-  },
-  {
-   "id": "8d740fdd8307",
-   "title": "Jak nie zapłacisz, to nie podejdziesz do egzaminu teoretycznego. Dziwna wrzutka do przepisów",
-   "url": "https://autoblog.spidersweb.pl/kurs-teoretyczny-prawo-jazdy-zmiana-przepisow-co-dalej-plac",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-18T14:08:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "3937cea947df",
-   "title": "Max Verstappen: Tom Hart doesn’t need to be Gianpiero Lambiase",
-   "url": "https://www.motorsport.com/f1/news/verstappen-tom-hart-doesnt-need-to-be-gp/10883594/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-18T14:00:06.000Z",
-   "makes": [
-    "mclaren"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "354a53a178d8",
-   "title": "Rimac ends Nevera production at 71 electric hypercars, with no successor",
-   "url": "https://electrek.co/2026/12/18/rimac-nevera-production-ends-71-electric-hypercars-no-successor/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-18T13:59:46.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Rimac has finished building the Nevera, its $2.4 million electric hypercar , and says it isn’t developing a successor . It finishes at 71 cars, short of the 150 it originally planned, but the program…"
-  },
-  {
-   "id": "e1bd0ca8a8f1",
-   "title": "Hyundai Is Growing Customer Racing With The Project N GT",
-   "url": "https://www.carscoops.com/2350312/hyundai-project-n-gt-teaser/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-18T13:53:58.000Z",
-   "makes": [
-    "hyundai"
-   ],
-   "topics": [],
-   "lead": "Hyundai is developing a racing car that customers will be able to purchase and race themselves."
-  },
-  {
-   "id": "dac29282f25f",
-   "title": "Nowa ekspresówka ominie Warszawę od północy. Drogowcy chcą wykorzystać starą drogę",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/obwodnica-aglomeracji-warszawskiej-gddkia-opracuje-przebieg-drogi-s50/63sqg61",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-18T13:51:06.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "c84673149bed",
-   "title": "Leapmotor od środka. OTA i łączność - auto, które aktualizuje się jak smartfon",
-   "url": "https://autoblog.spidersweb.pl/leapmotor-od-srodka-ota-i-lacznosc-auto-ktore-aktualizuje-sie-jak-smartfon",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-18T13:44:00.000Z",
-   "makes": [
-    "leapmotor"
-   ],
-   "topics": []
-  },
-  {
-   "id": "5fcf9023a6ec",
-   "title": "F1 Academy's youngest driver Kaylee Countryman steps away to study space",
-   "url": "https://www.motorsport.com/f1-academy/news/f1-academys-youngest-driver-kaylee-countryman-steps-away-to-study-space/10883725/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-18T13:30:02.000Z",
-   "makes": [],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "b55b8232ce1b",
-   "title": "Oto Alpine Armoring Condor T. Ma pancerz, waży 7,5 tony i kosztuje 4 mln zł",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/premiery/news-oto-alpine-armoring-condor-t-ma-pancerz-wazy-7-5-tony-i-kosz,nId,23589375",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-18T13:29:36.000Z",
-   "makes": [
-    "alpine",
-    "ford",
-    "rolls-royce"
-   ],
-   "topics": []
-  },
-  {
-   "id": "4e996ccae535",
-   "title": "For $89,000, Is This Rare 1969 VW Brubaker Box A Shagalicious Deal?",
-   "url": "https://www.jalopnik.com/2349493/1969-volkswagen-brubaker-box-for-sale-89000/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-18T13:25:00.000Z",
-   "makes": [
-    "volkswagen"
-   ],
-   "topics": [],
-   "lead": "This listing offers more than just a single car for sale. There are parts galore and all the 'digital data' you need to start a kit-car company of your own."
-  },
-  {
-   "id": "36f703c2404e",
-   "title": "Turcja chce robić auta \"Made in Europe\". Inaczej w rok straci 20 mld dolarów",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-turcja-chce-robic-auta-made-in-europe-inaczej-w-rok-straci-2,nId,23590240",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-18T13:14:46.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "758052e6d690",
-   "title": "Max Verstappen in legendary DTM Mercedes: Former mentor behind test",
-   "url": "https://www.motorsport.com/dtm/news/max-verstappen-im-legendaren-dtm-mercedes-ex-forderer-steckt-hinter-test/10883732/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-18T13:12:52.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": [
-    "test",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "ec900bdd8e4b",
-   "title": "Jaką przenośną ładowarkę do samochodu elektrycznego wybrać? Na co zwracać uwagę?",
-   "url": "https://www.auto-swiat.pl/ev/porady/jaka-przenosna-ladowarke-do-samochodu-elektrycznego-wybrac-na-co-zwracac-uwage/0b9hpeg",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-18T13:05:00.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "8ab6f405fc9c",
-   "title": "Isack Hadjar takes on WRC, Dakar and Formula E drivers in Red Bull off-road challenge",
-   "url": "https://www.motorsport.com/f1/news/isack-hadjar-takes-on-wrc-dakar-and-formula-e-drivers-in-red-bull-off-road-challenge/10883715/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-18T13:00:04.000Z",
-   "makes": [
-    "toyota"
-   ],
-   "topics": [
-    "test",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "87f83aed1096",
-   "title": "Elon Musk idzie na całość w sprawie robotaxi. Tesla złożyła kluczowy wniosek w Kalifornii",
-   "url": "https://elektromobilni.pl/elon-musk-idzie-na-calosc-w-sprawie-robotaxi/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-18T13:00:00.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [
-    "test"
    ]
   }
  ]
