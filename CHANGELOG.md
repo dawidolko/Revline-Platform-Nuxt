@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.3.2 (2026-12-26)
+
+New pictures for shared links and clearer production dates.
 
 - Shared links have a new picture: the page itself above a band with the logo, the name and the address.
 - Production dates that the EU registry glues into one string (the Ligier recall, for example) stand on separate lines.
