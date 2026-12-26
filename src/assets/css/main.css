@@ -8,6 +8,8 @@
  * Controls share one height (44 px) and one radius (6 px). Both themes are
  * custom properties on :root[data-theme], each with its own color-scheme so
  * native pickers, scrollbars and autofill follow the theme.
+ * @media (max-width: 34rem): On a phone the notice is two rows: the words with the close button, then the
+ * action over the full width.
  */
 
 :root,
@@ -736,7 +738,6 @@ button:disabled {
   outline-offset: 2px;
 }
 
-/* On a phone the notice is two rows: the words with the close button, then the action over the full width. */
 @media (max-width: 34rem) {
   .pwa-toast {
     display: grid;
