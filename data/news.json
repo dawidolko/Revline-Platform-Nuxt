@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T19:45:46.505Z",
+ "generatedAt": "2026-12-27T23:51:19.862Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -18,8 +18,9 @@
   },
   {
    "id": "elektrowoz",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "autokult",
@@ -70,7 +71,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 130
+   "count": 131
   },
   {
    "id": "motor1",
@@ -89,6 +90,120 @@
   }
  ],
  "items": [
+  {
+   "id": "4df4aa31de4e",
+   "title": "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids",
+   "url": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-27T23:47:31.000Z",
+   "makes": [
+    "ferrari"
+   ],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "64f9fa4ea8d9",
+   "title": "3 Reasonably Reliable Ford EcoBoost Engines (And 3 That Have Way More Problems)",
+   "url": "https://www.jalopnik.com/2355809/reasonably-reliable-and-problem-prone-ford-ecoboost-engines/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-27T23:05:00.000Z",
+   "makes": [
+    "ford"
+   ],
+   "topics": [],
+   "lead": "Ford's EcoBoost family of engines covers a wide variety of sizes and approaches. So it's not surprising that their reliability can vary widely, too."
+  },
+  {
+   "id": "167f42a39685",
+   "title": "Mansory's Lamborghini Temerario Is Like An SV, But Way Tackier",
+   "url": "https://www.carscoops.com/2346422/mansory-lamborghini-temerario/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-27T23:00:00.000Z",
+   "makes": [
+    "lamborghini"
+   ],
+   "topics": [],
+   "lead": "Mansory has given the Temerario a healthy boost in horsepower, as well as the usual carbon fiber add-ons to pretty much every part of the car."
+  },
+  {
+   "id": "19033b69882f",
+   "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
+   "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-27T21:53:35.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": [
+    "test",
+    "ev"
+   ],
+   "lead": "As the all-electric BMW M3 inches its way towards production, the testing – and teasing ! – schedules remain as intense as ever. In its latest video, BMW’s M division pits a preproduction prototype…"
+  },
+  {
+   "id": "3e640ec25886",
+   "title": "7 Rare Engine Options That Can Exponentially Increase A Classic Car's Value",
+   "url": "https://www.jalopnik.com/2354571/rare-engine-options-exponentially-increase-classic-car-value/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-27T21:05:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "It's hard to imagine that a cool engine could turn an otherwise cheap classic into a six-figure collector's item, but it happens more often than you'd think."
+  },
+  {
+   "id": "2137522f66db",
+   "title": "Why The Ford Mustang Shelby GT350's Flat-Plane Voodoo V8 Has A Reputation For Engine Failure",
+   "url": "https://www.carscoops.com/2352698/why-ford-mustang-shelby-gt350-flat-plane-crank-voodoo-v8-reputation-engine-failure/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-27T21:00:00.000Z",
+   "makes": [
+    "ford"
+   ],
+   "topics": [],
+   "lead": "The Shelby GT350 was supposed to be the track-ready version of the Ford Mustang. But driving it on the track can lead to expensive engine failures."
+  },
+  {
+   "id": "d8cdfe112a18",
+   "title": "Solaris to Deliver 20 Electric Buses to Gdynia",
+   "url": "https://cleantechnica.com/2026/12/27/solaris-to-deliver-20-electric-buses-to-gdynia/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-27T20:43:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Gdyńska Komunikacja Miejska has selected Solaris as the supplier of 20 electric buses. The order includes buses in three lengths: 10.5, 12 and 18 metres. Deliveries will be completed within one year…"
+  },
+  {
+   "id": "b98372beb4fe",
+   "title": "The 5 Coolest Cars Coming To America In 2027",
+   "url": "https://www.carscoops.com/2352417/cars-coming-to-america-in-2027/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-27T20:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Each year, the 25-year import rule brings a new batch of forbidden fruit to U.S. shores. These are our five favorite cars that we'd import for ourselves."
+  },
+  {
+   "id": "6aae8811e147",
+   "title": "Ten silnik ma złą opinię, ale niesłusznie. Dobry 1.4 TSI naprawdę istnieje",
+   "url": "https://www.auto-swiat.pl/porady/eksploatacja/czy-silnik-14-tsi-sie-psuje-i-tak-i-nie-zalezy-czy-to-ea211-czy-ea111/lj8rzpn",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-27T19:59:00.000Z",
+   "makes": [],
+   "topics": []
+  },
   {
    "id": "932e02a6059d",
    "title": "Liczby na modelach Renault. 16 powinna być ogromna",
@@ -11069,105 +11184,6 @@
     "motorsport"
    ],
    "launchDate": "2023-01"
-  },
-  {
-   "id": "483c2d4c9b40",
-   "title": "Oto nieślubne dziecko Ferrari i Trabanta. Poznajcie Ferrabi",
-   "url": "https://autoblog.spidersweb.pl/ferrabi-trabant-ferrari",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-19T10:27:00.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": []
-  },
-  {
-   "id": "943d184e62be",
-   "title": "7 Cars With The Biggest Changes Across All Generations Of Their Production Runs",
-   "url": "https://www.jalopnik.com/2344904/cars-with-biggest-changes-across-all-generations-of-production-run/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-19T10:25:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "These long-running nameplates have changed considerably across their generations, with new engines, new body styles, and in some cases, entirely new identities."
-  },
-  {
-   "id": "deb2c873374d",
-   "title": "Sim racer’s home rig looks so real that fans told him to “just get a car”",
-   "url": "https://www.motorsport.com/culture/news/sim-racers-home-rig-looks-so-real-that-fans-told-him-to-just-get-a-car/10883870/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-19T10:01:18.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "0ff72cf180c0",
-   "title": "Mercedes zabezpieczony w sprawie obchodzenia sankcji. Dwóch Białorusinów zatrzymanych",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/straz-graniczna-zatrzymala-dwoch-bialorusinow-obchodzili-sankcje-na-rosje/ckf1gb7",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-19T09:31:56.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": []
-  },
-  {
-   "id": "2a4ecedb5ec4",
-   "title": "S11 w budowie. GDDKiA rusza z przetargami na nowe odcinki w Wielkopolsce",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-s11-w-budowie-gddkia-rusza-z-przetargami-na-nowe-odcinki-w-w,nId,23590069",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-19T09:30:01.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "8e410d5fdc5a",
-   "title": "Kiedyś w Warszawie było ich pełno. Dzisiaj po żadnej nie ma śladu",
-   "url": "https://autoblog.spidersweb.pl/male-stacje-paliw-warszawa-centrum",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-19T09:19:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "5d7ba8f8fd97",
-   "title": "Ferrari unhappy with fading finish to F1 2026 as CEO calls for harmony to be restored",
-   "url": "https://www.motorsport.com/f1/news/ferrari-unhappy-with-fading-finish-to-f1-2026-as-ceo-calls-for-harmony-to-be-restored/10883702/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-19T09:12:29.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "a98a7c7fb2e3",
-   "title": "Rozbudowa S1 Mysłowice. 10 ofert, najtańsza za 148,7 mln zł",
-   "url": "https://elektromobilni.pl/rozbudowa-s1-myslowice-przetarg-oferty/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-19T09:00:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "d67caf844818",
-   "title": "Do 3 tys. zł mandatu za błędny pomiar paliwa. Sejm pracuje nad zmianą",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-do-3-tys-zl-mandatu-za-bledny-pomiar-paliwa-sejm-pracuje-nad,nId,23590603",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-19T08:57:57.000Z",
-   "makes": [],
-   "topics": []
   }
  ]
 }
