@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T14:35:01.183Z",
+ "generatedAt": "2026-12-27T19:45:46.505Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -70,7 +70,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 127
+   "count": 130
   },
   {
    "id": "motor1",
@@ -89,6 +89,359 @@
   }
  ],
  "items": [
+  {
+   "id": "932e02a6059d",
+   "title": "Liczby na modelach Renault. 16 powinna być ogromna",
+   "url": "https://autoblog.spidersweb.pl/liczby-na-modelach-renault-16-powinna-byc-ogromna",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-27T19:09:00.000Z",
+   "makes": [
+    "renault"
+   ],
+   "topics": []
+  },
+  {
+   "id": "c3cefc6837d3",
+   "title": "Tak Google Maps uchroniło mnie przed mandatem i wielkim korkiem. Ukryte funkcje",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/funkcje-google-maps-dla-kierowcow-unikniesz-mandatu-i-korkow-na-trasie/9t68rgm",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-27T19:02:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "be2d1afbe67c",
+   "title": "How Much The Nissan Skyline GT-R's Horsepower Has Risen Since Its 1969 Debut",
+   "url": "https://www.carscoops.com/2352406/how-horsepower-increased-nissan-skyline-gt-r-since-1969-debut/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-27T19:00:00.000Z",
+   "makes": [
+    "nissan"
+   ],
+   "topics": [
+    "launch"
+   ],
+   "lead": "From relatively humble beginnings in 1969, the Nissan Skyline GT-R has become an icon with power figures that have risen dramatically since it first arrived."
+  },
+  {
+   "id": "80f8cc8377ba",
+   "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
+   "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-27T18:47:10.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "A fourth-generation Utah rancher leased out 1,100 of his acres for solar power generation – not only are they the most profitable part of his business, he says nothing he can farm would match what…"
+  },
+  {
+   "id": "d0ba5076fbef",
+   "title": "Yes, Some Of The Road Signs You See Are The Result Of Prison Labor",
+   "url": "https://www.jalopnik.com/2355357/road-signs-often-made-with-prison-labor/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-27T18:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Have you ever wondered who made that speed limit sign on your commute? It might have been a prisoner paid as little as a few cents an hour for their work."
+  },
+  {
+   "id": "280eabe5d984",
+   "title": "Ta legenda Hondy ma już 50 lat. W Polsce wciąż za nią tęsknimy",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/honda-accord-konczy-50-lat-to-pierwsze-japonskie-auto-produkowane-w-usa/trvwg5y",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-27T18:03:00.000Z",
+   "makes": [
+    "honda"
+   ],
+   "topics": []
+  },
+  {
+   "id": "d75f9bf9f2da",
+   "title": "What Are The Differences Between Dual Clutch And Traditional Automatic Transmissions?",
+   "url": "https://www.carscoops.com/2351765/dct-vs-traditional-automatic-transmission-differences/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-27T18:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "DCTs or dual-clutch transmissions are becoming more common on performance cars. When gear rowing gets tough, is it a suitable choice over a traditional auto?"
+  },
+  {
+   "id": "1c92a7270f22",
+   "title": "Gordon Ramsay Just Added A $380,000 Mustang To His Car Collection",
+   "url": "https://www.motor1.com/news/819951/gordon-ramsay-ford-mustang-gtd/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-27T18:00:00.000Z",
+   "makes": [
+    "ford"
+   ],
+   "topics": []
+  },
+  {
+   "id": "d775111f5100",
+   "title": "Używane BMW X5 G05. Na liście do sprawdzenia są hamulce i rozrusznik",
+   "url": "https://motoryzacja.interia.pl/samochody-uzywane/news-uzywane-bmw-x5-g05-na-liscie-do-sprawdzenia-sa-hamulce-i-roz,nId,23593269",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-27T17:40:02.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": []
+  },
+  {
+   "id": "7053051e86b3",
+   "title": "1972 Corvette LT-1 For Sale With 13,236 Miles Shown Has 350 V8, T-Top And M21 Manual",
+   "url": "https://www.jalopnik.com/2355520/1972-chevrolet-corvette-lt1-t-top-coupe-for-sale-350-v8-m21-manual/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-27T17:15:00.000Z",
+   "makes": [
+    "chevrolet"
+   ],
+   "topics": [],
+   "lead": "This '72 Chevrolet Corvette offers some major national awards to match the splendor of its Ontario Orange paint. In fact, you could say it's the gold standard."
+  },
+  {
+   "id": "71541c606161",
+   "title": "Ford rozbudowuje terrarium. Do kobry dołączy mamba",
+   "url": "https://autoblog.spidersweb.pl/ford-cobra-mamba-nazwa",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-27T17:09:00.000Z",
+   "makes": [
+    "ford"
+   ],
+   "topics": []
+  },
+  {
+   "id": "42bfeab37d7e",
+   "title": "Police Said The Tonale Couldn't Handle Pursuits, So Alfa Romeo Fixed It",
+   "url": "https://www.carscoops.com/2351771/alfa-romeo-tonale-police-car-update/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-27T17:00:00.000Z",
+   "makes": [
+    "alfa-romeo"
+   ],
+   "topics": [],
+   "lead": "After Italian police flagged pursuit-handling flaws on the Tonale, Alfa Romeo overhauled its suspension, brakes, and chassis to build a patrol-ready SUV."
+  },
+  {
+   "id": "964543e554a9",
+   "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+   "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-27T16:36:40.000Z",
+   "makes": [
+    "byd"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "BYD will open its 3,000th highway flash-charging station along one of China’s most punishing cold-weather highways, marking another major milestone in the automaker’s rapidly expanding EV charging…"
+  },
+  {
+   "id": "a6a888779e68",
+   "title": "Dacia Duster II. Tani SUV z LPG, mechanicy mówią, na co zwrócić uwagę",
+   "url": "https://motoryzacja.interia.pl/samochody-uzywane/news-dacia-duster-ii-tani-suv-z-lpg-mechanicy-mowia-na-co-zwrocic,nId,23593196",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-27T16:25:01.000Z",
+   "makes": [
+    "dacia"
+   ],
+   "topics": []
+  },
+  {
+   "id": "6accb3823ec8",
+   "title": "Nowy tani Volkswagen przyłapany. Spójrzcie na tylne szyby",
+   "url": "https://autoblog.spidersweb.pl/nowy-tani-volkswagen-bez-kamuflazu-testy-tylne-szyby-oszczednosci",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-27T16:07:00.000Z",
+   "makes": [
+    "volkswagen"
+   ],
+   "topics": []
+  },
+  {
+   "id": "c115b8c62a1b",
+   "title": "„Idealny elektryk dla dużej rodziny” przecieka? Xpeng X9 z odchodzącymi uszczelkami, pęczniejącym panelem na dachu, utratą mocy",
+   "url": "https://elektrowoz.pl/auta/idealny-elektryk-dla-duzej-rodziny-przecieka-xpeng-x9-z-odchodzacymi-uszczelkami-peczniejacym-panelem-na-dachu-utrata-mocy/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2026-12-27T16:06:55.000Z",
+   "makes": [
+    "xpeng"
+   ],
+   "topics": [
+    "ev",
+    "recall"
+   ],
+   "lead": "Chiński dziennik National Business Daily opisuje problemy nabywców Xpenga X9 w Chinach. Kilka miesięcy temu zakomunikowano akcję przywoławczą na modele wyprodukowane..."
+  },
+  {
+   "id": "e3ddf433a1a2",
+   "title": "Kierowcy wyprzedzili nowe przepisy. Potężna zmiana na przejazdach",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-kierowcy-wyprzedzili-nowe-przepisy-potezna-zmiana-na-przejaz,nId,23593218",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-27T16:04:13.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "09ce6ec82ce9",
+   "title": "Why a budget cap can be a \"costly\" endeavour in WEC",
+   "url": "https://www.motorsport.com/wec/news/why-a-budget-cap-can-be-a-costly-endeavour-in-wec/10884825/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-27T16:00:03.000Z",
+   "makes": [
+    "aston-martin"
+   ],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "e42aceecf7dd",
+   "title": "Alpine A390 GT: samochód (prawie) idealny",
+   "url": "https://elektromobilni.pl/alpine-a390-gt-samochod-prawie-idealny/",
+   "source": "elektromobilni",
+   "lang": "pl",
+   "published": "2026-12-27T16:00:00.000Z",
+   "makes": [
+    "alpine"
+   ],
+   "topics": [
+    "ev",
+    "motorsport"
+   ]
+  },
+  {
+   "id": "6be39200fa9a",
+   "title": "You Could Buy A Brand-New 16-Cylinder Cadillac In The '90s, But It Was Weird",
+   "url": "https://www.carscoops.com/2351763/cadillac-mosler-twinstar-16-cylinders/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-27T16:00:00.000Z",
+   "makes": [
+    "cadillac"
+   ],
+   "topics": [
+    "test"
+   ],
+   "lead": "The classy two-door Caddy coupe was a hefty creature, but managed an output of nearly 600 horsepower and clocked a 15.2-second quarter mile run in testing."
+  },
+  {
+   "id": "359ed2e31b30",
+   "title": "Chińskie marki zmieniają europejski rynek. Takiego wzrostu dawno nie było",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-elektryki-coraz-mocniejsze-w-europie-benzyna-i-diesel-traca,nId,23592368",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-27T15:45:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "d950bc6b1f4e",
+   "title": "Amerykanie mogą kupić elektryczne auto z szybami na korbę. Wybór lakierów: nie",
+   "url": "https://autoblog.spidersweb.pl/slate-start-produkcji",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-27T15:41:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "2144785b7339",
+   "title": "Duże silniki spalinowe nie umarły. Toyota chce ich w wielu modelach",
+   "url": "https://autokult.pl/duze-silniki-spalinowe-nie-umarly-toyota-chce-ich-w-wielu-modelach,7366170660194784a",
+   "source": "autokult",
+   "lang": "pl",
+   "published": "2026-12-27T15:28:02.000Z",
+   "makes": [
+    "toyota"
+   ],
+   "topics": []
+  },
+  {
+   "id": "96c113f773ba",
+   "title": "7 CarFax Report Myths It's High Time We Debunked",
+   "url": "https://www.jalopnik.com/2353838/carfax-report-myths-to-learn/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-27T15:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "You've probably been told to check the CarFax before you buy a used car. That's good advice, as long as you know what the report covers and what it doesn't."
+  },
+  {
+   "id": "114cd2780e65",
+   "title": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
+   "url": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-27T15:11:22.000Z",
+   "makes": [
+    "volvo"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "While many American trucking fleets continue to wait for someone else to start delivering its semi trucks at scale, 4 Gen Logistics is gettin’ the goods with the deployment of twenty new Volvo VNR…"
+  },
+  {
+   "id": "8ab49bad422a",
+   "title": "Kara rośnie od 1 stycznia. Sprawdzają każdą umowę na samochód",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-kara-rosnie-od-1-stycznia-sprawdzaja-kazda-umowe-na-samochod,nId,23593283",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-27T15:03:33.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "e7b6c2db041a",
+   "title": "F1 2026 recap: Audi’s solid if unspectacular debut season",
+   "url": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-27T15:00:04.000Z",
+   "makes": [
+    "audi"
+   ],
+   "topics": [
+    "launch",
+    "test",
+    "motorsport"
+   ],
+   "launchDate": "2026-01"
+  },
+  {
+   "id": "7751130c303a",
+   "title": "The Warning Signs That Mean It May Be Time To Stop Driving",
+   "url": "https://www.carscoops.com/2352302/when-should-someone-stop-driving/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-27T15:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "As folks age, they - and their loved ones - may be wondering about when it's time to hang up the car keys. Fortunately, the warning signs are easy to spot."
+  },
   {
    "id": "70c98a98df44",
    "title": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
@@ -285,6 +638,18 @@
    "makes": [
     "honda"
    ],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "b8f202b1aee7",
+   "title": "Diogo Moreira apologises for drink driving incident on Christmas Eve",
+   "url": "https://www.motorsport.com/motogp/news/diogo-moreira-apologises-for-drink-driving-on-christmas-eve/10885124/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-27T11:02:53.000Z",
+   "makes": [],
    "topics": [
     "motorsport"
    ]
@@ -1413,7 +1778,7 @@
   },
   {
    "id": "037e0940180f",
-   "title": "Japan-China Automotive Venture Sets EV Kei Car for 2027 launch",
+   "title": "Japan-China Automotive Venture Sets EV Kei Car for 2027 Launch",
    "url": "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch/",
    "source": "cleantechnica",
    "lang": "en",
@@ -10802,362 +11167,6 @@
    "lang": "pl",
    "published": "2026-12-19T08:57:57.000Z",
    "makes": [],
-   "topics": []
-  },
-  {
-   "id": "451d27704198",
-   "title": "Sejm uchwalił nowe przepisy. Nawigacje samochodowe mają działać lepiej",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-sejm-uchwalil-nowe-przepisy-nawigacje-samochodowe-maja-dzial,nId,23590228",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-19T08:53:27.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "23f13f4b9f1d",
-   "title": "Koniec pewnej epoki w komunikacji miejskiej. To ostatnie miasto",
-   "url": "https://autoblog.spidersweb.pl/skoda-14tr-trolejbus-wilno-koniec",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-19T08:28:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "e7d6fe21cdcd",
-   "title": "Eksportowy Polonez na sprzedaż. Jest naprawdę daleko stąd",
-   "url": "https://autoblog.spidersweb.pl/polonez-urugwaj-na-sprzedaz",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-19T07:39:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "fe21f40c082c",
-   "title": "Pęknięcia na moście w Chorwacji. Auta pojadą pasami awaryjnymi",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-most-peljesac-w-chorwacji-z-usterka-po-4-latach-od-otwarcia,nId,23590571",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-19T07:38:34.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "236a57a73523",
-   "title": "Nieoczywiste auta, które warto teraz kupić. Pewnie nie brałaś(-eś) ich pod uwagę",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/nieoczywiste-auta-do-miasta-ktore-warto-teraz-kupic-pewnie-nie-brales-ich-pod-uwage/r7262p4",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-19T07:15:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "d492a0b019b1",
-   "title": "MSWiA pokazało dane o wypadkach. Jest szansa na najlepszy rok w historii",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-mswia-pokazalo-dane-o-wypadkach-jest-szansa-na-najlepszy-rok,nId,23590438",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-19T06:49:11.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "7fe523751378",
-   "title": "Mapy Google sparaliżowały całą miejscowość. Ruchem kierowali mieszkańcy",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-mapy-google-sparalizowaly-cala-miejscowosc-ruchem-kierowali,nId,23589743",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-19T06:32:03.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "86e673d27a44",
-   "title": "19 grudnia ruszą podwyżki cen na stacjach paliw. Wszyscy zapłacą więcej",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-19-grudnia-rusza-podwyzki-cen-na-stacjach-paliw-wszyscy-zapl,nId,23590390",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-19T06:20:41.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "49c2c268793c",
-   "title": "Rdza atakuje elektryki. Hamulce mogą wymagać wymiany przy małym przebiegu",
-   "url": "https://motoryzacja.interia.pl/porady/eksploatacja/news-rdza-atakuje-elektryki-hamulce-moga-wymagac-wymiany-przy-mal,nId,23588599",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-19T05:25:02.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "4a619e949ee0",
-   "title": "Most gigant na Śląsku gotowy. Kierowcy czekali na ten moment 81 lat",
-   "url": "https://motoryzacja.interia.pl/polskie-drogi/news-most-gigant-na-slasku-gotowy-kierowcy-czekali-na-ten-moment,nId,23590455",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-19T05:20:02.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "efe0357e837b",
-   "title": "Pojechaliśmy do Kutna po używanego Volkswagena Tiguana. Nie tylko przy cenie kończyła się skala",
-   "url": "https://www.auto-swiat.pl/uzywane/volkswagen-tiguan-ii-z-holenderskiego-importu-zloty-lakier-wysokie-ryzyko/sy23qh0",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-19T05:00:00.000Z",
-   "makes": [
-    "volkswagen"
-   ],
-   "topics": []
-  },
-  {
-   "id": "fe41e2fa516f",
-   "title": "E‑bike & E‑scooter Injuries in Children Rising Sharply Across the US — New Research",
-   "url": "https://cleantechnica.com/2026/12/18/e-bike-e-scooter-injuries-in-children-rising-sharply-across-the-us-new-research/",
-   "source": "cleantechnica",
-   "lang": "en",
-   "published": "2026-12-19T04:12:35.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Injuries from electric bicycles and scooters among children are rising at an alarming rate. That’s the main finding from our newly published research in the Journal of American Medical Association…"
-  },
-  {
-   "id": "8fe2081c48dd",
-   "title": "Beyond the Crash Test: What Being a “5-Star Safety Organization” Actually Means in Practice",
-   "url": "https://cleantechnica.com/2026/12/18/beyond-the-crash-test-what-being-a-5-star-safety-organization-actually-means-in-practice/",
-   "source": "cleantechnica",
-   "lang": "en",
-   "published": "2026-12-19T02:05:10.000Z",
-   "makes": [],
-   "topics": [
-    "test"
-   ],
-   "lead": "When most people hear the phrase “5-star safety rating,” they picture a showroom window sticker or a crash-test dummy colliding with a barrier. Physical crashworthiness is certainly a critical…"
-  },
-  {
-   "id": "b00a0b3c9fd9",
-   "title": "Sierra Club Condemns Trump Administration’s Weakened Pollution Standards for Heavy-Duty Trucks",
-   "url": "https://cleantechnica.com/2026/12/18/sierra-club-condemns-trump-administrations-weakened-pollution-standards-for-heavy-duty-trucks/",
-   "source": "cleantechnica",
-   "lang": "en",
-   "published": "2026-12-19T01:38:53.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "Trump EPA Delivers on Request from the Trucking Industry WASHINGTON, D.C. — Today, Trump’s Environmental Protection Agency finalized a roll back weakening the standards that regulate nitrogen oxide…"
-  },
-  {
-   "id": "45e4acce1484",
-   "title": "This Electric Porsche 911 Project Car Makes Some Wild Claims For $700K",
-   "url": "https://www.carscoops.com/2348179/electric-porsche-911-project-wild-claims/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-18T23:00:00.000Z",
-   "makes": [
-    "porsche"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "It looks like an ordinary Porsche 911 Carrera, but claims to have huge horsepower. Some of the listed equipment sounds like technology from the future."
-  },
-  {
-   "id": "82ac3e5108f2",
-   "title": "EVs could cost $2,900 less than gas cars – without tax credits",
-   "url": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-18T22:56:40.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ],
-   "lead": "EVs could cost up to $2,900 less to buy than comparable gas-powered cars in a decade – and that’s without tax credits or rebates, according to a new study. That’s even before you factor in what you’d…"
-  },
-  {
-   "id": "bc0ee519dd92",
-   "title": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
-   "url": "https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-18T22:37:35.000Z",
-   "makes": [
-    "mercedes-benz",
-    "tesla"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "On today’s snow-capped episode of Quick Charge , we check out Santa’s new, 800 hp Mercedes-Benz, ZET Scale’s plans to put 2,500 new Tesla electric semi trucks on the road, and talk about how to…"
-  },
-  {
-   "id": "c2a0ff942984",
-   "title": "Ricardo Juncos exits as JHR rebrands to Hollinger Motorsport under Brad Hollinger",
-   "url": "https://www.motorsport.com/indycar/news/ricardo-juncos-exits-as-jhr-rebrands-to-hollinger-motorsport-under-brad-hollinger/10883829/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-18T22:04:49.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "e1c4467440ee",
-   "title": "The Mitsubishi Outlander PHEV Is Still Good, But Is Feeling Its Age",
-   "url": "https://www.carscoops.com/2350966/2026-mitsubishi-outlander-phev-review/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-18T22:00:00.000Z",
-   "makes": [
-    "mitsubishi"
-   ],
-   "topics": [
-    "launch",
-    "test",
-    "ev"
-   ],
-   "lead": "Does Mitsubishi's three-row plug-in hybrid hold up in daily driving? Our hands-on test reveals where it shines and where newer crossovers pull ahead."
-  },
-  {
-   "id": "187404225204",
-   "title": "California's New Price Manipulation Lawsuit Is A Big Step Toward Keeping Gas Stations Honest",
-   "url": "https://www.jalopnik.com/2347939/california-berkshire-hathaway-pilot-travel-centers-manipulation-lawsuit-step-toward-gas-station-honesty/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-18T21:45:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "California is suing a major gas-station chain and its oil-trading partner, the first suit for a new state agency that keeps an eye on the price of gas."
-  },
-  {
-   "id": "6301760f6056",
-   "title": "BMW drops another gas car as its Neue Klasse EVs roll out",
-   "url": "https://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-18T21:41:20.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": [
-    "launch",
-    "ev"
-   ],
-   "lead": "BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered model now being phased out."
-  },
-  {
-   "id": "875ae3d47a90",
-   "title": "Connecticut just turned its lampposts into EV chargers",
-   "url": "https://electrek.co/2026/12/18/connecticut-just-turned-its-lampposts-into-ev-chargers/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-18T21:34:49.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Lampposts in nine Connecticut communities are now doing double duty as EV chargers."
-  },
-  {
-   "id": "8428cd2c1e00",
-   "title": "Renault Insists The New Twingo Is Safe Despite Its Two-Star Euro NCAP Rating",
-   "url": "https://www.carscoops.com/2351094/renault-twingo-2-star-euro-ncap/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-18T21:28:05.000Z",
-   "makes": [
-    "renault"
-   ],
-   "topics": [],
-   "lead": "Euro NCAP awarded the Renault Twingo with a two-star rating due to its lack of standard ADAS features. Renault says it's perfectly safe for city drivers."
-  },
-  {
-   "id": "9683a52d3080",
-   "title": "Why Jenson Button said Nigel Mansell's title-winning Williams FW14B felt like a modern F1 car",
-   "url": "https://www.motorsport.com/culture/news/button-mansells-active-williams-fw14b-felt-like-a-modern-f1-car/10883787/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-18T21:00:03.000Z",
-   "makes": [],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "d41b3e110949",
-   "title": "Mercedes Is Charging $14k To Paint The AMG GT 4-Door In Bright Orange",
-   "url": "https://www.carscoops.com/2348154/mercedes-amg-gt-4-door-orange-record-package/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-18T21:00:00.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Just in case the new Mercedes-AMG GT 4-Door Coupe wasn't crazy enough, you can now spend $14,000 to add a wild shade of orange paint to the mix."
-  },
-  {
-   "id": "9f6f3b917b26",
-   "title": "Podcast: Tesla’s strange week, Rivian expands R2, EV tax credit making comeback, and more",
-   "url": "https://electrek.co/2026/12/18/podcast-teslas-strange-week-rivian-expands-r2-ev-tax-credit-making-comeback-and-more/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-18T20:45:07.000Z",
-   "makes": [
-    "rivian",
-    "tesla"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "On the Electrek Podcast , we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss Tesla’s strange week, Rivian expanding R2, EV tax…"
-  },
-  {
-   "id": "defc1d8aed61",
-   "title": "Stellantis Is In Trouble. What Happens Next?",
-   "url": "https://insideevs.com/features/819445/what-happens-next-stellantis-12-26/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-18T20:06:29.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "d8d3112a7e94",
-   "title": "Martin Brundle reveals personal “twist of fate” behind F1’s London Marathon run",
-   "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-18T20:00:02.000Z",
-   "makes": [],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "64de602e7879",
-   "title": "Bugatti Found A Clever Way To Hide The Tourbillon's Entire Sound System",
-   "url": "https://www.motor1.com/news/819441/bugatti-tourbillon-door-panels-music/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-18T20:00:00.000Z",
-   "makes": [
-    "bugatti"
-   ],
    "topics": []
   }
  ]
