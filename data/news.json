@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T20:52:46.932Z",
+ "generatedAt": "2026-12-27T00:46:17.911Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -89,6 +89,90 @@
   }
  ],
  "items": [
+  {
+   "id": "57cbf722f102",
+   "title": "6 New Compact SUVs You Can Buy With 0% Financing In December",
+   "url": "https://www.jalopnik.com/2353601/compact-suvs-buy-with-zero-percent-financing-december/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-26T23:25:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "You can save money if you buy and finance any of these popular SUVs before January 4, 2027, and they range from adventure-ready models to full EVs."
+  },
+  {
+   "id": "96b350b9555e",
+   "title": "Nissan Just Killed Its Cheapest And Longest-Range Leaf",
+   "url": "https://www.carscoops.com/2351694/2027-nissan-leaf-higher-price-lower-range/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-26T23:00:00.000Z",
+   "makes": [
+    "nissan"
+   ],
+   "topics": [],
+   "lead": "With the 303-mile S+ trim gone for 2027, the streamlined Nissan Leaf lineup now opens at $36,765 for the 288-mile SV+, a steep $5,200 entry price hike."
+  },
+  {
+   "id": "bd830db32aa4",
+   "title": "These Are The Cars Jalopnik Readers Wish Came With A Manual Transmission",
+   "url": "https://www.jalopnik.com/2356413/what-car-do-you-wish-had-a-manual-transmission-reader-answers/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-26T21:45:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Ignored sports cars, modern family-hauling SUVs, or just about every car on the road. These are the cars where you want to do the shifting yourself."
+  },
+  {
+   "id": "14a8b66b1607",
+   "title": "9 Of The Least Reliable Years For These Popular BMW Models",
+   "url": "https://www.jalopnik.com/2353113/least-reliable-years-bmw-most-popular-models/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-26T21:45:00.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": [],
+   "lead": "In the BMW-verse, popularity isn't always synonymous with dependability. Here are some specific models to watch out for if you are buying a used BMW."
+  },
+  {
+   "id": "9640d4f6da5e",
+   "title": "Putting The Muscle Car Era In Perspective: Net Horsepower Ratings Of 7 Legendary V8s",
+   "url": "https://www.jalopnik.com/2354678/muscle-car-era-perspective-horsepower-ratings-sae-net-legendary-v8/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-26T21:05:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Gross horsepower made classic muscle cars sound almost unstoppable. Net ratings offer a more grounded look at what these legendary V8s delivered."
+  },
+  {
+   "id": "2474c063cd32",
+   "title": "3 Downsides Of Nitrogen-Filled Tires That Are Easy To Overlook",
+   "url": "https://www.carscoops.com/2351674/downsides-nitrogen-filled-tires/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-26T21:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Why fill your tires with basic air when you could fill it with premium nitrogen? It sounds cooler and more sophisticated, but the hype might not be worth it."
+  },
+  {
+   "id": "6cd6f5237b6b",
+   "title": "This 1981 Corvette Sat In A Garage For Years. Then It Was Brought It Back To Life",
+   "url": "https://www.motor1.com/news/819959/1981-corvette-detailing-revival/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-26T21:00:00.000Z",
+   "makes": [
+    "chevrolet"
+   ],
+   "topics": []
+  },
   {
    "id": "12f425901fce",
    "title": "Jeździsz przepisowo, a policja i tak może cię zatrzymać. Znaczenie ma marka auta",
@@ -11113,93 +11197,6 @@
     "ev"
    ],
    "lead": "Lexus isn’t exactly known for its EVs, but Toyota’s luxury brand is starting to make some headway. Now, its first three-row electric SUV, the TZ, is rolling out."
-  },
-  {
-   "id": "d51aca8e72d7",
-   "title": "These Are The Cars You Would Drive Even Though You Know They Are Unsafe",
-   "url": "https://www.jalopnik.com/2350095/what-car-readers-drive-even-though-unsafe-reader-answers/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-18T15:25:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "Many of the most iconic and fun-to-drive cars ever made were build before modern safety standards were established. These are the ones you'd drive anyway."
-  },
-  {
-   "id": "d2474cd33ce1",
-   "title": "Volvo w liczbach. Rekordy i ciekawostki dotyczące szwedzkiego producenta",
-   "url": "https://www.auto-swiat.pl/porady/kto-jest-wlascicielem-volvo-fakty-liczby-i-rekordy-marki/8q1q8x4",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-18T15:09:44.000Z",
-   "makes": [
-    "volvo"
-   ],
-   "topics": []
-  },
-  {
-   "id": "8fdfd367c538",
-   "title": "Rozbity Ford Mustang wraca do służby. Policja nic nie zapłaciła za naprawę",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-rozbity-ford-mustang-wraca-do-sluzby-policja-nic-nie-zaplaci,nId,23590445",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-18T15:08:39.000Z",
-   "makes": [
-    "ford"
-   ],
-   "topics": []
-  },
-  {
-   "id": "af901a30b799",
-   "title": "Czy kierowcy mogą liczyć na prezent pod choinkę? Wiemy, co z cenami paliw w święta",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/ile-bedzie-kosztowac-paliwo-w-swieta-ceny-benzyny-i-diesla-w-boze-narodzenie/21wgqgn",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-18T15:06:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "06a5dcd70a7b",
-   "title": "Samochód elektryczny prawie idealny zimą. Najważniejszy element jest poza pojazdem",
-   "url": "https://autoblog.spidersweb.pl/samochod-elektryczny-prawie-idealny-zima",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-18T15:03:00.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "0fc7697a7b00",
-   "title": "Otmar Szafnauer reveals one rule Ferrari’s next boss needs for Lewis Hamilton and Charles Leclerc",
-   "url": "https://www.motorsport.com/f1/news/otmar-szafnauer-reveals-the-de-facto-number-one-rule-ferraris-next-boss-needs-for-hamilton-and-lecl/10883104/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-18T15:00:03.000Z",
-   "makes": [
-    "alpine",
-    "aston-martin",
-    "ferrari"
-   ],
-   "topics": [
-    "launch"
-   ]
-  },
-  {
-   "id": "cf158f779929",
-   "title": "Mróz bezlitośnie pożera zasięg e-aut. Green NCAP ujawnia jeden „myk”, który ratuje zimowe podróże",
-   "url": "https://elektromobilni.pl/mroz-bezlitosnie-pozera-zasieg-e-aut/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-18T15:00:00.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": [
-    "ev"
-   ]
   }
  ]
 }
