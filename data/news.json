@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T00:46:17.911Z",
+ "generatedAt": "2026-12-27T07:13:12.696Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -18,8 +18,9 @@
   },
   {
    "id": "elektrowoz",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "autokult",
@@ -89,6 +90,147 @@
   }
  ],
  "items": [
+  {
+   "id": "266022d62f98",
+   "title": "500 zł mandatu i 12 punktów za nawigację? Przepisy są bezwzględne",
+   "url": "https://www.auto-swiat.pl/porady/nawigacja-w-telefonie-a-mandat-jest-jedna-wazna-granica-ktorej-nie-wolno-przekroczyc/dcjkjel",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-27T06:54:42.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "de152078b242",
+   "title": "O lepsze używane SUV-y trudno. Sprawdziłem dwie generacje Toyoty RAV4 i Kię Sportage",
+   "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/czy-uzywana-toyota-rav4-to-dobry-samochod-porownalem-z-kia-sportage/m2813sc",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-27T06:37:00.000Z",
+   "makes": [
+    "kia",
+    "toyota"
+   ],
+   "topics": [
+    "test"
+   ]
+  },
+  {
+   "id": "869915c16281",
+   "title": "Jeżeli widzisz tę żółtą kontrolkę, to wiedz, że coś się dzieje. Nie ignoruj, bo pożałujesz",
+   "url": "https://www.auto-swiat.pl/porady/dlaczego-wlacza-sie-kontrolka-cisnienia-opon-choc-nie-ma-przebicia-prosta-sprawa/ph98zmb",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-27T06:10:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "070148a929ae",
+   "title": "350 tys. kierowców nie złożyło podania. \"Okienko\" zamyka się w marcu",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-350-tys-kierowcow-nie-zlozylo-podania-okienko-zamyka-sie-w-m,nId,23592928",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-27T05:55:03.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "98cf759e2863",
+   "title": "Prawo mówi 1,6 mm, eksperci 4 mm. Ważna zasada przy oponach",
+   "url": "https://motoryzacja.interia.pl/porady/news-prawo-mowi-1-6-mm-eksperci-4-mm-wazna-zasada-przy-oponach,nId,23592916",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-27T05:35:02.000Z",
+   "makes": [],
+   "topics": [
+    "test"
+   ]
+  },
+  {
+   "id": "edf51bb43ab0",
+   "title": "Te silniki Volvo są najlepsze. Zapytaliśmy mechaników serwisujących szwedzkie auta",
+   "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/ktore-silniki-volvo-sa-najlepsze-mechanik-bez-trudu-pokazal-mi-te-pancerne/x6ltnxc",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-27T05:11:00.000Z",
+   "makes": [
+    "volvo"
+   ],
+   "topics": []
+  },
+  {
+   "id": "bb155359bc17",
+   "title": "Fotoradar nie błysnął? To jeszcze nie powód do radości. Wyjaśniam, kiedy robi zdjęcie",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/czy-fotoradar-musi-blysnac-kiedy-robi-zdjecie-i-przy-jakiej-predkosci/8nw2lm8",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-27T04:57:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "c31bcdd425a7",
+   "title": "Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers",
+   "url": "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-27T04:48:11.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "I’ve been driving electric for 15 years, and lately I’ve been thinking about an idea that sounds strange at first: climate has won transportation and electricity generation, but no longer motivates…"
+  },
+  {
+   "id": "d66419259e7f",
+   "title": "Czerwona lampka miga na przedniej szybie. Co to oznacza?",
+   "url": "https://motoryzacja.interia.pl/porady/eksploatacja/news-czerwona-lampka-miga-na-przedniej-szybie-co-to-oznacza,nId,23591405",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-27T04:45:02.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "75dfbda5e2fb",
+   "title": "Is There A Difference Between A Car That's Self-Driving And One That's Autonomous?",
+   "url": "https://www.jalopnik.com/2353334/difference-between-self-driving-autonomous-car/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-27T04:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Depending on which driving tasks a car can do without human supervision, it may be called either self-driving or autonomous, and there's a difference."
+  },
+  {
+   "id": "7a7304cb0ab8",
+   "title": "XPENG YoYo Offers Business Class Robotaxi Service",
+   "url": "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-27T04:11:45.000Z",
+   "makes": [
+    "xpeng"
+   ],
+   "topics": [
+    "launch",
+    "test",
+    "ev"
+   ],
+   "lead": "Last month, I had the opportunity to take a test ride in an XPENG YoYo Robotaxi near their headquarters in Guangzhou, ahead of its recent public launch. I was accompanied by my friend Dan Caesar of…"
+  },
+  {
+   "id": "395a96b489ee",
+   "title": "One Generation Of This Early Unibody Off-Roader Is Still Going After Nearly 50 Years",
+   "url": "https://www.jalopnik.com/2355641/one-generation-of-the-lada-niva-legend-early-unibody-off-roader-50-years/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-27T00:50:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Sure, some SUVs are rugged, but did anybody expect this one to mark a half-century in just one generation? Yet it will celebrate that anniversary in April 2027."
+  },
   {
    "id": "57cbf722f102",
    "title": "6 New Compact SUVs You Can Buy With 0% Financing In December",
@@ -11042,161 +11184,6 @@
    "published": "2026-12-18T16:28:00.000Z",
    "makes": [],
    "topics": []
-  },
-  {
-   "id": "02c309043cf9",
-   "title": "Need For Speed? This-500 HP BMW E46 M3 GTR Restomod Is Our Teenage Gaming Fantasy Made Real",
-   "url": "https://www.carscoops.com/2350549/bmw-m3-gtr-e46-restomod/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-18T16:26:32.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": [],
-   "lead": "'Need For Speed: Most Wanted' has come to life with this restromod of the E46 M3 GTR hero car."
-  },
-  {
-   "id": "824f160fedd8",
-   "title": "The moment Marc Marquez changed his approach to MotoGP in 2026",
-   "url": "https://www.motorsport.com/motogp/news/the-moment-marc-marquez-changed-his-approach-to-motogp-in-2026/10883623/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-18T16:24:36.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport",
-    "recall"
-   ]
-  },
-  {
-   "id": "012165910a33",
-   "title": "Nowy Nissan siadł na glebie. Jest mrocznie",
-   "url": "https://autoblog.spidersweb.pl/nowy-nissan-siadl-na-glebie-jest-mrocznie",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-18T16:22:00.000Z",
-   "makes": [
-    "nissan"
-   ],
-   "topics": []
-  },
-  {
-   "id": "41a8a0a20622",
-   "title": "Push for $3,500 EV incentives in up to 10 more states is the wrong fix",
-   "url": "https://electrek.co/2026/12/18/state-ev-incentives-3500-mike-murphy-wrong-approach/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-18T16:19:51.000Z",
-   "makes": [],
-   "topics": [
-    "launch",
-    "ev"
-   ],
-   "lead": "The lobbying group that helped California launch its $3,500 EV rebate now wants the same incentive in eight to 10 more states next year, starting with Michigan and Texas. It’s an attempt to replace…"
-  },
-  {
-   "id": "c54c0a54b58b",
-   "title": "Remembering Greg Biffle's greatest triumphs as a NASCAR driver",
-   "url": "https://www.motorsport.com/nascar-cup/news/remembering-greg-biffles-greatest-moments-as-a-nascar-driver/10883601/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-18T16:14:20.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport",
-    "recall"
-   ]
-  },
-  {
-   "id": "3008911e5157",
-   "title": "Żołnierze będą jeździć Dacią Tribrid. To specjalny rodzaj hybrydy",
-   "url": "https://autoblog.spidersweb.pl/dacia-bigster-tribrid-wojsko-francja",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-18T16:08:00.000Z",
-   "makes": [
-    "dacia"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "b4393635496e",
-   "title": "Colorado Boosts EV Purchase Incentives To Up To $7,500—If You're Lucky",
-   "url": "https://insideevs.com/news/819410/colorad-introduces-new-ev-incentive/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-18T16:07:55.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "b838a65e53b2",
-   "title": "The Microverdi Might Be The Perfect Mini-SUV For Europe",
-   "url": "https://www.carscoops.com/2350513/microverdi-electric-suv/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-18T16:04:49.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "Its short range and low speeds make the Microverdi the perfect local runabout. It can transform into a convertible, a pickup, or a doorless off-road buggy."
-  },
-  {
-   "id": "9feaa7d1ad40",
-   "title": "Rimac Has Built Its Last Nevera. And There's No Successor Planned",
-   "url": "https://www.motor1.com/news/819421/rimac-nevera-no-successor-planned/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-18T15:55:30.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "da2b4431f2f6",
-   "title": "Scout Will Officially Build A Mercedes G-Wagen Rival For Audi",
-   "url": "https://www.jalopnik.com/2350469/scout-will-build-mercedes-g-wagen-rival-audi/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-18T15:34:43.000Z",
-   "makes": [
-    "audi",
-    "mercedes-benz"
-   ],
-   "topics": [],
-   "lead": "The new Audi won't just be built by Scout. The announcement confirms it will be built on the Scout platform."
-  },
-  {
-   "id": "7dcd419b2e4e",
-   "title": "Google’s Data Centres Have 1 GW of Demand Response Deals. The Computing Still Comes First.",
-   "url": "https://cleantechnica.com/2026/12/18/googles-data-centres-have-1-gw-of-demand-response-deals-the-computing-still-comes-first/",
-   "source": "cleantechnica",
-   "lang": "en",
-   "published": "2026-12-18T15:30:39.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "Google announced in March that it had signed 1 GW of data-centre demand-response capacity into electricity contracts with five US utilities. Selected machine-learning workloads can be delayed or…"
-  },
-  {
-   "id": "6398ad62285e",
-   "title": "Lexus is finding its footing with EVs, but the 3-row TZ could be its ‘biggest’ hit yet",
-   "url": "https://electrek.co/2026/12/18/lexus-finding-footing-evs-3-row-tz-could-be-biggest-hit-yet/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-18T15:29:23.000Z",
-   "makes": [
-    "lexus",
-    "toyota"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Lexus isn’t exactly known for its EVs, but Toyota’s luxury brand is starting to make some headway. Now, its first three-row electric SUV, the TZ, is rolling out."
   }
  ]
 }
