@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T23:51:19.862Z",
+ "generatedAt": "2026-12-28T06:28:03.117Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -18,9 +18,8 @@
   },
   {
    "id": "elektrowoz",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "autokult",
@@ -91,6 +90,128 @@
  ],
  "items": [
   {
+   "id": "5dd1f60054d9",
+   "title": "Zmieniłem opony sezonowe na całoroczne, a potem... przyszła zima. Czy to był dobry wybór?",
+   "url": "https://www.auto-swiat.pl/porady/opony-caloroczne-zamiast-zimowych-czy-to-sie-sprawdza-w-sniezna-zime/dvk9rfr",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-28T05:32:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "ba7911c2b606",
+   "title": "Pick-up z rzadką, ale groźną wadą silnika. Dotyczy nawet małych przebiegów",
+   "url": "https://motoryzacja.interia.pl/samochody-uzywane/news-uzywany-ford-ranger-najwiekszym-wrogiem-tego-pick-upa-jest-r,nId,23593254",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-28T05:30:01.000Z",
+   "makes": [
+    "ford"
+   ],
+   "topics": []
+  },
+  {
+   "id": "544f77339453",
+   "title": "Tak działają dopłaty. Auta elektryczne drożeją w Niemczech",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-tak-dzialaja-doplaty-auta-elektryczne-drozeja-w-niemczech,nId,23593277",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-28T05:15:01.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "231bb8532781",
+   "title": "Silnik 1HZ jest uważany za najtrwalszy, jaki kiedykolwiek powstał. Półtora mln km bez remontu",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/najtrwalszy-silnik-swiata-1hz-przejezdza-15-mln-km/56139h6",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-28T05:02:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "327448327870",
+   "title": "Te błędy niszczą akumulator. Kierowcy popełniają je nagminnie",
+   "url": "https://motoryzacja.interia.pl/porady/news-te-bledy-niszcza-akumulator-kierowcy-popelniaja-je-nagminnie,nId,23593194",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-28T04:50:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "5e748ebeae6b",
+   "title": "7 Of The Most Reliable Used Cadillacs You Can Get Pretty Cheap",
+   "url": "https://www.jalopnik.com/2352891/reliable-used-cadillacs-cheap/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-28T04:25:00.000Z",
+   "makes": [
+    "cadillac"
+   ],
+   "topics": [],
+   "lead": "From aging luxury sedans to full-size SUVs, these Cadillacs show how far depreciation can stretch a used-car budget, without sacrificing dependability."
+  },
+  {
+   "id": "0fae0eff0db4",
+   "title": "The Shift To Electric Transportation Is Opening New Career Paths Around The World",
+   "url": "https://cleantechnica.com/2026/12/27/the-shift-to-electric-transportation-is-opening-new-career-paths-around-the-world/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-28T04:02:38.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "From electric motorbikes in Kenya to e-buses in India and auto plants in Michigan, turning the EV shift into green jobs takes the right mix of policy, financing, and worker training. A low-carbon…"
+  },
+  {
+   "id": "5ed601be4cda",
+   "title": "More Reasons to Buy (& Not Buy) Rivian Stock",
+   "url": "https://cleantechnica.com/2026/12/27/more-reasons-to-buy-not-buy-rivian-stock/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-28T03:58:12.000Z",
+   "makes": [
+    "rivian",
+    "tesla"
+   ],
+   "topics": [],
+   "lead": "This short series on whether Rivian stock is a buy, or not, continues. As a quick recap, after writing a few stories about Rivian’s new Point to Point software package, and whether Rivian is…"
+  },
+  {
+   "id": "4fb61cd90432",
+   "title": "Here's What To Do When You See A Red And Yellow Diagonally Striped Flag When Boating",
+   "url": "https://www.jalopnik.com/2356047/what-to-do-red-yellow-diagonal-stripe-flag-boat-water/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-28T02:25:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "One of 26 nautical flags every boater should know, this so-called Yankee flag indicates a potentially dangerous situation that requires immediate attention."
+  },
+  {
+   "id": "612e8c873c60",
+   "title": "Pro skater Zion Wright tries his hand as a NASCAR Jackman - and 48 million people watched",
+   "url": "https://www.motorsport.com/culture/news/pro-skater-zion-wright-tries-his-hand-as-a-nascar-jackman-and-48-million-people-watched/10884601/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-28T00:25:36.000Z",
+   "makes": [
+    "chevrolet"
+   ],
+   "topics": [
+    "test",
+    "motorsport"
+   ]
+  },
+  {
    "id": "4df4aa31de4e",
    "title": "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids",
    "url": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
@@ -129,6 +250,23 @@
    ],
    "topics": [],
    "lead": "Mansory has given the Temerario a healthy boost in horsepower, as well as the usual carbon fiber add-ons to pretty much every part of the car."
+  },
+  {
+   "id": "c9d08c8efbaf",
+   "title": "BMW iX5 Neue Klasse, na papierze lider, przegrał z… Teslą Model Y L. Bo spowalnia ładowanie. Tesla z idealnym zestawem cech",
+   "url": "https://elektrowoz.pl/testy/bmw-ix5-neue-klasse-na-papierze-lider-przegral-z-tesla-model-y-l-bo-spowalnia-ladowanie-tesla-z-idealnym-zestawem-cech/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2026-12-27T22:25:11.000Z",
+   "makes": [
+    "bmw",
+    "tesla"
+   ],
+   "topics": [
+    "test",
+    "ev"
+   ],
+   "lead": "Amerykański kanał Out of Spec Reviews przeprowadził długodystansowy test kilku samochodów elektrycznych podczas podróży trzecią najdłuższą autostradą w Stanach Zjednoczonych, Interstate..."
   },
   {
    "id": "19033b69882f",
@@ -11044,146 +11182,6 @@
     "leapmotor"
    ],
    "topics": []
-  },
-  {
-   "id": "6e211e781147",
-   "title": "Eddie Irvine sees shades of Michael Schumacher in Max Verstappen: \"Monster every lap\"",
-   "url": "https://www.motorsport.com/f1/news/eddie-irvine-sees-shades-of-michael-schumacher-in-max-verstappen-monster-every-lap/10883901/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-19T12:35:02.000Z",
-   "makes": [
-    "mclaren",
-    "mercedes-benz"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "b17151b48009",
-   "title": "Volvo zapłaci rachunki za prąd. Rusza program zwrotu kosztów ładowania",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-volvo-zaplaci-rachunki-za-prad-rusza-program-zwrotu-kosztow,nId,23590190",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-19T12:26:53.000Z",
-   "makes": [
-    "volvo"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "0c3217b5b0ac",
-   "title": "Oto nowy silnik do starego Porsche. Jest w cenie Cayenne GTS",
-   "url": "https://autoblog.spidersweb.pl/porsche-911-nowy-silnik-chlodzony-powietrzem",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-19T12:06:00.000Z",
-   "makes": [
-    "porsche"
-   ],
-   "topics": []
-  },
-  {
-   "id": "cff1b56a60d9",
-   "title": "4 Cheap Exotics You Might Actually Be Able To Afford",
-   "url": "https://www.jalopnik.com/2345097/cheap-exotics-you-might-actually-afford/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-19T12:05:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "Exotic cars come with high price tags. That's just how it is. However, it doesn't mean you can't own one, as these models are pretty cheap on the used market.."
-  },
-  {
-   "id": "c2f1302373f0",
-   "title": "Why Jenson Button initially thought Garage 56 at Le Mans was \"the biggest mistake of my life\"",
-   "url": "https://www.motorsport.com/culture/news/button-thought-garage-56-at-le-mans-was-the-biggest-mistake-of-my-life/10883859/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-19T12:00:03.000Z",
-   "makes": [],
-   "topics": [
-    "test",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "02bb7cef7a96",
-   "title": "BMW X5 F15 (2013–2018) – opinie i typowe usterki",
-   "url": "https://autokult.pl/bmw-x5-f15-2013-2018-opinie-i-typowe-usterki,7345154815314400a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-19T11:45:43.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": []
-  },
-  {
-   "id": "05e4a20e8c49",
-   "title": "Kimi Antonelli’s first autograph as F1 world champion goes on a one-of-one Topps card",
-   "url": "https://www.motorsport.com/f1/news/kimi-antonellis-first-autograph-as-f1-world-champion-goes-on-a-one-of-one-topps-card/10883905/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-19T11:23:30.000Z",
-   "makes": [],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "0eeff54cfb0c",
-   "title": "Alex Rins opens up on mental toll of difficult Yamaha years in MotoGP",
-   "url": "https://www.motorsport.com/motogp/news/alex-rins-opens-up-on-mental-toll-of-difficult-yamaha-years-in-motogp/10883689/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-19T11:08:35.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "281214a19174",
-   "title": "Ciężarówka pędziła 137 km na godz. Żandarmi nie uwierzyli w tłumaczenie kierowcy",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/ciezarowka-pedzila-137-kmh-na-autostradzie-a4-zandarmi-zatrzymali-20-latka/xs71ybs",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-19T11:03:10.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "ea594c98a2e8",
-   "title": "Guenther Steiner says Fred Vasseur “regrets” signing Lewis Hamilton in Michael Schumacher comparison",
-   "url": "https://www.motorsport.com/f1/news/steiner-says-vasseur-regrets-signing-lewis-hamilton-and-contrasts-him-with-michael-schumacher/10883864/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-19T11:00:02.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": []
-  },
-  {
-   "id": "dedfd1d23ed5",
-   "title": "George Russell teases January reveal for \"summery\" new car he came up with in 2023",
-   "url": "https://www.motorsport.com/f1/news/george-russell-teases-january-reveal-for-summery-new-car-he-came-up-with-in-2023/10883898/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-19T10:49:31.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": [
-    "launch",
-    "motorsport"
-   ],
-   "launchDate": "2023-01"
   }
  ]
 }
