@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T23:36:43.075Z",
+ "generatedAt": "2026-12-30T06:22:47.029Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -70,7 +70,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 122
+   "count": 124
   },
   {
    "id": "motor1",
@@ -89,6 +89,177 @@
   }
  ],
  "items": [
+  {
+   "id": "ab7e96629e4c",
+   "title": "This Huge Cabless Electric Mining Truck Can Swap Its Battery In Six Minutes",
+   "url": "https://insideevs.com/news/820269/cabless-electric-mining-truck-battery-swap-6-minutes/",
+   "source": "insideevs",
+   "lang": "en",
+   "published": "2026-12-30T06:15:04.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "aff23cc00706",
+   "title": "NORWEGIA na drodze do energetycznego kolapsu. Już 36 proc. aut na drogach to elektryki. W DANII 26 proc., w NIEMCZECH 5 proc.",
+   "url": "https://elektrowoz.pl/oze/norwegia-na-drodze-do-energetycznego-kolapsu-juz-36-proc-aut-na-drogach-to-elektryki-w-danii-26-proc-w-niemczech-5-proc/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2026-12-30T06:07:54.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Sceptycy od dawna twierdzili, że zwiększająca się liczba samochodów elektrycznych doprowadzi do energetycznej zapaści i regularnych zaciemnień, „gdy wszyscy podłączą się..."
+  },
+  {
+   "id": "5c349fc3d465",
+   "title": "Tesla Bans Cybercab Resales Under Threat Of A $50,000 Fine",
+   "url": "https://www.carscoops.com/2359696/tesla-cybercab-resale-ban/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-30T06:03:15.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": [],
+   "lead": "Tesla's Cybercab order agreement puts strict limits on what private owners can do with their cars, and the resale rules go beyond the Cybertruck's."
+  },
+  {
+   "id": "34f4c84212d0",
+   "title": "Check engine i błąd P0420. Ta kombinacja może oznaczać kosztowną naprawę",
+   "url": "https://motoryzacja.interia.pl/porady/eksploatacja/news-check-engine-i-blad-p0420-ta-kombinacja-moze-oznaczac-koszto,nId,23593817",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-30T05:40:04.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "508a82cfcf21",
+   "title": "Mamy wyniki Wielkiego Testu Auto Świata 2026. Niektórzy woleliby ich nie widzieć",
+   "url": "https://www.auto-swiat.pl/testy/porownania-samochodow/wielki-test-auto-swiata-2026-wyniki-jest-dwoch-dominatorow-i-wiele-wpadek/6mwxl19",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-30T05:36:00.000Z",
+   "makes": [],
+   "topics": [
+    "test"
+   ]
+  },
+  {
+   "id": "d2a9c7d0a7d8",
+   "title": "1000 aut na godzinę. Niemcy mają nowy sposób na źle parkujących",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-niemcy-maja-nowy-sposob-na-zle-parkujacych-takie-auta-jezdza,nId,23594137",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-30T05:20:04.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "3cd5138b6c90",
+   "title": "Dlaczego radzieckie ciężarówki były niebieskie? To nie przez Chruszczowa",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/dlaczego-radzieckie-traktory-i-ciezarowki-byly-niebieskie-wyjasnienie-jest-proste/65yrc12",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-30T05:02:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "ff1707332409",
+   "title": "Przegapisz zjazd i jedziesz kilometr. Takie jest największe rondo w Polsce",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-przegapisz-zjazd-i-jedziesz-kilometr-takie-jest-najwieksze-r,nId,23593637",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-30T04:25:03.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "c317dc7c99eb",
+   "title": "Michael Schumacher's Perfect Spec Bugatti EB110 SS Is Going Up For Auction So You Can Recreate His Iconic Fit Pics",
+   "url": "https://www.jalopnik.com/2358491/michael-schumacher-bugatti-eb110-ss-auction-iconic-fit-pics/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-30T04:25:00.000Z",
+   "makes": [
+    "bugatti"
+   ],
+   "topics": [],
+   "lead": "RM Sotheby's will be auctioning off the yellow-over-blue supercar in February at Rétromobile Paris, with an estimate of around $8 million."
+  },
+  {
+   "id": "4382196d6b06",
+   "title": "XPENG’S XENITH Forms Strategic Partnership with Senior Auto and JOYNEXT to Accelerate the Commercial Adoption of XPENG’S Turing AI Chip",
+   "url": "https://cleantechnica.com/2026/12/29/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-joynext-to-accelerate-the-commercial-adoption-of-xpengs-turing-ai-chip/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-30T03:47:18.000Z",
+   "makes": [
+    "volkswagen",
+    "xpeng"
+   ],
+   "topics": [],
+   "lead": "XPENG’s chip business arm, XENITH, partners with SENIOR AUTO and JOYNEXT to jointly develop high-performance domain controllers and L4 Physical AI solutions for heavy-duty transportation and…"
+  },
+  {
+   "id": "75d8988f53c9",
+   "title": "ID. EVERY1 Becomes ID. Up",
+   "url": "https://cleantechnica.com/2026/12/29/id-every1-becomes-id-up/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-30T02:50:37.000Z",
+   "makes": [
+    "volkswagen"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Small name with a great success story — Volkswagen is continuing its naming strategy and bringing back the up! as the all-electric ID. Up Entry-level mobility — the ID. Up carries the idea of the…"
+  },
+  {
+   "id": "9ef7a5e29102",
+   "title": "300 XCMG autonomous, battery-swapping haul trucks get trucks to work",
+   "url": "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-30T01:47:41.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Over 300 driverless, battery-electric haul trucks are currently hard at work in China’s Yimin open-pit mine, where automated battery swaps take less than six minutes and the machines are built to…"
+  },
+  {
+   "id": "27da680048df",
+   "title": "First-ever STIHL electric snow blower clears a 10 car driveway on a single charge",
+   "url": "https://electrek.co/2026/12/29/stihl-first-ever-electric-snow-blower-clears-a-10-car-driveway-on-a-single-charge/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-30T01:08:20.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "As if to prove there’s no business like snow business the lawncare experts at STIHL are expanding their lineup with the new SFA 120, the company’s first-ever electric snow blower – and it’s packing…"
+  },
+  {
+   "id": "7e5510d0164a",
+   "title": "Not Even Purple And Pink Paint Stopped This Porsche 911 S/T From Selling For Almost $800k",
+   "url": "https://www.carscoops.com/2359624/purple-porsche-911-s-t-bat-auction/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-30T00:12:24.000Z",
+   "makes": [
+    "porsche"
+   ],
+   "topics": [],
+   "lead": "Finished in Ultraviolet over Ruby Star magnesium wheels with 47 bespoke options, this wild 798-mile spec proved loud colors still pay off at auction."
+  },
   {
    "id": "8dd1565482a3",
    "title": "How Formula 1's drivers spent Christmas during the winter shutdown",
@@ -11098,180 +11269,6 @@
     "ev"
    ],
    "lead": "A Southern California father facing felony child endangerment charges after his 12-year-old son crashed an electric motorcycle is fighting to have the case dismissed, arguing that he had already…"
-  },
-  {
-   "id": "a15bad09a4e3",
-   "title": "Kia’s electric vans are about to get even smarter",
-   "url": "https://electrek.co/2026/12/21/kias-electric-vans-smarter/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-21T16:49:47.000Z",
-   "makes": [
-    "kia"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Kia has a much bigger plan for its electric vans that goes beyond hauling people or packages."
-  },
-  {
-   "id": "964e403a339e",
-   "title": "EU Ministers Fail to Agree Car Emission and Made in Europe Laws",
-   "url": "https://cleantechnica.com/2026/12/21/eu-ministers-fail-to-agree-car-emission-and-made-in-europe-laws/",
-   "source": "cleantechnica",
-   "lang": "en",
-   "published": "2026-12-21T16:38:59.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ],
-   "lead": "The deal crashed after Germany, France and Italy rewrote the proposal to favour biofuels vehicles over affordable electric vehicles. EU governments failed today to reach a position on the revised CO2…"
-  },
-  {
-   "id": "8fa43425472a",
-   "title": "Polacy pokochali tę wersję VW. Teraz trafiła do gamy miejskiego SUV-a",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/vw-t-cross-teraz-takze-w-bazowej-wersji-pure-sprawdzam-ceny-i-wyposazenie/1sjhrpx",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-21T16:38:08.000Z",
-   "makes": [
-    "volkswagen"
-   ],
-   "topics": []
-  },
-  {
-   "id": "3afc5df78a3f",
-   "title": "Wielki spór o przyszłość motoryzacji. Unijne plany legły w gruzach",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-wielki-spor-o-przyszlosc-motoryzacji-unijne-plany-legly-w-gr,nId,23591116",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-21T16:26:15.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "9dc30d1cab7a",
-   "title": "MEPC 85: Are Maritime Climate Negotiations Back to Square One?",
-   "url": "https://cleantechnica.com/2026/12/21/mepc-85-are-maritime-climate-negotiations-back-to-square-one/",
-   "source": "cleantechnica",
-   "lang": "en",
-   "published": "2026-12-21T16:21:23.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "In October 2025, IMO member states delayed the adoption of a global maritime climate deal. Two weeks ago, at the end of this postponement, they were not able to reach a compromise around the Net-Zero…"
-  },
-  {
-   "id": "f608134c05f8",
-   "title": "Diagnosta już nie jest twoim przyjacielem. Chłopaki dają za mały procent",
-   "url": "https://autoblog.spidersweb.pl/badanie-techniczne-przeglady-nowe-zasady-projekt-2027",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-21T16:05:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "c74ebca9a627",
-   "title": "How KTM's new signing is better prepared than ever for his next MotoGP challenge",
-   "url": "https://www.motorsport.com/motogp/news/how-ktm-new-signing-is-better-prepared-than-ever-for-his-next-motogp-challenge/10884119/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-21T16:02:49.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "fa9dac592a20",
-   "title": "Tesla zapowiada TAD/FSD w Szwajcarii. Polska czeka na styczeń",
-   "url": "https://elektromobilni.pl/tesla-zapowiada-tad-w-szwajcarii-polska-czeka/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-21T16:00:00.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": []
-  },
-  {
-   "id": "0c34d047cbe7",
-   "title": "2027 Mercedes-AMG GT55 4-Door Coupe Is A Jekyll And Hyde Beast Of Your Own Making",
-   "url": "https://www.jalopnik.com/2351835/2027-mercedes-amg-gt55-4-door-coupe-cota-track-first-drive-review/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-21T16:00:00.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "After two days driving the electric AMG GT on the road and on track at COTA, I can safely I've never experienced something like this car before."
-  },
-  {
-   "id": "d0dd90357354",
-   "title": "I Drove The Wildest Mercedes EV On An F1 Track. It Was Absolute Madness",
-   "url": "https://insideevs.com/reviews/819464/mercedes-amg-gt-electric-review/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-21T16:00:00.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": [
-    "ev",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "83c0ba983d74",
-   "title": "Chip Ganassi Racing veteran engineer Julian Robertson to retire at end of year",
-   "url": "https://www.motorsport.com/indycar/news/chip-ganassi-racing-veteran-engineer-julian-robertson-to-retire-at-end-of-year/10884261/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-21T15:59:41.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "895a25bf083c",
-   "title": "Rinus VeeKay returns to Hollinger Motorsport for 2027 and beyond",
-   "url": "https://www.motorsport.com/indycar/news/rinus-veekay-returns-to-hollinger-motorsport-for-2027-and-beyond/10884254/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-21T15:26:55.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "287b4203499d",
-   "title": "These Are The Best Automotive Holiday Gifts, According To Our Readers",
-   "url": "https://www.jalopnik.com/2351038/whats-the-best-automotive-holiday-gift-reader-answers/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-21T15:25:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "Some of you want entire classic cars for the holidays, while other Jalops are a bit more realistic, asking for things like shop towels or emergency kits."
-  },
-  {
-   "id": "77bca56d8171",
-   "title": "Do Polski wchodzi nowa marka. HWA celuje w koneserów",
-   "url": "https://moto.wp.pl/do-polski-wchodzi-nowa-marka-hwa-celuje-w-koneserow-7364058591467936a",
-   "source": "wp-moto",
-   "lang": "pl",
-   "published": "2026-12-21T15:21:14.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": [
-    "motorsport"
-   ]
   }
  ]
 }
