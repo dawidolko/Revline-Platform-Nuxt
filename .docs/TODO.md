@@ -22,6 +22,7 @@ Version 1.0.0 is live at https://revline.dawidolko.pl over HTTPS. The data refre
 
 ## Done
 
+- [x] Launch calendar dates read only from sentences that look ahead (`scripts/lib/launch-date.ts`), checked on 490 feed items on 2026-12-30.
 - [x] Data jobs for publisher feeds, EU Safety Gate and NHTSA, with a real first snapshot; hourly refresh workflow.
 - [x] Screens: news, recalls, garage, launch calendar, makes, sources, support, accessibility; Polish and English.
 - [x] Quality scripts: `check:secrets`, `typecheck`, `lint`, `format:check`, `test`, `build`, `verify`.
@@ -37,4 +38,3 @@ Version 1.0.0 is live at https://revline.dawidolko.pl over HTTPS. The data refre
 - [ ] **Patronite.** The owner gives the profile address: set `PATRONITE_URL` in `src/config/site.ts` and add the `custom:` entry to `.github/FUNDING.yml`.
 - [ ] **Logos.** About twenty makes have no logo in simple-icons (Lexus, Dodge, GMC, ...): add them from Wikimedia Commons when a licence page allows it.
 - [ ] **Photos per make.** Make pages use a pool of eight generic road photos; replace with make-specific CC0 photos.
-- [ ] **Launch calendar quality.** Dates come from headlines; review false positives.
