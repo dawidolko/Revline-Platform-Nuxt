@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- News, recalls and dates refresh again: the audit in CI stopped the data job on `tar` and `node-forge`; both are held at their patched versions.
 - The launch calendar shows only dates that lie ahead. A car launched in March, a guess ("could debut in July") or a race weekend no longer appears as a coming premiere, and a model year in the headline is no longer taken for the year of the premiere. Dates read before this change leave the list with their articles, within 14 days.
 
 ## 1.3.2 (2026-12-26)
