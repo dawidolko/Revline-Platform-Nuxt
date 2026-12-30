@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The launch calendar shows only dates that lie ahead. A car launched in March, a guess ("could debut in July") or a race weekend no longer appears as a coming premiere, and a model year in the headline is no longer taken for the year of the premiere. Dates read before this change leave the list with their articles, within 14 days.
+
 ## 1.3.2 (2026-12-26)
 
 New pictures for shared links and clearer production dates.

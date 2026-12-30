@@ -14,6 +14,8 @@ Refresh: hourly.
 
 Terms and robots.txt read on 2026-12-01 and 2026-12-02. "Lead" means a short quotation of at most 200 characters from the feed description; everywhere else Revline shows the headline, the date, the publisher and the link.
 
+The launch calendar reads a premiere date from the headline or the description (`scripts/lib/launch-date.ts`). A sentence counts only when it looks ahead; past events, guesses, motorsport and months more than eight months away without a year are left out, because a missing date is better than a wrong one.
+
 | Publisher                                                                       | Language | Feed                                | Shown           | Terms                                                             |
 | ------------------------------------------------------------------------------- | -------- | ----------------------------------- | --------------- | ----------------------------------------------------------------- |
 | Auto Świat                                                                      | pl       | https://www.auto-swiat.pl/.feed     | headline        | https://premium.onet.pl/regulamin                                 |

@@ -18,7 +18,8 @@ import { findMakes, findTopics } from '../../shared/taxonomy.ts';
 import type { FeedStatus, NewsItem, NewsSnapshot } from '../../shared/types.ts';
 import { pause, politeFetch } from '../lib/http.ts';
 import { readSnapshot, writeSnapshot } from '../lib/files.ts';
-import { cleanLead, excerpt, findLaunchDate, plainText, stableId } from '../lib/text.ts';
+import { findLaunchDate } from '../lib/launch-date.ts';
+import { cleanLead, excerpt, plainText, stableId } from '../lib/text.ts';
 
 const KEEP_DAYS = 14;
 const MAX_ITEMS = 900;
@@ -107,8 +108,8 @@ export function parseFeed(xml: string, source: FeedSource, now: Date): NewsItem[
       topics,
     };
     if (source.lead && description.length > 20) item.lead = excerpt(description, LEAD_LENGTH);
-    if (topics.includes('launch')) {
-      const launchDate = findLaunchDate(title, published) ?? findLaunchDate(context, published);
+    if (topics.includes('launch') && !topics.includes('motorsport')) {
+      const launchDate = findLaunchDate(title, description, published);
       if (launchDate) item.launchDate = launchDate;
     }
     items.push(item);
