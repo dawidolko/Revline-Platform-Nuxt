@@ -68,6 +68,7 @@
     "esbuild@0.28.2": true
   },
   "overrides": {
-    "tar": "^8.0.5"
+    "node-forge": "^1.6.0",
+    "tar": "^8.2.3"
   }
 }
