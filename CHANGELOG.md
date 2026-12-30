@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- News, recalls and dates refresh again: the audit in CI stopped the data job on `tar` and `node-forge`; both are held at their patched versions.
+
 ## 1.3.2 (2026-12-26)
 
 New pictures for shared links and clearer production dates.
