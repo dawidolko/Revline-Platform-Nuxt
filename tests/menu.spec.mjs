@@ -1,7 +1,10 @@
 /*
  * Mobile menu: opens from the Menu button, traps focus inside the dialog,
  * closes on Escape and on navigation, and the footer's back-to-top button
- * returns to the top of the page. Needs a built site at TEST_BASE_URL.
+ * returns to the top of the page. After a navigation the router scrolls to the
+ * top by itself, smoothly. While that runs, Chromium drops a second smooth scroll
+ * to the same place, so the test goes to the footer only after the router's scroll.
+ * Needs a built site at TEST_BASE_URL.
  */
 
 import { chromium } from 'playwright';
@@ -33,6 +36,16 @@ check(
   await page.evaluate(() => !document.querySelector('dialog.drawer').open),
 );
 
+await page.evaluate(() => {
+  const scrollTo = window.scrollTo;
+  window.routerScrolled = new Promise((resolve) => {
+    window.scrollTo = (...args) => {
+      window.scrollTo = scrollTo;
+      window.scrollTo(...args);
+      resolve();
+    };
+  });
+});
 await page.click('.menu-btn:not(.drawer-close)');
 await page.click('dialog.drawer a.drawer-link >> nth=1');
 await page.waitForURL('**/recalls/');
@@ -41,7 +54,11 @@ check(
   await page.evaluate(() => !document.querySelector('dialog.drawer').open),
 );
 
-await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+await page.evaluate(() => window.routerScrolled);
+await page.waitForFunction(() => window.scrollY === 0);
+await page.evaluate(() =>
+  window.scrollTo({ top: document.body.scrollHeight, behavior: 'instant' }),
+);
 await page.click('.to-top');
 await page.waitForFunction(() => window.scrollY === 0);
 check('back to top scrolls to the top', true);
