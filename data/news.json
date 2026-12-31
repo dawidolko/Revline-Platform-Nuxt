@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T18:44:20.981Z",
+ "generatedAt": "2026-12-31T19:17:21.752Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -18,8 +18,9 @@
   },
   {
    "id": "elektrowoz",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "autokult",
@@ -70,7 +71,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 123
+   "count": 122
   },
   {
    "id": "motor1",
@@ -89,6 +90,34 @@
   }
  ],
  "items": [
+  {
+   "id": "8fa94757531e",
+   "title": "Autobusy pojadą nawet jak zabraknie paliwa i prądu. Warszawa gotowa na kryzys",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-autobusy-pojada-nawet-jak-zabraknie-paliwa-i-pradu-warszawa,nId,23594875",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-31T19:05:03.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "21cdb5a777f0",
+   "title": "Chery's Audi Fastback Impersonator Goes On Sale In China For $10K",
+   "url": "https://www.carscoops.com/2360092/chery-arrizo-7-sale-china-10000/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-31T19:00:00.000Z",
+   "makes": [
+    "audi",
+    "chery"
+   ],
+   "topics": [
+    "launch"
+   ],
+   "lead": "The Chery Arrizo 7 looks a lot like an Audi A5, yet costs a fraction of the price. It's not as well-equipped, but it's closer than you'd think at this price."
+  },
   {
    "id": "5fe10329485c",
    "title": "High Gas Prices Push Americans Toward Electric Vehicles, But Market & Policies Still Way Behind",
@@ -11199,33 +11228,6 @@
    "lang": "en",
    "published": "2026-12-23T09:55:06.000Z",
    "makes": [],
-   "topics": []
-  },
-  {
-   "id": "66b40d86c933",
-   "title": "Nowy SUV Toyoty nadchodzi. Nie odróżnisz od Ravki",
-   "url": "https://autoblog.spidersweb.pl/toyota-corolla-cross-2028-wizualizacja-co-wiadomo",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-23T09:43:00.000Z",
-   "makes": [
-    "toyota"
-   ],
-   "topics": []
-  },
-  {
-   "id": "ffbdb580a500",
-   "title": "Toyota zainwestuje w Chinach dwa miliardy. Fabryka Lexusa w Szanghaju ruszy za rok",
-   "url": "https://elektromobilni.pl/toyota-zainwestuje-w-chinach-dwa-miliardy-usd/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-23T09:30:00.000Z",
-   "makes": [
-    "byd",
-    "ford",
-    "lexus",
-    "toyota"
-   ],
    "topics": []
   }
  ]
