@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Support has two choices, GitHub Sponsors and Buy Coffee. The empty place kept for a Patronite link is gone, together with its texts.
+- The two support buttons on the support page can be read in the light theme: they were black on the black card.
 
 ## 1.3.3 (2026-12-31)
 
