@@ -2,9 +2,21 @@
 
 Work list for any coding agent or person. Read `AGENTS.md`, the README, [architecture](architecture.md), [data sources](data-sources.md) and [roadmap](roadmap.md) first. Tick a task only after its check passes.
 
-## State (2026-12-01)
+## State (2026-12-31)
 
-Version 1.0.0 is live at https://revline.dawidolko.pl over HTTPS. The data refresh runs hourly. What is left is listed under "Open".
+Version 1.3.3, live at https://revline.dawidolko.pl. Publisher feeds, EU Safety Gate and NHTSA; the data job runs hourly and redeploys. The scheduled run of 2026-12-31 10:51 UTC saved new data and failed in the deploy, see "Open".
+
+Progress: 67% (10 of 15 tasks of this list are done, each counts as one).
+
+## Who can take what
+
+| Who                              | Open tasks | Start with                                                  |
+| -------------------------------- | ---------- | ----------------------------------------------------------- |
+| An agent alone                   | 2          | Menu test that stops the redeploy.<br>Terms of the sources. |
+| An agent, then a person reads it | 2          | Logos.<br>Photos per make.                                  |
+| Any person                       | 0          | nothing                                                     |
+| The owner                        | 1          | Patronite.                                                  |
+| The lawyer                       | 0          | nothing                                                     |
 
 ## Rules
 
@@ -35,6 +47,8 @@ Version 1.0.0 is live at https://revline.dawidolko.pl over HTTPS. The data refre
 
 ## Open
 
-- [ ] **Patronite.** The owner gives the profile address: set `PATRONITE_URL` in `src/config/site.ts` and add the `custom:` entry to `.github/FUNDING.yml`.
-- [ ] **Logos.** About twenty makes have no logo in simple-icons (Lexus, Dodge, GMC, ...): add them from Wikimedia Commons when a licence page allows it.
-- [ ] **Photos per make.** Make pages use a pool of eight generic road photos; replace with make-specific CC0 photos.
+- [ ] **Patronite.** The owner gives the profile address, or decides that GitHub Sponsors and Buy Coffee are enough. Then set `PATRONITE_URL` in `src/config/site.ts` and add the `custom:` entry to `.github/FUNDING.yml`, or remove the constant. Who: person (the owner).
+- [ ] **Logos.** About twenty makes have no logo in simple-icons (Lexus, Dodge, GMC, ...): add them from Wikimedia Commons when a licence page allows it. Who: agent; review by a person.
+- [ ] **Photos per make.** Make pages use a pool of eight generic road photos; replace with make-specific CC0 photos. Who: agent; review by a person.
+- [ ] **Menu test that stops the redeploy.** On 2026-12-31 `tests/menu.spec.mjs` waited 30 seconds for the page to scroll back to the top and gave up, so fresh news stayed unpublished until the next run. Find out why the scroll stops and make the check firm. Who: agent.
+- [ ] **Terms of the sources.** `.docs/data-sources.md` asks for a new check of endpoints, limits, terms and attribution before v1.0.0, and 1.3.3 is out; the last one is from 2026-11-30. Who: agent.
