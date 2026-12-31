@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T21:22:34.024Z",
+ "generatedAt": "2026-12-31T02:40:59.071Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -70,7 +70,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 128
+   "count": 127
   },
   {
    "id": "motor1",
@@ -89,6 +89,126 @@
   }
  ],
  "items": [
+  {
+   "id": "4cc36e8ef87f",
+   "title": "NHTSA Delivers A Surprise Holiday Gift To Tesla",
+   "url": "https://cleantechnica.com/2026/12/30/tesla-door-handles-nhtsa-investigation-spacex-grok-elon-musk-congress/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-31T01:33:40.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": [],
+   "lead": "The NHTSA has just expanded its investigation into Tesla door handle malfunctions to cover all models and all years."
+  },
+  {
+   "id": "6900b8911bd1",
+   "title": "Update: The Latest on China’s 4,000-Meter Flying Generators",
+   "url": "https://cleantechnica.com/2026/12/30/update-the-latest-on-chinas-4000-meter-flying-generators/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-31T00:25:58.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Cleantechnica has been covering the development of China’s flying turbines because it seems to have the most potential in airborne power generations. Unlike kites and sails these wind power…"
+  },
+  {
+   "id": "70c8cd9d5416",
+   "title": "China just rolled out a massive 25 MW offshore wind turbine",
+   "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-30T23:13:41.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "China’s Shanghai Electric has just rolled its first 25-megawatt (MW) offshore wind turbine off the production line – and each turbine is able to have its own energy storage system."
+  },
+  {
+   "id": "d759fe533283",
+   "title": "Nawet ADAC zauważył, że dodatkowe 25 km zasięgu za prawie 25 000 euro w BMW i3 to może nie być interes życia",
+   "url": "https://elektrowoz.pl/testy/nawet-adac-zauwazyl-ze-dodatkowe-25-km-zasiegu-za-prawie-25-000-euro-w-bmw-i3-to-moze-nie-byc-interes-zycia/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2026-12-30T22:38:26.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": [
+    "test",
+    "ev"
+   ],
+   "lead": "Niemiecki ADAC zaktualizował swój ranking zasięgów samochodów elektrycznych o najnowsze modele. Testerzy sprawdzili m.in. BMW i3 50 xDrive i doszli do..."
+  },
+  {
+   "id": "86a6edb97f92",
+   "title": "BYD to put 300 of its 5 minute EV flash chargers across Spain by 2028",
+   "url": "https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-30T22:33:44.000Z",
+   "makes": [
+    "byd"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "BYD is planning to bring as many as 300 of its ultra-fast Flash Charging stations to Spain by 2028, expanding a network built around chargers capable of delivering up to 1,500 kW and topping off one…"
+  },
+  {
+   "id": "ac64d2080d65",
+   "title": "Podcast: our predictions in electrification in 2027",
+   "url": "https://electrek.co/2026/12/30/podcast-our-predictions-in-electrification-in-2027/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-30T22:07:08.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "On the Electrek Podcast , we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss our predictions in electrification in 2027."
+  },
+  {
+   "id": "71b5d6bc80f7",
+   "title": "XPENG’S 100,000th Overseas Delivery of 2026 Sees a Returning Customer Take Home Norway’s First G9L",
+   "url": "https://cleantechnica.com/2026/12/30/xpengs-100000th-overseas-delivery-of-2026-sees-a-returning-customer-take-home-norways-first-g9l/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-30T22:01:56.000Z",
+   "makes": [
+    "xpeng"
+   ],
+   "topics": [],
+   "lead": "XPENG marked its 100,000th overseas vehicle delivery of 2026 in Norway, the company’s first overseas market and the starting point of its international expansion. The milestone vehicle was the XPENG…"
+  },
+  {
+   "id": "598805fb1cb7",
+   "title": "Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version",
+   "url": "https://electrek.co/2026/12/30/genesis-gv90-draws-1500-orders-20-days-half-140k-coach-door-version/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2026-12-30T22:00:00.000Z",
+   "makes": [
+    "genesis"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Genesis’ first full-size electric flagship is finally here. The GV90 reportedly drew around 1,500 orders in about 20 days, with half of buyers opting for the ultra-luxury Neolun version with coach…"
+  },
+  {
+   "id": "d01543e2e521",
+   "title": "Tesla Cybercab Won't Operate At All In Heavy Rain Or Temps Below 28 Degrees, And It Tops Out At 50 MPH",
+   "url": "https://www.jalopnik.com/2360494/tesla-cybercab-owner-review-problems-marques-brownlee-mkbhd/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-30T21:39:57.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": [],
+   "lead": "Marques Brownlee took delivery of the third privately owned $31,380 Cybercab, and he's already run into a bunch of problems."
+  },
   {
    "id": "f1d5f6221ad9",
    "title": "Land Rover Recalls 15,000 Luxury SUVs Over A Rear Suspension Problem",
@@ -1082,7 +1202,7 @@
   },
   {
    "id": "107d7595f0e8",
-   "title": "Op-Ed: Impressed by What BYD EVs Can Do? Well, I Told You So",
+   "title": "Op-Ed: Impressed By What BYD EVs Can Do? Well, I Told You So",
    "url": "https://cleantechnica.com/2026/12/30/op-ed-impressed-by-what-byd-evs-can-do-well-i-told-you-so/",
    "source": "cleantechnica",
    "lang": "en",
@@ -10499,21 +10619,6 @@
    ]
   },
   {
-   "id": "f5fa27f60a01",
-   "title": "Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version",
-   "url": "https://electrek.co/2026/12/22/genesis-gv90-draws-1500-orders-in-20-days-half-want-140k-coach-door-version/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-22T21:02:47.000Z",
-   "makes": [
-    "genesis"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Genesis’ first full-size electric flagship is already attracting plenty of attention. The GV90 reportedly drew around 1,500 orders in about 20 days, with half of buyers opting for the ultra-luxury…"
-  },
-  {
    "id": "4abbbabfc9d1",
    "title": "Jensen Stops Making Restomods, But The Wild Interceptor GTX Lives On",
    "url": "https://www.carscoops.com/2349060/jensen-interceptor-liquidation/",
@@ -11182,110 +11287,6 @@
    "topics": [
     "motorsport"
    ]
-  },
-  {
-   "id": "e16229a942db",
-   "title": "Tesla inwestuje 3 mld euro pod Berlinem i szuka Polaków do pracy. Pensja? 27,5 tys. zł brutto miesięcznie!",
-   "url": "https://elektromobilni.pl/tesla-inwestuje-3-mld-euro-pod-berlinem/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-22T15:00:00.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "373ce7140ba2",
-   "title": "Ford Is Recalling 343,000 Mustangs Over A Dangerous Airbag Defect",
-   "url": "https://www.motor1.com/news/819547/ford-mustang-airbag-recall/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-22T15:00:00.000Z",
-   "makes": [
-    "ford"
-   ],
-   "topics": [
-    "recall"
-   ]
-  },
-  {
-   "id": "8463c18f530c",
-   "title": "Nissan Qashqai z dużym rabatem i w świetnym finansowaniu",
-   "url": "https://autokult.pl/nissan-qashqai-z-duzym-rabatem-i-w-swietnym-finansowaniu,7360485524298208a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-22T14:31:36.000Z",
-   "makes": [
-    "nissan"
-   ],
-   "topics": []
-  },
-  {
-   "id": "3cc1dc50ed2d",
-   "title": "Rivian R2 becomes a police SUV, with first US department lined up",
-   "url": "https://electrek.co/2026/12/22/rivian-r2-police-suv-hedfleet-r2pd/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-22T14:26:10.000Z",
-   "makes": [
-    "rivian"
-   ],
-   "topics": [
-    "launch"
-   ],
-   "lead": "The Rivian R2 is getting a badge. HedFleet, a police vehicle upfitter in Irvine, California, has unveiled the R2PD Adventure Patrol, which it calls the “world’s first Rivian R2 police vehicle.” The…"
-  },
-  {
-   "id": "c2f545d15f6e",
-   "title": "Co z przedłużeniem programu CPN od 1 stycznia 2027? Rząd podał termin",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-co-z-przedluzeniem-programu-cpn-od-1-stycznia-2027-rzad-poda,nId,23591925",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-22T14:21:14.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "f30ac47f8465",
-   "title": "SUV Porsche w wyjątkowej wersji. Miesięczna rata cię zaskoczy",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/porsche-cayenne-w-wyjatkowej-wersji-black-edition-miesieczna-rata-cie-zaskoczy/4t37vtm",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-22T14:06:00.000Z",
-   "makes": [
-    "porsche"
-   ],
-   "topics": []
-  },
-  {
-   "id": "7623ff84f9a9",
-   "title": "Don't Be Fooled By The Badges, Nissan's New Primera And Arizon EVs Are Pure China",
-   "url": "https://www.carscoops.com/2353655/nissan-primera-arizon-chinese-evs-brazil/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-22T14:00:00.000Z",
-   "makes": [
-    "nissan"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Nissan's Primera sedan and Arizon SUV reach Brazil in early 2027. The two EVs differ in size, layout, and range, but they share an unexpected origin."
-  },
-  {
-   "id": "8dfdcf72290a",
-   "title": "BMW kończy produkcję lubianego modelu. Zostanie tylko trójka",
-   "url": "https://autoblog.spidersweb.pl/bmw-i4-gran-coupe-koniec-produkcji",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-22T13:50:00.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": []
   }
  ]
 }
