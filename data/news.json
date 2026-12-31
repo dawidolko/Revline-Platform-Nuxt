@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T15:37:33.658Z",
+ "generatedAt": "2026-12-31T18:44:20.981Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -18,9 +18,8 @@
   },
   {
    "id": "elektrowoz",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "autokult",
@@ -45,7 +44,7 @@
   {
    "id": "motocaina",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "id": "francuskie",
@@ -71,7 +70,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 127
+   "count": 123
   },
   {
    "id": "motor1",
@@ -90,6 +89,275 @@
   }
  ],
  "items": [
+  {
+   "id": "5fe10329485c",
+   "title": "High Gas Prices Push Americans Toward Electric Vehicles, But Market & Policies Still Way Behind",
+   "url": "https://cleantechnica.com/2026/12/31/high-gas-prices-push-americans-toward-electric-vehicles-but-market-policies-still-way-behind/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-31T18:36:38.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Scott Cooney recently sat down with Chris Harto of Consumer Reports to talk about Americans’ increasing interest in greater fuel efficiency — thanks to high gas prices — but also the fact that much…"
+  },
+  {
+   "id": "49dc518e2156",
+   "title": "To siedem najlepszych i najtrwalszych SUV-ów, jakie kiedykolwiek testowaliśmy. Testy 100 tys. km",
+   "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/najlepszy-suv-test-100-tys-km-wylonil-7-najlepszych-suv-ow/tzx4l0n",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-31T18:32:00.000Z",
+   "makes": [],
+   "topics": [
+    "test"
+   ]
+  },
+  {
+   "id": "ecab9b15eafd",
+   "title": "BYD Seal U to rodzinny, hybrydowy SUV o mocy 324 KM, a kosztuje 168 tys. zł",
+   "url": "https://motoryzacja.interia.pl/testy/news-byd-seal-u-to-rodzinny-hybrydowy-suv-o-mocy-324-km-a-kosztuj,nId,23593331",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-31T18:30:02.000Z",
+   "makes": [
+    "byd"
+   ],
+   "topics": [
+    "test",
+    "ev"
+   ]
+  },
+  {
+   "id": "c2e3e884e530",
+   "title": "Odechce ci się sprzedaży auta. Nadchodzi nowy typ klienta",
+   "url": "https://autoblog.spidersweb.pl/sprzedaz-samochodu-agent-ai-negocjacje",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-31T18:23:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "17845f49aa02",
+   "title": "The 15-Year Ban On Chinese Cars Is Way, Way Too Long",
+   "url": "https://insideevs.com/features/820586/china-car-ban-2042/",
+   "source": "insideevs",
+   "lang": "en",
+   "published": "2026-12-31T18:16:18.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "9d23ff925ea3",
+   "title": "Tunel na Zakopiance i 10 milionów przejazdów. GDDKiA podała rekordowe dane",
+   "url": "https://elektromobilni.pl/tunel-na-zakopiance-i-10-milionow-przejazdow/",
+   "source": "elektromobilni",
+   "lang": "pl",
+   "published": "2026-12-31T18:00:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "16437a760083",
+   "title": "Hyundai Recalls Nearly 15,000 Vehicles Over Cracking Suspension Parts",
+   "url": "https://www.motor1.com/news/820571/hyundai-recall-26v825-models/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-31T18:00:00.000Z",
+   "makes": [
+    "genesis",
+    "hyundai"
+   ],
+   "topics": [
+    "recall"
+   ]
+  },
+  {
+   "id": "6cb5999970f3",
+   "title": "W 2026 roku kierowcy zyskali 280 km nowych dróg. Mamy listę odcinków",
+   "url": "https://motoryzacja.interia.pl/polskie-drogi/news-w-2026-roku-kierowcy-zyskali-280-km-nowych-drog-mamy-liste-o,nId,23594857",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-31T17:55:02.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "0d9f36d0e4ec",
+   "title": "Czy po zjedzeniu batonika można naprawdę wydmuchać pół promila? Wyjaśniam, jak to działa",
+   "url": "https://www.auto-swiat.pl/porady/czy-po-batoniku-z-alkoholem-mozna-wydmuchac-promile-wyjasniam-jak-to-dziala/txtfgfc",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-31T17:18:00.000Z",
+   "makes": [],
+   "topics": [
+    "test"
+   ]
+  },
+  {
+   "id": "dcde5ca24ebd",
+   "title": "1970 Chevrolet Chevelle Malibu SS For Sale With 34,900 Miles Shown Has 396 Big-Block And 4-Speed Stick",
+   "url": "https://www.jalopnik.com/2359347/1970-chevrolet-chevelle-malibu-ss-for-sale-396-big-block-4-speed-manual/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-31T17:15:00.000Z",
+   "makes": [
+    "chevrolet"
+   ],
+   "topics": [],
+   "lead": "If you're looking for a classic piece of auto history, this '70 Chevelle being auctioned off by Barrett-Jackson could fill a muscle-car-sized hole in your life."
+  },
+  {
+   "id": "7e2451cb707e",
+   "title": "Pili w sylwestra, dziś chcą prowadzić. Ile czasu potrzeba na wytrzeźwienie?",
+   "url": "https://motoryzacja.interia.pl/porady/news-ile-mozna-wypic-w-sylwestra-zeby-w-nowy-rok-prowadzic-samoch,nId,23594746",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-31T17:10:01.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "419c1cd6ac4e",
+   "title": "Robimy po swojemu czy współpracujemy? Ford: tak",
+   "url": "https://autoblog.spidersweb.pl/ford-bronco-renault-geely-plany",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-31T17:07:00.000Z",
+   "makes": [
+    "ford"
+   ],
+   "topics": []
+  },
+  {
+   "id": "0879a3d4f765",
+   "title": "The Best Hybrid SUVs We Drove In 2026",
+   "url": "https://insideevs.com/reviews/820540/best-hybrid-suvs-driven-2026/",
+   "source": "insideevs",
+   "lang": "en",
+   "published": "2026-12-31T16:52:24.000Z",
+   "makes": [],
+   "topics": [
+    "test",
+    "ev"
+   ]
+  },
+  {
+   "id": "ca91377f49f3",
+   "title": "Felgi BMW – jak podkreślić sportowe dziedzictwo bawarskiej marki bez kompromisów w zakresie komfortu jazdy?",
+   "url": "https://www.motocaina.pl/artykul/felgi-bmw-jak-podkreslic-sportowe-dziedzictwo-bawarskiej-marki-bez-kompromisow-w-zakresie-komfortu-jazdy-478974.html",
+   "source": "motocaina",
+   "lang": "pl",
+   "published": "2026-12-31T16:35:27.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": []
+  },
+  {
+   "id": "15152f4152ec",
+   "title": "\"We are against time\": Why Cadillac had to stop thinking long term",
+   "url": "https://www.motorsport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885761/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-31T16:30:04.000Z",
+   "makes": [
+    "cadillac"
+   ],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "fd1e42231647",
+   "title": "Nowy SUV Audi o 63 640 zł taniej. Cena jak z Chin",
+   "url": "https://autoblog.spidersweb.pl/audi-q3-2026-promocja-nowa-cena",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2026-12-31T16:23:00.000Z",
+   "makes": [
+    "audi"
+   ],
+   "topics": []
+  },
+  {
+   "id": "3c614393ff3b",
+   "title": "Dziś po 21 zaparkujesz legalnie. Trzy godziny później grozi ci mandat",
+   "url": "https://motoryzacja.interia.pl/porady/znaki-drogowe/news-w-sylwestra-zaparkujesz-legalnie-o-polnocy-mozesz-dostac-man,nId,23594763",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-31T16:05:01.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "0a731bae2270",
+   "title": "LEGO F1 wind tunnel set with an Audi car rumoured for 2027 release",
+   "url": "https://www.motorsport.com/f1/news/lego-f1-wind-tunnel-set-with-an-audi-car-rumoured-for-2027-release/10885752/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-31T16:00:03.000Z",
+   "makes": [
+    "audi"
+   ],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "36d60f86b1b8",
+   "title": "Pekin ratuje rynek motoryzacyjny. Wraca bezpośrednie wsparcie dla kupujących „elektryki” i hybrydy",
+   "url": "https://elektromobilni.pl/pekin-ratuje-rynek-motoryzacyjny-wraca-wsparcie/",
+   "source": "elektromobilni",
+   "lang": "pl",
+   "published": "2026-12-31T16:00:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "2be7f8cbefff",
+   "title": "'Where's The Design?' McLaren's Former Design Boss Isn't Impressed By Slate",
+   "url": "https://www.motor1.com/news/820581/frank-stephenson-not-impressed-slate-truck-design/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-31T16:00:00.000Z",
+   "makes": [
+    "mclaren"
+   ],
+   "topics": []
+  },
+  {
+   "id": "a3ee6531e4e2",
+   "title": "Elektryk z dieslem pod maską. Polak wpadł na zaskakujący pomysł",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-elektryk-z-dieslem-pod-maska-polak-wpadl-na-zaskakujacy-pomy,nId,23594470",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2026-12-31T15:49:52.000Z",
+   "makes": [
+    "mg"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "abec3f6682d5",
+   "title": "Tesla Is Now Building Over A Million Cars Per Year In China",
+   "url": "https://insideevs.com/news/820541/tesla-china-one-million-cars/",
+   "source": "insideevs",
+   "lang": "en",
+   "published": "2026-12-31T15:46:38.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
   {
    "id": "9f7e8c854358",
    "title": "2027 MotoGP grid features 13 world champions and 24 titles",
@@ -10959,277 +11227,6 @@
     "toyota"
    ],
    "topics": []
-  },
-  {
-   "id": "be6ff53c1c77",
-   "title": "Toyota's New High-Performance Engines Will Power Multiple Models",
-   "url": "https://www.motor1.com/news/819851/toyota-high-performance-engine-multiple-models/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-23T09:30:00.000Z",
-   "makes": [
-    "toyota"
-   ],
-   "topics": []
-  },
-  {
-   "id": "149c7eaa85bb",
-   "title": "Why Laurent Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
-   "url": "https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-23T09:28:49.000Z",
-   "makes": [
-    "audi",
-    "ferrari",
-    "mercedes-benz"
-   ],
-   "topics": [
-    "launch"
-   ]
-  },
-  {
-   "id": "af4a81023385",
-   "title": "Nowa droga ekspresowa S10 powiększy się o 13,5 km. Jest zgoda na budowę w Wielkopolsce",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/kiedy-droga-s10-bedzie-gotowa-zielone-swiatlo-w-wielkopolsce-to-135-km/m9vdcls",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-23T09:22:05.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "9f103681af74",
-   "title": "Kontrola ciężarówki przez ITD zakończona nałożeniem 92 mandatów na kolosalną kwotę",
-   "url": "https://moto.wp.pl/kontrola-ciezarowki-przez-itd-zakonczona-nalozeniem-92-mandatow-na-kolosalna-kwote-7364677551073696a",
-   "source": "wp-moto",
-   "lang": "pl",
-   "published": "2026-12-23T09:14:44.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "6013e6665d59",
-   "title": "Kolosalna kara dla kierowcy ciężarówki. Dostał aż 92 mandaty",
-   "url": "https://autokult.pl/kolosalna-kara-dla-kierowcy-ciezarowki-dostal-az-92-mandaty,7364674264701408a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-23T09:06:02.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "25916069c2ea",
-   "title": "McLaren F1 Boss's Rare 250-MPH Speedtail Prototype Is Up For Sale",
-   "url": "https://www.motor1.com/news/819853/mclaren-speedtail-pp1-prototype-sale/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-23T09:00:00.000Z",
-   "makes": [
-    "mclaren"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "5009d707e1f6",
-   "title": "Pierwsze Jelcze z nowej fabryki. Dostaną więcej polskich części",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-pierwsze-jelcze-z-nowej-fabryki-dostana-wiecej-polskich-czes,nId,23592122",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-23T08:33:29.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "8eba4235f8e7",
-   "title": "Chińskie samochody nie lubią gwiazdek. Wolą wyjść na zero",
-   "url": "https://autoblog.spidersweb.pl/chinskie-samochody-testy-zderzeniowe-ancap-gwiazdki",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-23T08:31:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "923a5bdc9e64",
-   "title": "Cadillac Lyriq Gets A New AI Assistant Powered By Google Gemini",
-   "url": "https://www.motor1.com/news/819845/cadillac-lyriq-onstar-ai-assistant/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-23T08:30:00.000Z",
-   "makes": [
-    "cadillac"
-   ],
-   "topics": [
-    "test",
-    "ev"
-   ]
-  },
-  {
-   "id": "ed119b3853ee",
-   "title": "Kolejny odcinek drogi S11 otwarty. Znika \"dziura\" na mapie",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/kolejny-odcinek-s11-otwarty-znika-dziura-pomiedzy-kolobrzegiem-a-szczecinkiem/7g5e08q",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-23T08:29:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "0d2b02ad6b9f",
-   "title": "Nowa ekspresówka gotowa na święta. Kierowcy mogą już korzystać",
-   "url": "https://autokult.pl/nowa-ekspresowka-gotowa-na-swieta-kierowcy-moga-juz-korzystac,7364662538586528a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-23T08:18:49.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "330e9aafd3bd",
-   "title": "Tesla’s Model Y And Model 3 Can Now Power Appliances In Europe",
-   "url": "https://insideevs.com/news/819849/tesla-model-3-model-y-vehicle-to-load-europe/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-23T08:18:10.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "516f3e281620",
-   "title": "XPENG & BMW Factories Show Different Advanced Manufacturing Approaches",
-   "url": "https://cleantechnica.com/2026/12/23/xpeng-bmw-factories-show-different-advanced-manufacturing-approaches/",
-   "source": "cleantechnica",
-   "lang": "en",
-   "published": "2026-12-23T08:15:40.000Z",
-   "makes": [
-    "audi",
-    "bmw",
-    "xpeng"
-   ],
-   "topics": [],
-   "lead": "Over the past few months, I had the opportunity to tour two of the most advanced vehicle assembly factories in the world with BMW and XPENG. Both factories produce premium vehicles intended for…"
-  },
-  {
-   "id": "aad271eace96",
-   "title": "Kolejne fabryki Stellantis wstrzymują produkcję. Tym razem we Francji",
-   "url": "https://autokult.pl/kolejne-fabryki-stellantis-wstrzymuja-produkcje-tym-razem-we-francji,7364655163206048a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-23T08:01:21.000Z",
-   "makes": [
-    "citroen"
-   ],
-   "topics": []
-  },
-  {
-   "id": "0a79db5791b3",
-   "title": "BMW kończy produkcję i4. Elektryczny sedan znika po pięciu latach",
-   "url": "https://elektromobilni.pl/bmw-konczy-produkcje-i4-elektryczny/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-23T08:00:00.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "722c1a103e58",
-   "title": "Toyota Wants To Build 10 Million Cars In 2027, More Than Half Will Be Hybrids",
-   "url": "https://www.motor1.com/news/819840/toyota-10-million-cars-2027/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-23T08:00:00.000Z",
-   "makes": [
-    "toyota"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "3495bddf8c61",
-   "title": "Te marki aut przegrywają najmocniej w Europie. Na jedną popyt spadł aż o 37 proc.",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/te-marki-aut-notuja-najwieksze-spadki-popytu-w-europie-jedna-z-nich-az-o-37-proc/lyhfhnp",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-23T07:48:37.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "ce304cb85ae3",
-   "title": "Toyota Says Its 621-Mile Solid-State EV Battery Is On Track For 2027 Or 2028",
-   "url": "https://insideevs.com/news/819839/toyota-solid-state-ev-battery-2027-production/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-23T07:35:51.000Z",
-   "makes": [
-    "toyota"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "16c16038d075",
-   "title": "Meet The Rivian R2 Police SUV: A Cheaper Electric Cruiser Is On The Way",
-   "url": "https://www.motor1.com/news/819832/hedfleet-rivian-r2-police-aftermarket/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-23T07:30:00.000Z",
-   "makes": [
-    "rivian"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "bc559b45e411",
-   "title": "Peugeot 2008: dobrze się sprzedaje. Stellantis: czas na przerwę",
-   "url": "https://autoblog.spidersweb.pl/stellantis-peugeot-fabryka-vigo-hiszpania-przerwa",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-23T07:22:00.000Z",
-   "makes": [
-    "peugeot"
-   ],
-   "topics": []
-  },
-  {
-   "id": "d9771fba690d",
-   "title": "Od dziś wielka akcja policji. Na drogach pojawi się nawet 4 tys. funkcjonariuszy",
-   "url": "https://autokult.pl/od-dzis-wielka-akcja-policji-na-drogach-pojawi-sie-nawet-4-tys-funkcjonariuszy,7364649333565856a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-23T07:17:01.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "d8f578147da6",
-   "title": "Audi's New Sports Car Caught Testing On The Road",
-   "url": "https://www.motor1.com/news/819831/audi-sports-car-spy-video/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-23T07:05:30.000Z",
-   "makes": [
-    "audi"
-   ],
-   "topics": [
-    "test",
-    "ev"
-   ]
   }
  ]
 }
