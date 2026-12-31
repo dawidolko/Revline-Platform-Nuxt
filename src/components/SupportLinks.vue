@@ -3,10 +3,9 @@
   buttons. Both open in a new tab, which hidden text announces to screen
   readers. Side by side where there is room, stacked otherwise, and a label
   never wraps. On the asphalt footer the `onDark` variant uses its colours.
-  Patronite joins only once PATRONITE_URL in src/config/site.ts is set.
 -->
 <script setup lang="ts">
-import { COFFEE_URL, PATRONITE_URL, SPONSORS_URL } from '~/config/site';
+import { COFFEE_URL, SPONSORS_URL } from '~/config/site';
 
 defineProps<{ onDark?: boolean }>();
 const { t } = useI18n();
@@ -64,12 +63,6 @@ const { t } = useI18n();
           />
         </svg>
         <span>Buy Coffee</span>
-        <span class="sr-only">{{ ` ${t('support.newTab')}` }}</span>
-      </a>
-    </li>
-    <li v-if="PATRONITE_URL">
-      <a class="choice" :href="PATRONITE_URL" target="_blank" rel="noopener noreferrer">
-        <span>Patronite</span>
         <span class="sr-only">{{ ` ${t('support.newTab')}` }}</span>
       </a>
     </li>

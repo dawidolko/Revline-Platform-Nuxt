@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Support has two choices, GitHub Sponsors and Buy Coffee. The empty place kept for a Patronite link is gone, together with its texts.
+
 ## 1.3.3 (2026-12-31)
 
 - News, recalls and dates refresh again: the audit in CI stopped the data job on `tar` and `node-forge`; both are held at their patched versions.

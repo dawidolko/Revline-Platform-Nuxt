@@ -6,7 +6,7 @@ Work list for any coding agent or person. Read `AGENTS.md`, the README, [archite
 
 Version 1.3.3, live at https://revline.dawidolko.pl. Publisher feeds, EU Safety Gate and NHTSA; the data job runs hourly and redeploys.
 
-Progress: 73% (11 of 15 tasks of this list are done, each counts as one).
+Progress: 80% (12 of 15 tasks of this list are done, each counts as one).
 
 ## Who can take what
 
@@ -15,7 +15,7 @@ Progress: 73% (11 of 15 tasks of this list are done, each counts as one).
 | An agent alone                   | 1          | Terms of the sources.      |
 | An agent, then a person reads it | 2          | Logos.<br>Photos per make. |
 | Any person                       | 0          | nothing                    |
-| The owner                        | 1          | Patronite.                 |
+| The owner                        | 0          | nothing                    |
 | The lawyer                       | 0          | nothing                    |
 
 ## Rules
@@ -47,7 +47,7 @@ Progress: 73% (11 of 15 tasks of this list are done, each counts as one).
 
 ## Open
 
-- [ ] **Patronite.** The owner gives the profile address, or decides that GitHub Sponsors and Buy Coffee are enough. Then set `PATRONITE_URL` in `src/config/site.ts` and add the `custom:` entry to `.github/FUNDING.yml`, or remove the constant. Who: person (the owner).
+- [x] **Patronite** (2026-12-31): the owner decided that GitHub Sponsors and Buy Coffee are enough; the empty address is gone from `src/config/site.ts`, with its texts and links.
 - [ ] **Logos.** About twenty makes have no logo in simple-icons (Lexus, Dodge, GMC, ...): add them from Wikimedia Commons when a licence page allows it. Who: agent; review by a person.
 - [ ] **Photos per make.** Make pages use a pool of eight generic road photos; replace with make-specific CC0 photos. Who: agent; review by a person.
 - [x] **Menu test that stops the redeploy.** The test pressed the button while the router was still scrolling smoothly to the top after the navigation, and Chromium drops a second smooth scroll to the same place. The test now goes to the footer only after the router's own scroll has ended.

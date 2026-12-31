@@ -1,9 +1,8 @@
 <!--
   How to support Revline: a photo banner with the figures that stay true
   whether anyone pays or not (no ads, no trackers, the number of sources),
-  what support pays for, the sponsor links (Patronite once its address is
-  set) and the ways to help without money: reporting a bug or suggesting a
-  Polish source on GitHub.
+  what support pays for, the sponsor links and the ways to help without money:
+  reporting a bug or suggesting a Polish source on GitHub.
 -->
 <script setup lang="ts">
 import { FEEDS } from '#shared/sources';
