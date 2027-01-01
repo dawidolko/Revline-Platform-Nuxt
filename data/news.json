@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T19:17:21.752Z",
+ "generatedAt": "2027-01-01T00:33:31.322Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -18,9 +18,8 @@
   },
   {
    "id": "elektrowoz",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "autokult",
@@ -71,7 +70,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 122
+   "count": 116
   },
   {
    "id": "motor1",
@@ -90,6 +89,145 @@
   }
  ],
  "items": [
+  {
+   "id": "18b331fbb0e4",
+   "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
+   "url": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/",
+   "source": "electrek",
+   "lang": "en",
+   "published": "2027-01-01T00:08:33.000Z",
+   "makes": [
+    "cadillac"
+   ],
+   "topics": [
+    "test",
+    "ev"
+   ],
+   "lead": "I had a week with the 2026 Cadillac Lyriq-V, the third Cadillac EV I’ve reviewed after the Optiq and the Vistiq . It’s the one I preferred: well balanced, comfortable, and seriously quick. It’s not…"
+  },
+  {
+   "id": "93d2bca8f3ab",
+   "title": "Matt LeBlanc's Former Slantnose Porsche Just Sold For $1.665 Million",
+   "url": "https://www.carscoops.com/2357687/matt-leblanc-former-slantnose-porsche-sold-over-million/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-31T23:00:00.000Z",
+   "makes": [
+    "porsche"
+   ],
+   "topics": [],
+   "lead": "The 911's \"Friends\" and \"Top Gear\" celebrity provenance wasn't the most attractive selling detail. Its best and most rare features are rather obvious."
+  },
+  {
+   "id": "837c90fe8f9f",
+   "title": "I Drove The Electric Nissan Sakura Kei Car And I'm In Love (Or Maybe It's Just Lust?)",
+   "url": "https://www.jalopnik.com/2359459/nissan-sakura-kei-car-ev-drive-review-japan/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2026-12-31T21:25:00.000Z",
+   "makes": [
+    "nissan"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "When you're out driving the Sakura you start to adjust to its stature and use that diminution to your advantage."
+  },
+  {
+   "id": "3eb2c5d8819d",
+   "title": "Prezydent USA zablokował chińskie auta do 2042 roku. Również lokalną produkcję. Mercedesowi się upiekło",
+   "url": "https://elektrowoz.pl/auta/prezydent-usa-zablokowal-chinskie-auta-do-2042-roku-rowniez-lokalna-produkcje-mercedesowi-sie-upieklo/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2026-12-31T21:03:08.000Z",
+   "makes": [
+    "mercedes-benz"
+   ],
+   "topics": [],
+   "lead": "Donald Trump podpisał ustawę, która zakazuje importu i sprzedaży, a nawet produkcji chińskich samochodów w Stanach Zjednoczonych do 2042 roku. Na..."
+  },
+  {
+   "id": "ecbe60e64920",
+   "title": "Cosworth Expects To Keep Building Bespoke Engines For 'Many Decades'",
+   "url": "https://www.carscoops.com/2359987/cosworth-expect-engines-decades/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2026-12-31T21:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "We spoke with Cosworth managing director Bruce Wood about current projects and what lies ahead in the face of tightening emission regulations."
+  },
+  {
+   "id": "c0b613409a78",
+   "title": "BMW Designers, Not Marketing, Were Behind The Return Of 'Neue Klasse'",
+   "url": "https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2026-12-31T21:00:00.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": []
+  },
+  {
+   "id": "8af2d7d6544d",
+   "title": "Trump & Congress Ban Chinese Cars in USA",
+   "url": "https://cleantechnica.com/2026/12/31/trump-congress-ban-chinese-cars-in-usa/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2026-12-31T20:32:17.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "If you can’t compete with a major product that’s very popular around the world, what do you do? If you’re the USA, you ban the competition. One of the top cleantech stories of the year (see video…"
+  },
+  {
+   "id": "6f36d5694658",
+   "title": "Kto i kiedy musi wymienić prawo jazdy w 2027 r.? Zrobiłem wielkie Q&A. Daty i mandat",
+   "url": "https://www.auto-swiat.pl/porady/prawo/kto-i-kiedy-musi-wymienic-prawo-jazdy-w-2027-r-wszystkie-daty-i-mandat/sk7yvh6",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-31T20:17:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "e1da2e593def",
+   "title": "Używane Volvo XC60 u mechanika. Polacy kochają tego SUV-a. Sprawdzamy dwie generacje",
+   "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/czy-uzywane-volvo-xc60-i-i-ii-to-dobry-suv-najlepsze-silniki-usterki-i-awarie/vdw3y3r",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-31T20:01:00.000Z",
+   "makes": [
+    "volvo"
+   ],
+   "topics": []
+  },
+  {
+   "id": "94014a43df3a",
+   "title": "EV Charging Is Set To Improve In A Big Way In 2027. Here’s How",
+   "url": "https://insideevs.com/news/820589/ev-charging-improves-in-2027/",
+   "source": "insideevs",
+   "lang": "en",
+   "published": "2026-12-31T19:24:47.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "bc8a02227c05",
+   "title": "Moja czarna lista: start-stop bez hybrydy. Wyjaśniam, dlaczego to ma sens tylko na papierze",
+   "url": "https://www.auto-swiat.pl/porady/moja-czarna-lista-start-stop-bez-hybrydy-dlaczego-to-nie-ma-sensu/qyv6xkt",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2026-12-31T19:20:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
   {
    "id": "8fa94757531e",
    "title": "Autobusy pojadą nawet jak zabraknie paliwa i prądu. Warszawa gotowa na kryzys",
@@ -11094,140 +11232,6 @@
    "makes": [
     "volkswagen"
    ],
-   "topics": []
-  },
-  {
-   "id": "33e92445b411",
-   "title": "One In Three Cars Sold Last Month In Europe Was Electric",
-   "url": "https://www.motor1.com/news/819869/every-third-new-car-sold-europe-november-ev/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-23T11:00:00.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "c7097d6bbb9b",
-   "title": "Pijany kierowca jechał pod prąd. Zatrzymał go klomb na środku ronda",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-pijany-kierowca-jechal-pod-prad-zatrzymal-go-klomb-na-srodku,nId,23592251",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-23T10:49:53.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "c857398789c5",
-   "title": "Tragedia w Krzczonowie. Co grozi kierowcy za śmiertelny wypadek?",
-   "url": "https://autokult.pl/tragedia-w-krzczonowie-co-grozi-kierowcy-za-smiertelny-wypadek,7364692165282208a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-23T10:33:49.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "472faa491efe",
-   "title": "30 Million More Vehicles Could Have Dangerous Takata Airbags, Report Warns",
-   "url": "https://www.motor1.com/news/819865/takata-airbag-scrutiny-recalls/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-23T10:30:00.000Z",
-   "makes": [
-    "honda",
-    "mazda",
-    "toyota"
-   ],
-   "topics": [
-    "test",
-    "recall"
-   ]
-  },
-  {
-   "id": "e62264d51a7c",
-   "title": "Rosjanie rozpoczęli produkcję nowego SUV-a. Ma być rosyjskim Mitsubishi Pajero, a może nawet Toyotą Land Cruiser",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/suv-sollers-s9-juz-w-produkcji-tak-rosja-odpowiada-na-brak-zagranicznych-marek/ctvlps1",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-23T10:14:41.000Z",
-   "makes": [
-    "mitsubishi",
-    "toyota"
-   ],
-   "topics": []
-  },
-  {
-   "id": "f85ddf55adca",
-   "title": "MotoGP 2027 grid: Full entry list for start of 850cc era",
-   "url": "https://www.motorsport.com/motogp/news/motogp-2027-grid-all-confirmed-rider-signings/10836955/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-23T10:13:52.000Z",
-   "makes": [],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "0cfca7b9ae38",
-   "title": "Jody Scheckter tells Ferrari to \"fire one of them\" after Lewis Hamilton-Charles Leclerc clashes",
-   "url": "https://www.motorsport.com/f1/news/jody-scheckter-tells-ferrari-to-fire-one-of-them-and-says-it-wouldnt-be-lewis/10884487/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-23T10:12:21.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": []
-  },
-  {
-   "id": "7cdf998776bd",
-   "title": "Książulo ma nowego Mercedesa. Zdradziło go zdjęcie kebaba",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-ksiazulo-ma-nowego-mercedesa-za-milion-zdradzilo-go-zdjecie,nId,23592124",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-23T10:00:01.000Z",
-   "makes": [
-    "mercedes-benz"
-   ],
-   "topics": []
-  },
-  {
-   "id": "df6c47c14869",
-   "title": "More Than 200 Doctors Raise Concerns About Reproductive Health Surrounding Upcoming Adelaide MotoGP",
-   "url": "https://www.carscoops.com/2349063/adelaide-motogp-health-concerns/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-23T10:00:00.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ],
-   "lead": "Doctors say there are numerous health concerns with holding a race in the city, ranging from access to area hospitals all the way to reproductive dysfunction."
-  },
-  {
-   "id": "b03e1f99cf24",
-   "title": "Bugatti Creates One-Off W16 Mistral Royale Inspired By A Legendary Classic",
-   "url": "https://www.motor1.com/news/819859/bugatti-w16-mistral-royale-type/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-23T10:00:00.000Z",
-   "makes": [
-    "bugatti"
-   ],
-   "topics": []
-  },
-  {
-   "id": "0d5baf231305",
-   "title": "Waymo Now Has Over 7,000 Driverless Taxis Across 15 U.S. Cities",
-   "url": "https://insideevs.com/news/819871/waymo-7000-driverless-taxis/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-23T09:55:06.000Z",
-   "makes": [],
    "topics": []
   }
  ]
