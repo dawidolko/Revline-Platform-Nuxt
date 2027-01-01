@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T00:33:31.322Z",
+ "generatedAt": "2027-01-01T08:17:06.279Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -18,8 +18,9 @@
   },
   {
    "id": "elektrowoz",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "autokult",
@@ -90,6 +91,194 @@
  ],
  "items": [
   {
+   "id": "8099bb47a99f",
+   "title": "Duży SUV z mocnymi silnikami w atrakcyjnym leasingu 100 proc. Można go mieć \"od ręki\"",
+   "url": "https://autokult.pl/duzy-suv-z-mocnymi-silnikami-w-atrakcyjnym-leasingu-100-proc-mozna-go-miec-od-reki,7361520078903776a",
+   "source": "autokult",
+   "lang": "pl",
+   "published": "2027-01-01T08:15:13.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "7bcac9956350",
+   "title": "BMW X3 jest bardziej cyfrowe niż kiedykolwiek. Technologia, w leasingu 100 proc.",
+   "url": "https://autokult.pl/bmw-x3-jest-bardziej-cyfrowe-niz-kiedykolwiek-technologia-w-leasingu-100-proc,7361516974123040a",
+   "source": "autokult",
+   "lang": "pl",
+   "published": "2027-01-01T08:13:32.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": []
+  },
+  {
+   "id": "647da464bd84",
+   "title": "Luksusowy SUV dla całej rodziny. BMW X7 teraz w świetnej ofercie",
+   "url": "https://autokult.pl/luksusowy-suv-dla-calej-rodziny-bmw-x7-teraz-w-swietnej-ofercie,7361525677418976a",
+   "source": "autokult",
+   "lang": "pl",
+   "published": "2027-01-01T08:12:03.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": []
+  },
+  {
+   "id": "65ac9757553d",
+   "title": "Mocne silniki i komfort godny flagowca. BMW X7 teraz w leasingu 100 proc.",
+   "url": "https://autokult.pl/mocne-silniki-i-komfort-godny-flagowca-bmw-x7-teraz-w-leasingu-100-proc,7361532735342624a",
+   "source": "autokult",
+   "lang": "pl",
+   "published": "2027-01-01T08:10:21.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": []
+  },
+  {
+   "id": "d20c6720fc98",
+   "title": "Niemal 70 lat po premierze Volvo poprawia swój wynalazek. Szwedzi są w tym mistrzami",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/czy-volvo-sa-bezpieczne-szwedzi-pokazuja-co-jest-najwazniejsze-nowe-pasy/yvb50t9",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2027-01-01T08:01:00.000Z",
+   "makes": [
+    "volvo"
+   ],
+   "topics": [
+    "launch"
+   ]
+  },
+  {
+   "id": "08e15776b2f3",
+   "title": "Dlaczego samochód udaje język polski? Posłuchajcie tłumacza",
+   "url": "https://autoblog.spidersweb.pl/tlumaczenie-komunikatow-samochodowych-felieton",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2027-01-01T07:49:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "2cfa2140a5ea",
+   "title": "Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates",
+   "url": "https://www.motor1.com/news/820592/trump-canada-auto-tariff/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2027-01-01T07:25:55.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "7a66de00def1",
+   "title": "Podwyżki mandatów w 2027 r. Niektórym się nie dziwię, inne to jakiś akt rozpaczy",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/mandaty-dla-kierowcow-w-polsce-rekordowe-podwyzki-i-kontrowersje/epe65z2",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2027-01-01T07:11:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "6fe74c0ffb95",
+   "title": "Tych aut już nie zobaczycie w salonach. To był ostatni rok",
+   "url": "https://autoblog.spidersweb.pl/modele-ktore-zniknely-w-2026-roku-przeglad",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2027-01-01T07:01:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "72aff022fea0",
+   "title": "Od stycznia jeszcze wyższe kary za brak OC. Coraz bliżej pułapu 10 tys. zł",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/kara-za-brak-oc-znow-rosnie-znamy-nowe-stawki-na-2027-r/04mw5cp",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2027-01-01T06:57:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "af6285e78b48",
+   "title": "1980 zł za jeden dzień. Od dzisiaj wyższe kary dla kierowców",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-od-1-stycznia-nawet-9900-zl-kary-za-brak-oc-rzecznik-ostrzeg,nId,23594849",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2027-01-01T06:35:02.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "34b60752267a",
+   "title": "Tych samochodów już nie kupisz w salonach. Zniknęły z rynku w 2026 r.",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/tych-samochodow-juz-nie-kupisz-jako-nowych-wlasnie-zniknely-z-rynku/02gytlw",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2027-01-01T06:17:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "ca8295c2343f",
+   "title": "Chińczycy szykują kolejną ofensywę. Na te samochody warto poczekać",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/premiery/news-chinskie-samochody-na-2027-rok-nowe-marki-i-modele-jada-do-p,nId,23594502",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2027-01-01T06:00:02.000Z",
+   "makes": [
+    "ford",
+    "omoda"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "c1308c447e44",
+   "title": "Czy pasażer może pić alkohol w samochodzie? Jest jeden ważny wyjątek",
+   "url": "https://motoryzacja.interia.pl/porady/news-czy-pasazer-moze-pic-alkohol-w-samochodzie-przepisy-sa-jasne,nId,23594741",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2027-01-01T05:40:01.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "b40baca88b97",
+   "title": "Dwa bestsellery. Toyota Camry czy Skoda Superb? Prześwietliliśmy używane egzemplarze",
+   "url": "https://www.auto-swiat.pl/uzywane/uzywana-toyota-camry-kontra-skoda-superb-kazdy-model-ma-wlasne-supermoce/560yr20",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2027-01-01T05:33:00.000Z",
+   "makes": [
+    "skoda",
+    "toyota"
+   ],
+   "topics": []
+  },
+  {
+   "id": "56884de95480",
+   "title": "Tesla & BYD Shine in 34% BEV Share European Market — November EV Sales Update",
+   "url": "https://cleantechnica.com/2026/12/31/tesla-byd-shine-in-34-bev-share-european-market-november-ev-sales-update/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2027-01-01T02:33:52.000Z",
+   "makes": [
+    "byd",
+    "tesla"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "BEVs remain in high demand in Europe, with pure electrics reaching a record 34% share last month thanks to 395,000 fully electric passenger cars being registered in Europe. That is a 50%(!) increase…"
+  },
+  {
    "id": "18b331fbb0e4",
    "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
    "url": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/",
@@ -104,6 +293,18 @@
     "ev"
    ],
    "lead": "I had a week with the 2026 Cadillac Lyriq-V, the third Cadillac EV I’ve reviewed after the Optiq and the Vistiq . It’s the one I preferred: well balanced, comfortable, and seriously quick. It’s not…"
+  },
+  {
+   "id": "1ae33bab3301",
+   "title": "NASCAR 2026 superlatives: From best race to best radio rant",
+   "url": "https://www.motorsport.com/nascar-cup/news/nascar-2026-superlatives-from-best-race-to-best-radio-rant/10885806/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2026-12-31T23:33:51.000Z",
+   "makes": [],
+   "topics": [
+    "motorsport"
+   ]
   },
   {
    "id": "93d2bca8f3ab",
@@ -11033,204 +11234,6 @@
    "published": "2026-12-23T12:14:37.000Z",
    "makes": [
     "peugeot"
-   ],
-   "topics": []
-  },
-  {
-   "id": "c335d68eae0a",
-   "title": "S10 coraz bliżej Piły. Jest zgoda na budowę kolejnego odcinka",
-   "url": "https://motoryzacja.interia.pl/polskie-drogi/news-s10-coraz-blizej-pily-jest-zgoda-na-budowe-kolejnego-odcinka,nId,23592232",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-23T12:12:18.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "8051c174cf80",
-   "title": "120 ikon za 120 milionów złotych. Koenigsegg, bolidy F1 i mnóstwo nowości. Największa w historii Wystawa Castrol Ikony Motoryzacji trwa na ORLEN Narodowym.",
-   "url": "https://autokult.pl/120-ikon-za-120-milionow-zlotych-koenigsegg-bolidy-f1-i-mnostwo-nowosci-najwieksza-w-historii-wystawa-castrol-ikony-motoryzacji-trwa-na-orlen-narodowym,7364714396674464a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-23T12:08:27.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "b8ae1ae82b42",
-   "title": "Ten SUV kosztuje teraz od 109 tys. zł. Do wyboru benzyna lub hybryda",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/suv-gwm-ora-5-kosztuje-teraz-od-109-tys-zl-do-wyboru-benzyna-lub-hybryda/lbeqxsg",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-23T12:06:00.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "280ff5b2f6fe",
-   "title": "Lewis Hamilton joining Ferrari was a “mistake,” says Guenther Steiner",
-   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-23T12:00:02.000Z",
-   "makes": [
-    "dodge",
-    "ferrari",
-    "mercedes-benz"
-   ],
-   "topics": []
-  },
-  {
-   "id": "d3aa44364901",
-   "title": "This Ferrari F40 With Genuine LM Parts Is Already Bidding At $3.3 Million",
-   "url": "https://www.motor1.com/news/819882/ferrari-f40-silver-lm-parts/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-23T12:00:00.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": []
-  },
-  {
-   "id": "8bfc7e1b8022",
-   "title": "Najwięksi wygrani i przegrani nowego raportu TUV 2027. Różnice w niezawodności są ogromne",
-   "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/ktore-samochody-sa-niezawodne-najwieksi-wygrani-i-przegrani-raportu-tuv-2027/e9yqymp",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-23T11:48:29.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "763ed913f5de",
-   "title": "Official 2027 F1 entry list: What's new?",
-   "url": "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-23T11:42:12.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "77bbdbbdea21",
-   "title": "Airstream Is Discontinuing One Of Its Most Iconic Trailers",
-   "url": "https://www.motor1.com/news/819876/airstream-bambi-world-traveler/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-23T11:30:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "6a726cd26ae2",
-   "title": "Książulo ma Porsche 911 za 1,4 mln zł. Niedawno jeździł na kebaby Jettą",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-ksiazulo-ma-porsche-911-za-1-4-mln-zl-niedawno-jezdzil-na-ke,nId,23592268",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-23T11:23:27.000Z",
-   "makes": [
-    "mercedes-benz",
-    "porsche",
-    "volkswagen"
-   ],
-   "topics": []
-  },
-  {
-   "id": "3220567415d2",
-   "title": "\"Lex Tor Poznań\" podpisane. Nowe zasady dla torów wyścigowych",
-   "url": "https://autokult.pl/lex-tor-poznan-podpisane-nowe-zasady-dla-torow-wyscigowych,7364707431438816a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-23T11:20:34.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "d07430192f40",
-   "title": "China’s $32,000 Electric Sports Car Is Far More Expensive In Europe",
-   "url": "https://insideevs.com/news/819884/sc01-ev-sports-car-europe/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-23T11:19:22.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "708a792e1919",
-   "title": "Mirbud wybuduje fabrykę w Jaworznie do 2029 r. Kontrakt za 1,6 mld złotych podpisany!",
-   "url": "https://elektromobilni.pl/fabryka-w-jaworznie-mirbud-umowa-1-6-mld-zl/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-23T11:17:08.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "7f056932e61e",
-   "title": "W rok ubyło 6,7 tys. miejsc pracy w polskim przemyśle moto. Tak źle nie było od 10 lat",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/w-polskim-przemysle-motoryzacyjnym-zatrudnienie-najnizsze-od-10-lat/6l0ejyl",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-23T11:12:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "f534aabcd620",
-   "title": "Foxconn Model A+ ma problem. Nie zróbcie z niego Żubra",
-   "url": "https://autoblog.spidersweb.pl/foxconn-spor-tata-motors-kopiowanie-samochodow-co-teraz-co-z-polska",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-23T11:05:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "d55d1499223c",
-   "title": "Why Gianpiero Lambiase is \"really proud\" of 2025 despite losing the F1 title",
-   "url": "https://www.motorsport.com/f1/news/lambiase-really-proud-of-2025-despite-losing-the-title/10883596/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-23T11:00:05.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "822262553d3c",
-   "title": "Raport TÜV 2027: czego badanie techniczne nie mówi o nowoczesnych autach?",
-   "url": "https://autokult.pl/raport-tuv-2027-czego-badanie-techniczne-nie-mowi-o-nowoczesnych-autach,7364045236529568a",
-   "source": "autokult",
-   "lang": "pl",
-   "published": "2026-12-23T11:00:00.000Z",
-   "makes": [
-    "mazda"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "c5a6f3160b0f",
-   "title": "Kredyt czy najem? Jak sfinansować pierwsze auto bez wydawania wszystkich oszczędności. Drugi odcinek cyklu z VW FS",
-   "url": "https://elektromobilni.pl/kredyt-czy-najem-jak-sfinansowac-pierwsze-auto/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-23T11:00:00.000Z",
-   "makes": [
-    "volkswagen"
    ],
    "topics": []
   }
