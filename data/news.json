@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T16:47:18.104Z",
+ "generatedAt": "2027-01-01T22:45:04.757Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -18,8 +18,9 @@
   },
   {
    "id": "elektrowoz",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "id": "autokult",
@@ -70,7 +71,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 112
+   "count": 104
   },
   {
    "id": "motor1",
@@ -89,6 +90,265 @@
   }
  ],
  "items": [
+  {
+   "id": "3284506473a4",
+   "title": "I Yearn To Drive The Earth-Shatteringly Cute Wuling Mini EV Cabrio",
+   "url": "https://www.jalopnik.com/2359164/wuling-mini-ev-cabrio-tiktok-review/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2027-01-01T21:45:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "It's not going to boost your adrenaline levels on a winding road or ensconce you in opulent luxury, but I just know I wouldn't be able to stop giggling."
+  },
+  {
+   "id": "e7dea44cf435",
+   "title": "Honda issues formal warning to MotoGP rider Diogo Moreira over drink driving incident",
+   "url": "https://www.motorsport.com/motogp/news/honda-issues-formal-warning-to-motogp-rider-diogo-moreira-over-drink-driving-incident/10885919/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2027-01-01T21:14:32.000Z",
+   "makes": [
+    "honda"
+   ],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "c300c0ff944d",
+   "title": "Audi Has Approval To Start Level 4 Testing In Germany",
+   "url": "https://www.carscoops.com/2359158/audi-level-4-autonomy-germany/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2027-01-01T21:00:00.000Z",
+   "makes": [
+    "audi",
+    "volkswagen"
+   ],
+   "topics": [
+    "test"
+   ],
+   "lead": "Audi has taken the lead on developing VW Group's autonomy capabilities. It now has the green light to begin testing Level 4 capabilities on public roads."
+  },
+  {
+   "id": "54f1a04982a2",
+   "title": "Mazda Hit By Cyberattack Affecting More Than 10,000 Accounts",
+   "url": "https://www.motor1.com/news/820594/mazda-cyberattack-dealership-systems/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2027-01-01T21:00:00.000Z",
+   "makes": [
+    "mazda"
+   ],
+   "topics": []
+  },
+  {
+   "id": "a9bacc8f0494",
+   "title": "How winning the F1 title early affected Kimi Antonelli's focus",
+   "url": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2027-01-01T20:37:31.000Z",
+   "makes": [
+    "mercedes-benz"
+   ],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "482d438d6adb",
+   "title": "199 stłuczek w rok na jednym rondzie. W 2027 r. licznik ruszył już pierwszego dnia",
+   "url": "https://autoblog.spidersweb.pl/199-stluczek-na-rondzie-w-rok-polski-trojkat-bermudzki-poznan",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2027-01-01T20:34:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "4f99d47a72df",
+   "title": "Każdym z tych kompaktowych aut pokonaliśmy 100 tys. km. Sześć zasłużyło na szóstkę",
+   "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/najbardziej-niezawodne-samochody-kompaktowe-od-40-50-tys-zl-szesc-pewniakow/ep5rk8h",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2027-01-01T20:01:00.000Z",
+   "makes": [],
+   "topics": [
+    "test"
+   ]
+  },
+  {
+   "id": "f079bdcdc52c",
+   "title": "Lewy pas zablokowany, prawy pusty. Można wyprzedzić bez mandatu?",
+   "url": "https://www.auto-swiat.pl/porady/prawo/czy-mozna-ominac-wolniejszy-samochod-prawym-pasem-poznaj-zasady-i-kary/q4emytv",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2027-01-01T19:02:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "8771b44bd064",
+   "title": "This One-Off Bugatti W16 Mistral Remembers A 1920s Icon",
+   "url": "https://www.carscoops.com/2358846/bugatti-mistral-royale/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2027-01-01T19:00:00.000Z",
+   "makes": [
+    "bugatti"
+   ],
+   "topics": [],
+   "lead": "To call a design 'timeless' is often a cliche, but many of this Bugatti Type 41 Royale's design elements transferred seamlessly over to this W16 Mistral."
+  },
+  {
+   "id": "c214a60db76e",
+   "title": "China's Flying Car Dream Just Hit A Major Roadblock",
+   "url": "https://www.motor1.com/news/820595/xpeng-aridge-job-cuts-certification/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2027-01-01T19:00:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "393ca81e1ec6",
+   "title": "Używane BMW serii 3 to ukochane auto Polaków, ale mechanik ostrzega",
+   "url": "https://motoryzacja.interia.pl/samochody-uzywane/news-uzywane-bmw-serii-3-to-ukochane-auto-polakow-ale-mechanik-os,nId,23594592",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2027-01-01T18:55:02.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": []
+  },
+  {
+   "id": "2bd66ff038e3",
+   "title": "Wsadzili 1000 KM do wielkiego SUV-a. Nie pokazuj mu zakrętów",
+   "url": "https://autoblog.spidersweb.pl/cadillac-escalade-sxr-premiera-zdjecia-dane",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2027-01-01T18:44:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "05e280611621",
+   "title": "Gabriel Bortoleto: Audi's debut F1 season was \"better than what everyone expected\"",
+   "url": "https://www.motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2027-01-01T18:37:09.000Z",
+   "makes": [
+    "aston-martin",
+    "audi",
+    "cadillac"
+   ],
+   "topics": [
+    "launch",
+    "motorsport"
+   ]
+  },
+  {
+   "id": "f2436bfefb86",
+   "title": "Tak sprawdzisz stan akumulatora w aucie. Ten prosty test zajmie tylko chwilę",
+   "url": "https://www.auto-swiat.pl/porady/jak-sprawdzic-stan-akumulatora-w-samochodzie-zrob-szybki-i-prosty-test/8g37rg4",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2027-01-01T18:10:00.000Z",
+   "makes": [],
+   "topics": [
+    "test",
+    "ev"
+   ]
+  },
+  {
+   "id": "d3065a4fb1da",
+   "title": "GDDKiA oddała w zeszłym roku ponad 280 km dróg. Auta elektryczne obsługuje już ponad 500 punktów ładowania na MOP-ach",
+   "url": "https://elektromobilni.pl/nowe-drogi-2026-gddkia-podsumowanie-roku/",
+   "source": "elektromobilni",
+   "lang": "pl",
+   "published": "2027-01-01T18:00:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "53f15ffea8ab",
+   "title": "Sprzedajesz samochód? Ten popularny zapis w umowie może cię nie ochronić",
+   "url": "https://motoryzacja.interia.pl/porady/news-kupujacy-zna-stan-auta-ten-zapis-w-umowie-nie-chroni-sprzeda,nId,23593516",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2027-01-01T17:50:27.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "7bb66f7e8d44",
+   "title": "US DoD Banks On Un-Crewed Fully Solar Powered Electric Aircraft",
+   "url": "https://cleantechnica.com/2027/01/01/electric-aircraft-solar-powered-us-army-navy-airforce-marines-drones-votl/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2027-01-01T17:38:24.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "The US Army is taking another step on its journey into all-electric solar powered un-crewed aircraft, with the Air Force, Navy, and Marine Corps also on board with zero emission flight."
+  },
+  {
+   "id": "80ba608ee18e",
+   "title": "Austria zmienia taryfikator mandatów 1 stycznia. Kary rosną dwukrotnie",
+   "url": "https://motoryzacja.interia.pl/porady/news-austria-zmienia-taryfikator-mandatow-1-stycznia-kary-rosna-d,nId,23595168",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2027-01-01T17:25:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "faf47d09efe6",
+   "title": "Tesla wyznacza trendy. Nie sprzedaż jej ani nie wjedziesz na autostradę",
+   "url": "https://autoblog.spidersweb.pl/tesla-cybercab-ograniczenia-zakaz-sprzedazy",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2027-01-01T17:17:00.000Z",
+   "makes": [
+    "tesla"
+   ],
+   "topics": []
+  },
+  {
+   "id": "29389f52e5d8",
+   "title": "1966 Shelby GT350 For Sale With 24,542 Miles Shown Pairs Hi-Po 289 V8 With Factory Stripes",
+   "url": "https://www.jalopnik.com/2360565/1966-shelby-gt350-for-sale-hi-po-289-v8-original-sheet-metal/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2027-01-01T17:15:00.000Z",
+   "makes": [
+    "ford"
+   ],
+   "topics": [],
+   "lead": "The GT350 had extremely low production numbers in 1965, but those numbers were pumped up in 1966, and the striped Mustang got some functional upgrades, too."
+  },
+  {
+   "id": "bfd8830762b8",
+   "title": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
+   "url": "https://www.motorsport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885888/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2027-01-01T16:59:59.000Z",
+   "makes": [],
+   "topics": [
+    "ev",
+    "motorsport"
+   ]
+  },
   {
    "id": "a246d507f4ef",
    "title": "Nazwy hybryd są zbyt mylące. Trzeba coś z tym zrobić",
@@ -10952,280 +11212,6 @@
     "ev"
    ],
    "lead": "Our midweek Green Deals is seeing plenty of low prices, like the latest EcoFlow RIVER 260 256Wh Gen4 and RIVER 520 512Wh Gen4 Power Stations at new lows from $218 . Behind those is a spotlight on…"
-  },
-  {
-   "id": "ea516ba89f08",
-   "title": "Chcą przypiąć kurierowi numer. Los pomysłu łatwo przewidzieć",
-   "url": "https://autoblog.spidersweb.pl/kurierzy-numery-na-kamizelkach-petycja",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-23T18:57:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "be1e9363768f",
-   "title": "Zaparkuj za czarnym kombi. Nowa obsługa głosowa AI w samochodach",
-   "url": "https://motoryzacja.interia.pl/porady/news-zaparkuj-za-czarnym-kombi-nowa-obsluga-glosowa-ai-w-samochod,nId,23592010",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-23T18:50:03.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "be040a9e5113",
-   "title": "Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt",
-   "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-23T18:42:03.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [],
-   "lead": "Tesla delivered its first Cybercab to a private customer in Austin today, and the company says the $29,990 two-seater drove itself to the buyer’s home. If that sounds familiar, it’s because Tesla did…"
-  },
-  {
-   "id": "b03ce471de81",
-   "title": "What 1,300 Kilometres Across the Alps Taught Me About Solar-Powered E-Bikes",
-   "url": "https://cleantechnica.com/2026/12/23/what-1300-kilometres-across-the-alps-taught-me-about-solar-powered-e-bikes/",
-   "source": "cleantechnica",
-   "lang": "en",
-   "published": "2026-12-23T18:30:31.000Z",
-   "makes": [],
-   "topics": [
-    "test"
-   ],
-   "lead": "A 61-kilogram cargo bike, 200 watts of fixed solar and a French heatwave turned a simple question into a real-world test of small-scale solar mobility. By Shawn Ryan Before I built a solar-powered…"
-  },
-  {
-   "id": "9dc4131d39d3",
-   "title": "This Shop Is Making The Manual Enzo Ferrari Never Did",
-   "url": "https://www.motor1.com/news/819928/ferrari-enzo-manual-project-video/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-23T18:30:00.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": []
-  },
-  {
-   "id": "c92c51c53e9e",
-   "title": "Hybrydowa Toyota poniżej 80 000 zł. Sąsiad pożałuje Chińczyka",
-   "url": "https://autoblog.spidersweb.pl/toyota-aygo-x-2026-active-promocja-nowa-cena",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-23T18:28:00.000Z",
-   "makes": [
-    "toyota"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "257ae6389a25",
-   "title": "BMW’s new EVs get a taste of BYD’s game-changing 5-minute charging tech [Video]",
-   "url": "https://electrek.co/2026/12/23/bmws-new-evs-meet-byds-5-minute-charging-tech-video/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-23T18:17:43.000Z",
-   "makes": [
-    "bmw",
-    "byd"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "BMW’s new EVs are bringing some major improvements, but BYD is making EV charging about as fast as filling up as fast as filling up a gas-powered car — and even BMW is apparently taking notice."
-  },
-  {
-   "id": "610385d48977",
-   "title": "Jeździł całe życie jednym Volvo. Przejechał nim rekordowe ponad 5 mln km",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/jezdzil-52-lata-jednym-volvo-przejechal-nim-ponad-5-mln-km-to-niepobity-rekord/vyb26b9",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-23T18:09:00.000Z",
-   "makes": [
-    "volvo"
-   ],
-   "topics": []
-  },
-  {
-   "id": "5f2c4a546306",
-   "title": "W końcu naprawili elektrycznego Jaguara, dość chytrze. 90 to nowe 100",
-   "url": "https://autoblog.spidersweb.pl/jaguar-i-pace-naprawa-bateria-ladowanie-pozary-co-dalej",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-23T17:45:00.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "487a6e6fd93f",
-   "title": "Xpeng ze sprzedażą jak Honda, Chery lepsze niż Ford, BYD przeskakuje Teslę. Tradycyjni producenci tracą [wyniki listopada 2026]",
-   "url": "https://elektrowoz.pl/auta/xpeng-ze-sprzedaza-jak-honda-chery-lepsze-niz-ford-byd-przeskakuje-tesle-tradycyjni-producenci-traca-wyniki-listopada-2026/",
-   "source": "elektrowoz",
-   "lang": "pl",
-   "published": "2026-12-23T17:28:43.000Z",
-   "makes": [
-    "byd",
-    "chery",
-    "ford",
-    "honda",
-    "tesla",
-    "xpeng"
-   ],
-   "topics": [],
-   "lead": "Najnowsze dane Europejskiego Stowarzyszenia Producentów Samochodów (ACEA) pokazują, że triumfalny marsz chińskich producentów na europejskim rynku trwa w najlepsze. W listopadzie..."
-  },
-  {
-   "id": "8d44ab62b379",
-   "title": "Tesla Just Sold Someone A Car With No Steering Wheel",
-   "url": "https://insideevs.com/news/819963/tesla-delivers-its-first-cybercab/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-23T17:21:56.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": []
-  },
-  {
-   "id": "08728da91068",
-   "title": "Miał być elektrycznym Golfem. Używany VW ID.3 pod lupą mechaników",
-   "url": "https://motoryzacja.interia.pl/samochody-uzywane/news-mial-byc-elektrycznym-golfem-uzywany-vw-id-3-pod-lupa-mechan,nId,23591438",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-23T17:15:02.000Z",
-   "makes": [
-    "volkswagen"
-   ],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "41bc5fdfc4d5",
-   "title": "1971 Plymouth Road Runner For Sale With 1,200 Miles Shown Has 383 V8 And 'Chicken Head' Nickname",
-   "url": "https://www.jalopnik.com/2353598/1971-plymouth-road-runner-for-sale-383-v8-chicken-head-show-car/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-23T17:15:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "This particular Road Runner was built for a muscle-car road show, it has ultra-low miles, some wicked custom details, and it could go for a lot of cash."
-  },
-  {
-   "id": "4142eb7970b7",
-   "title": "Volvo sprzedaje dwie fabryki Chińczykom. Jedna znajduje się w Europie",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/volvo-sprzedaje-dwie-fabryki-chinczykom-jedna-znajduje-sie-w-europie/gkktht9",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-23T17:11:00.000Z",
-   "makes": [
-    "volvo"
-   ],
-   "topics": []
-  },
-  {
-   "id": "572a1ddc0ed3",
-   "title": "F1 power units 2027: All engine suppliers and contract durations",
-   "url": "https://www.motorsport.com/f1/news/f1-power-units-2027-all-engine-suppliers-and-contract-durations/10884593/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-23T17:10:18.000Z",
-   "makes": [
-    "audi",
-    "ford",
-    "honda",
-    "renault"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "63d067706b97",
-   "title": "Oscar Piastri swaps F1 circuits for snowy Subaru rally car during winter break",
-   "url": "https://www.motorsport.com/f1/news/oscar-piastri-swaps-f1-circuits-for-snowy-subaru-rally-car-during-winter-break/10884662/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-23T17:04:41.000Z",
-   "makes": [
-    "mclaren",
-    "subaru"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "1eac470c7a48",
-   "title": "Niemcy dopłacają do aut z Chin więcej niż do własnych. Rządowy program o wartości 3 mld euro zaskoczył",
-   "url": "https://elektromobilni.pl/niemcy-doplacaja-do-aut-z-chin-wiecej-niz-swoich/",
-   "source": "elektromobilni",
-   "lang": "pl",
-   "published": "2026-12-23T17:00:00.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "2e15d07dc486",
-   "title": "This EV maker is throwing in a free e-bike and home charger with its $40K SUV",
-   "url": "https://electrek.co/2026/12/23/ev-maker-free-e-bike-with-40k-suv/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-23T16:36:03.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Buying an electric SUV is one thing. Bringing home an electric bike and a home charger with it is a pretty sweet deal. That’s the idea behind VinFast’s latest offer."
-  },
-  {
-   "id": "30f1f6578186",
-   "title": "Toyota says move to single Hypercar platform won’t solve all WEC’s problems",
-   "url": "https://www.motorsport.com/wec/news/toyota-says-move-to-single-hypercar-platform-wont-solve-all-wecs-problems/10884538/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-23T16:30:23.000Z",
-   "makes": [
-    "toyota"
-   ],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "a25f806af3a5",
-   "title": "Everyone Hates PHEVs. After Driving One For 30,000 Miles, It's The Best Car I've Owned",
-   "url": "https://insideevs.com/features/819829/volvo-v90-t8-phev-2-year-ownership-report/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-23T16:19:53.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "d2fdb9e686d9",
-   "title": "Trzeba ładować? Bateria szybko padnie? Obalamy mity o hybrydach na przykładzie nowej Škody Octavii",
-   "url": "https://autoblog.spidersweb.pl/nowa-skoda-octavia-hybrid-mity-i-prawdy-czy-warto-wybrac-hybryde",
-   "source": "spidersweb-autoblog",
-   "lang": "pl",
-   "published": "2026-12-23T16:07:00.000Z",
-   "makes": [
-    "skoda"
-   ],
-   "topics": [
-    "ev"
-   ]
   }
  ]
 }
