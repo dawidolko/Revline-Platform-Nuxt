@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T03:29:39.030Z",
+ "generatedAt": "2027-01-02T11:29:07.131Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -89,6 +89,309 @@
   }
  ],
  "items": [
+  {
+   "id": "7142c9ce44ba",
+   "title": "Dodatkowy wewnętrzny (wirtualny) przebieg baterii podczas pracy w V2G potwierdzony w Volkswagenach",
+   "url": "https://elektrowoz.pl/porady/dodatkowy-wewnetrzny-wirtualny-przebieg-baterii-podczas-pracy-w-v2g-potwierdzony-w-volkswagenach/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2027-01-02T11:23:25.000Z",
+   "makes": [
+    "volkswagen"
+   ],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Hiszpański portal Hibridos y Electricos potwierdził domysły redakcji Elektrowozu z listopada 2026 roku. Baterie niektórych samochodów pracujących w trybie V2G będą..."
+  },
+  {
+   "id": "fc5508d33a79",
+   "title": "Żaden sweter, tylko wiatr. Co oznaczają nazwy Volkswagenów?",
+   "url": "https://autoblog.spidersweb.pl/volkswagen-nazwy-modeli-historia",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2027-01-02T11:11:00.000Z",
+   "makes": [
+    "volkswagen"
+   ],
+   "topics": []
+  },
+  {
+   "id": "2082dcc70d13",
+   "title": "TAG Heuer celebrates 56 of F1’s 77 world titles with Heroes of Speed theme",
+   "url": "https://www.motorsport.com/f1/news/tag-heuer-celebrates-56-of-f1s-77-world-titles-with-heroes-of-speed-theme/10885974/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2027-01-02T11:08:40.000Z",
+   "makes": [],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "1ac0ad43fb4b",
+   "title": "Valtteri Bottas: Cadillac reliability failures cost me 50% of the season",
+   "url": "https://www.motorsport.com/f1/news/valtteri-bottas-cadillac-reliability-failures-cost-me-50-of-the-season-/10885969/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2027-01-02T11:00:16.000Z",
+   "makes": [
+    "cadillac"
+   ],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "42e1f069a64c",
+   "title": "Przejechał Dacią milion kilometrów na LPG. Oszczędził ponad 220 tys. zł",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-przejechal-dacia-milion-kilometrow-na-lpg-oszczedzil-ponad-2,nId,23594487",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2027-01-02T10:36:33.000Z",
+   "makes": [
+    "dacia"
+   ],
+   "topics": []
+  },
+  {
+   "id": "f6be66f3abb8",
+   "title": "Every Car Brand BMW Owns (And A Few That It Sold)",
+   "url": "https://www.jalopnik.com/2358515/every-car-brand-bmw-few-sold-shut-down/",
+   "source": "jalopnik",
+   "lang": "en",
+   "published": "2027-01-02T10:25:00.000Z",
+   "makes": [
+    "bmw"
+   ],
+   "topics": [],
+   "lead": "BMW's corporate history includes a luxury-brand tug-of-war, a surprising chapter in British SUV development, and nameplates that may yet return."
+  },
+  {
+   "id": "6a6beaf6e909",
+   "title": "To jeden z kilkuset egzemplarzy. Jest oparty na małym Citroenie",
+   "url": "https://autoblog.spidersweb.pl/to-jeden-z-kilkuset-egzemplarzy-jest-oparty-na-malym-citroenie",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2027-01-02T10:08:00.000Z",
+   "makes": [
+    "citroen"
+   ],
+   "topics": []
+  },
+  {
+   "id": "6a595411676a",
+   "title": "The Chinese Government Is Bringing Back Subsidies To Combat Slowing EV Sales",
+   "url": "https://www.carscoops.com/2360110/china-ev-hybrid-subsidies/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2027-01-02T10:00:00.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "While the demand for electric vehicles slowed in China in 2026, new EV subsidies, as well as the removal of combustion-engine subsidies, may help boost sales."
+  },
+  {
+   "id": "be9172e503b4",
+   "title": "10 modeli, które przetrwały na rynku najdłużej. Jeden jest w ofercie od ponad 90 lat",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/najstarsze-nazwy-modeli-ktore-wciaz-sa-w-produkcji-rekordzista-ma-ponad-90-lat/qq1mdmx",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2027-01-02T09:57:46.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "2a8cad1f143f",
+   "title": "Norway Registered Over 40,000 New Cars Last Month. Only 331 Weren't EVs",
+   "url": "https://insideevs.com/news/820615/norway-december-ev-sales-record/",
+   "source": "insideevs",
+   "lang": "en",
+   "published": "2027-01-02T09:56:12.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "a75746284c29",
+   "title": "F1 2026 recap: Stronger Ferrari showing ends in classic Maranello maelstrom",
+   "url": "https://www.motorsport.com/f1/news/f1-2026-recap-stronger-ferrari-showing-ends-in-classic-maranello-maelstrom/10885928/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2027-01-02T09:35:00.000Z",
+   "makes": [
+    "ferrari"
+   ],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "7592c6d4a20d",
+   "title": "Pijany staranował ciągnikiem radiowóz. Teraz nie może pić nawet jako pieszy",
+   "url": "https://motoryzacja.interia.pl/wiadomosci/news-pijany-staranowal-ciagnikiem-radiowoz-teraz-nie-moze-pic-naw,nId,23595361",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2027-01-02T09:15:53.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "8c0c3ede94b8",
+   "title": "Możesz kupić legendę rallycrossu. Tylko cenę wymyśl sobie sam",
+   "url": "https://autoblog.spidersweb.pl/fiat-126p-rallycross-na-sprzedaz",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2027-01-02T09:04:00.000Z",
+   "makes": [],
+   "topics": [
+    "motorsport"
+   ]
+  },
+  {
+   "id": "a271a17ec27d",
+   "title": "Dziwne Audi na polskich drogach. W salonie tego nie kupisz",
+   "url": "https://autoblog.spidersweb.pl/dziwne-audi-na-polskich-drogach",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2027-01-02T08:19:00.000Z",
+   "makes": [
+    "audi"
+   ],
+   "topics": []
+  },
+  {
+   "id": "1fc9b380c80b",
+   "title": "Niemcy sprawdzili jakość i ceny używanych aut z Chin. Wnioski ADAC mogą zaskoczyć",
+   "url": "https://elektromobilni.pl/niemcy-sprawdzili-jakosc-uzywanych-aut-z-chin/",
+   "source": "elektromobilni",
+   "lang": "pl",
+   "published": "2027-01-02T08:00:00.000Z",
+   "makes": [
+    "byd",
+    "skoda"
+   ],
+   "topics": [
+    "test",
+    "ev"
+   ]
+  },
+  {
+   "id": "fbe17d3ce539",
+   "title": "To była jedna z najnowocześniejszych stacji paliw w Polsce. Dziś wygląda jak każda inna",
+   "url": "https://autoblog.spidersweb.pl/stara-stacja-paliw-cpn-agip-poznan",
+   "source": "spidersweb-autoblog",
+   "lang": "pl",
+   "published": "2027-01-02T07:42:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "82d32914fa70",
+   "title": "Czy Renault i Dacia przestały produkować bezpieczne samochody? To nie tak",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/czy-renault-i-dacia-przestaly-produkowac-bezpieczne-samochody-to-nie-tak/drgq983",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2027-01-02T07:39:00.000Z",
+   "makes": [
+    "dacia",
+    "renault"
+   ],
+   "topics": [
+    "test"
+   ]
+  },
+  {
+   "id": "045e611e1a25",
+   "title": "Co z przeglądami w 2027 r.? Sprawdziłem, które zmiany są realne. Ze zdjęciami jeszcze poczekamy",
+   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/przeglady-techniczne-w-2027-r-co-sie-zmieni-nowe-przepisy-oplaty-i-kary/zpps8xr",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2027-01-02T07:08:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "d2fc364ee50a",
+   "title": "Dwa tanie SUV-y, jeden kosztowny błąd. Policzyłem, ile naprawdę kosztują Dacia i MG",
+   "url": "https://www.auto-swiat.pl/testy/porownania-samochodow/dacia-duster-hybrid-czy-mg-zs-hybrid-policzylem-koszty-eksploatacji-przez-trzy-lata/4tbw3dd",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2027-01-02T06:17:00.000Z",
+   "makes": [
+    "dacia",
+    "mg"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "0bf9000d7f47",
+   "title": "Od 1 stycznia wyższe kary za radio w aucie. Kontrolerzy chodzą i robią zdjęcia",
+   "url": "https://motoryzacja.interia.pl/porady/news-od-1-stycznia-wyzsze-kary-za-radio-w-aucie-kontrolerzy-chodz,nId,23595186",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2027-01-02T06:10:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "4087ee013c48",
+   "title": "Dlaczego w nowych samochodach nie ma koła zapasowego? Producenci mają trzy powody i spory interes",
+   "url": "https://www.auto-swiat.pl/porady/eksploatacja/dlaczego-nowe-samochody-nie-maja-kola-zapasowego-trzy-glowne-powody/4bhbkm9",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2027-01-02T05:33:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "754340862f51",
+   "title": "Top Selling Electric Vehicles in the World — Record Month, 26% BEV Share in November!",
+   "url": "https://cleantechnica.com/2027/01/01/top-selling-electric-vehicles-in-the-world-record-month-26-bev-share-in-november/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2027-01-02T04:58:50.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "BEVs are ramping up, while PHEVs slowly walk down to extinction. Plugin vehicle registrations were up 13% year over year (YoY) globally in November, ending the month at around 2.25 million units…"
+  },
+  {
+   "id": "ba6c1c0d5b6c",
+   "title": "Obowiązkowa wymiana prawa jazdy. Kto musi to zrobić w 2027 roku?",
+   "url": "https://motoryzacja.interia.pl/porady/news-obowiazkowa-wymiana-prawa-jazdy-kto-musi-to-zrobic-w-2027-ro,nId,23595175",
+   "source": "interia-moto",
+   "lang": "pl",
+   "published": "2027-01-02T04:55:05.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "747620911b5c",
+   "title": "Dostałeś już taki mandat? Drugi może kosztować nawet 5000 zł. Wyjaśniam podwójne kary",
+   "url": "https://www.auto-swiat.pl/porady/recydywa-drogowa-czy-wiesz-na-czym-naprawde-polega/lf0fyc5",
+   "source": "onet-moto",
+   "lang": "pl",
+   "published": "2027-01-02T04:54:00.000Z",
+   "makes": [],
+   "topics": []
+  },
+  {
+   "id": "67c9c232e97b",
+   "title": "Chinese Automakers Have Already Reshaped Philippine Auto Market",
+   "url": "https://cleantechnica.com/2027/01/01/chinese-automakers-have-already-reshaped-philippine-auto-market/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2027-01-02T04:01:34.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "Rules in the Philippines encourage zero-tariff imports rather than local assembly, for now WHILE Chinese automakers have built nearly 1 million units of annual vehicle manufacturing capacity across…"
+  },
   {
    "id": "ad20ce7122fb",
    "title": "Ex-Ferrari academy boss recalls Jules Bianchi’s Charles Leclerc tip-off and 2017 F2 shootout",
@@ -211,7 +514,7 @@
   },
   {
    "id": "e7dea44cf435",
-   "title": "Honda issues formal warning to MotoGP rider Diogo Moreira over drink driving incident",
+   "title": "Honda warns Diogo Moreira after DUI incident, will consider further action",
    "url": "https://www.motorsport.com/motogp/news/honda-issues-formal-warning-to-motogp-rider-diogo-moreira-over-drink-driving-incident/10885919/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
    "source": "motorsport",
    "lang": "en",
@@ -568,6 +871,19 @@
    "id": "1157f6f57ff2",
    "title": "Zamęt w Chinach. Wiceprezes Grupy BYD aresztowany, prezes i założyciel zamilkł",
    "url": "https://elektrowoz.pl/tech/zamet-w-chinach-wiceprezes-grupy-byd-aresztowany-prezes-i-zalozyciel-zamilkl/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2027-01-01T13:54:35.000Z",
+   "makes": [
+    "byd"
+   ],
+   "topics": [],
+   "lead": "Policja aresztowała członka zarządu BYD Electronic i wiceprezesa Grupy BYD, Jiang Xiangronga, donoszą chińskie media. Według plotek ma chodzić o zobowiązania..."
+  },
+  {
+   "id": "11b44db82bfb",
+   "title": "Zamęt w Chinach. Wiceprezes Grupy BYD aresztowany, prezes i założyciel zamilkł [akt.]",
+   "url": "https://elektrowoz.pl/tech/zamet-w-chinach-wiceprezes-grupy-byd-aresztowany-prezes-i-zalozyciel-zamilkl-akt/",
    "source": "elektrowoz",
    "lang": "pl",
    "published": "2027-01-01T13:54:35.000Z",
@@ -2806,7 +3122,7 @@
   },
   {
    "id": "a3e07a41ce13",
-   "title": "F1 2026 Recap: Racing Bulls leads the midfield after best-ever season",
+   "title": "F1 2026 recap: Racing Bulls leads the midfield after best-ever season",
    "url": "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
    "source": "motorsport",
    "lang": "en",
@@ -10888,327 +11204,6 @@
    "source": "wp-moto",
    "lang": "pl",
    "published": "2026-12-24T07:00:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "5707a8498de9",
-   "title": "Nowe znaki już w 51 miejscach. Dlaczego drogowcy montują je parami?",
-   "url": "https://motoryzacja.interia.pl/wiadomosci/news-nowe-znaki-juz-w-51-miejscach-dlaczego-drogowcy-montuja-je-p,nId,23592316",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-24T06:41:59.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "531572e385aa",
-   "title": "Trzeci pas ruchu na A4. Ruszają przygotowania do rozbudowy",
-   "url": "https://motoryzacja.interia.pl/polskie-drogi/news-trzeci-pas-ruchu-na-a4-ruszaja-przygotowania-do-rozbudowy,nId,23592412",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-24T06:37:35.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "7fcf5613a5d7",
-   "title": "Audi Gets Green Light To Test Level 4 Self-Driving Cars On The Autobahn",
-   "url": "https://www.motor1.com/news/819979/audi-level-4-autobahn-testing/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-24T06:35:00.000Z",
-   "makes": [
-    "audi"
-   ],
-   "topics": [
-    "test"
-   ]
-  },
-  {
-   "id": "8f3467ea5236",
-   "title": "Co z awaryjnością hybryd po długim dystansie? Rozebraliśmy siedem hybryd po 100 tys. km",
-   "url": "https://www.auto-swiat.pl/uzywane/uzywane-hybrydy-nasze-wyniki-testow-niezawodnosci-7-modeli-po-100-tys-km/wn1hwtn",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-24T06:17:00.000Z",
-   "makes": [],
-   "topics": [
-    "test",
-    "ev"
-   ]
-  },
-  {
-   "id": "e6e0e21795a3",
-   "title": "Obciążenie dachu w autach. Nie chodzi tylko o masę ładunku",
-   "url": "https://motoryzacja.interia.pl/porady/news-obciazenie-dachu-w-autach-nie-chodzi-tylko-o-mase-ladunku,nId,23592013",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-24T06:15:02.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "1ee0d9356709",
-   "title": "Dlaczego autobusy w PRL były czerwono-kremowe? Nie był to przypadek. I nie wszystkie takie były",
-   "url": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/dlaczego-autobusy-w-prl-byly-bialo-czerwone-to-nie-przypadek/pm6k4yc",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-24T05:46:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "1ea7862c4f37",
-   "title": "Który SUV Volvo jest najlepszy? Porównuję XC60 i XC90. Na jednego mechanicy każą uważać",
-   "url": "https://www.auto-swiat.pl/uzywane/co-warto-kupic/ktory-suv-volvo-jest-najlepszy-porownuje-xc60-i-xc90-ceny-awarie-i-usterki/frqrzew",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-24T05:16:00.000Z",
-   "makes": [
-    "volvo"
-   ],
-   "topics": [
-    "launch"
-   ]
-  },
-  {
-   "id": "5828ee106a40",
-   "title": "Honda's HRC Civic Type R Is Headed For Production, And It Debuts In January",
-   "url": "https://www.carscoops.com/2356091/honda-civic-type-r-hrc-production/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-24T05:08:45.000Z",
-   "makes": [
-    "honda"
-   ],
-   "topics": [
-    "launch"
-   ],
-   "lead": "Honda's racing arm has spent the past year sharpening an already serious hot hatch. The new version will share the stage with two other Type Rs.",
-   "launchDate": "2027-01"
-  },
-  {
-   "id": "7c7c384efa4f",
-   "title": "Przejazd na czerwonym, by puścić na karetkę. Można?",
-   "url": "https://www.auto-swiat.pl/porady/prawo/czy-mozna-przejechac-na-czerwonym-swietle-zeby-przepuscic-karetke/tn5zk0d",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-24T04:51:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "85cc59ef7449",
-   "title": "Ważna aktualizacja Android Auto. Kierowcy zyskają nowe funkcje",
-   "url": "https://motoryzacja.interia.pl/porady/news-wazna-aktualizacja-android-auto-kierowcy-zyskaja-nowe-funkcj,nId,23592002",
-   "source": "interia-moto",
-   "lang": "pl",
-   "published": "2026-12-24T04:25:00.000Z",
-   "makes": [],
-   "topics": []
-  },
-  {
-   "id": "6449760df2b7",
-   "title": "OSLO martwi się robotaxi. „Mogą obniżyć ceny, odciągnąć ludzi od publicznego transportu i zwiększyć korki”",
-   "url": "https://elektrowoz.pl/transport/oslo-martwi-sie-robotaxi-moga-obnizyc-ceny-odciagnac-ludzi-od-publicznego-transportu-i-zwiekszyc-korki/",
-   "source": "elektrowoz",
-   "lang": "pl",
-   "published": "2026-12-24T00:53:01.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "Stolica Norwegii przymierza się do uregulowania segmentu autonomicznych taksówek. Miasto obawia się, że ich obecność spowoduje obniżenie cen za usługi transportu..."
-  },
-  {
-   "id": "8e5ae230c5b1",
-   "title": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
-   "url": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-24T00:48:52.000Z",
-   "makes": [],
-   "topics": [
-    "test",
-    "ev"
-   ],
-   "lead": "Somewhere, a guy in Pit Vipers is recording a Facebook video from the front seat of his pickup claiming that Chinese EVs are inherently unsafe. Unfortunately for him, of the nineteen Chinese models…"
-  },
-  {
-   "id": "9523a29724d6",
-   "title": "Fernando Alonso pokes fun at Lando Norris losing No. 1 in F1 Secret Santa",
-   "url": "https://www.motorsport.com/f1/news/fernando-alonso-pokes-fun-at-lando-norris-losing-no-1-in-f1-secret-santa/10884690/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-23T23:53:00.000Z",
-   "makes": [],
-   "topics": [
-    "motorsport"
-   ]
-  },
-  {
-   "id": "5008320c3b00",
-   "title": "You Can't Charge The Tesla Cybercab At Home. Here's The Workaround",
-   "url": "https://insideevs.com/news/819973/tesla-cybercab-delivery-charging-supercharging/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-23T23:04:06.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": []
-  },
-  {
-   "id": "a948d302f88c",
-   "title": "This German Firm Wants To Turn The Revuelto Into A Legitimate Hypercar",
-   "url": "https://www.carscoops.com/2349120/grail-automotive-galahad-hypercar/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-23T23:00:00.000Z",
-   "makes": [
-    "lamborghini"
-   ],
-   "topics": [],
-   "lead": "Grail Automotive, best known for its exhaust systems, is teasing a supercar that would make the Lamborghini Revuelto it's based on seem slow in comparison."
-  },
-  {
-   "id": "42bf43e3baf8",
-   "title": "Sweden has a clever way to get more solar power when the sun is low",
-   "url": "https://electrek.co/2026/12/23/sweden-has-a-clever-way-to-get-more-solar-power-when-the-sun-is-low/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-23T22:52:34.000Z",
-   "makes": [],
-   "topics": [
-    "test"
-   ],
-   "lead": "Sweden is about to put a solar tracking system to the test that’s designed to make the most of the sun when it’s low in the sky – and let the wind do the work when it gets blustery."
-  },
-  {
-   "id": "56c03a999509",
-   "title": "America’s most affordable new EV is finally rolling off the assembly line [video]",
-   "url": "https://electrek.co/2026/12/23/americas-most-affordable-new-ev-is-finally-rolling-off-the-assembly-line-video/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-23T22:06:41.000Z",
-   "makes": [],
-   "topics": [
-    "launch",
-    "ev"
-   ],
-   "lead": "After years of teasers, prototypes, grand openings, and promises of a back-to-basics pickup that won’t cost a fortune, Slate Auto’s electric trucks are finally rolling off the company’s new Indiana…"
-  },
-  {
-   "id": "c39f330ee8f0",
-   "title": "The US Air Force is using solar panels that can outsmart shade",
-   "url": "https://electrek.co/2026/12/23/us-air-force-is-using-solar-panels-that-can-outsmart-shade/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-23T21:59:46.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "The US Air Force is now generating electricity with solar panels that can draw more power from sunlight, even when they’re partially shaded or dirty."
-  },
-  {
-   "id": "14c973422b08",
-   "title": "Even A Batmobile Has Serious Competition At This Auction",
-   "url": "https://www.carscoops.com/2355942/batmobile-tucson-auto-museum-auction/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-23T21:55:42.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "The chance to own a genuine Batmobile may be too much to resist. However, a rare post-war three-wheeler and an Italian-American mashup make it a tough choice."
-  },
-  {
-   "id": "18556c810504",
-   "title": "The 8 cheapest EVs to lease right now, starting under $400/month",
-   "url": "https://electrek.co/2026/12/23/8-cheapest-evs-to-lease-right-now-starting-under-400-month/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-23T21:40:25.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ],
-   "lead": "You don’t need to spend a fortune to drive an electric car, but finding a good deal can take some digging. We rounded up some of the most affordable EVs you can lease right now, with prices starting…"
-  },
-  {
-   "id": "5ac41b032c6e",
-   "title": "NASA's Curiosity Mars Rover Sets Record For Longest-Operating Robot On Another Planet",
-   "url": "https://www.jalopnik.com/2355926/nasa-curiosity-mars-rover-sets-record-longest-operating-robot-another-planet/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-23T21:40:06.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "It isn't even the first record that Curiosity has broken this year, but the rover still took a selfie to commemorate the occasion."
-  },
-  {
-   "id": "3ce52f2a4e81",
-   "title": "Lando Norris shocked at Oscar Piastri’s seafood Christmas meal",
-   "url": "https://www.motorsport.com/f1/news/lando-norris-shocked-at-oscar-piastris-seafood-christmas-meal/10884676/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-23T21:00:02.000Z",
-   "makes": [
-    "mclaren"
-   ],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "b36bc57f63f7",
-   "title": "Why Do BMW's Neue Klasse EVs Use Round Battery Cells?",
-   "url": "https://www.carscoops.com/2349103/bmw-gen6-ev-batteries/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-23T21:00:00.000Z",
-   "makes": [
-    "bmw"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Learn about how BMW makes batteries for its Neue Klasse EVs and why the cells themselves are round."
-  },
-  {
-   "id": "442e643b2666",
-   "title": "Podcast: Electrek car of the year, 2026 in the EV world, and more",
-   "url": "https://electrek.co/2026/12/23/podcast-electrek-car-of-the-year-2026-in-the-ev-world-and-more/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-23T20:27:25.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ],
-   "lead": "On the Electrek Podcast , we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss Electrek’s car of the year, 2026 in the EV world…"
-  },
-  {
-   "id": "9340f0215aa4",
-   "title": "Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real Model Y threat",
-   "url": "https://electrek.co/2026/12/23/rivian-r2-with-point-to-point-autonomy-is-electreks-2026-vehicle-of-the-year-and-a-real-model-y-threat/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-23T20:08:56.000Z",
-   "makes": [
-    "rivian",
-    "tesla"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "At Electrek, we’re always looking for the big step changes on the road to an all-electric future. In 2026, the biggest step changes came early in the year and then again late in 2026 — both from the…"
-  },
-  {
-   "id": "47bcc2f60882",
-   "title": "Zielona strzałka w lewo nie zawsze pozwala zawrócić. Wielu kierowców wpada w tę pułapkę",
-   "url": "https://www.auto-swiat.pl/porady/zielone-swiatlo-i-strzalka-w-lewo-kiedy-nie-wolno-zawrocic-na-skrzyzowaniu/47zt52n",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-23T20:01:00.000Z",
    "makes": [],
    "topics": []
   }
