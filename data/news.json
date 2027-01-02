@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T22:45:04.757Z",
+ "generatedAt": "2027-01-02T03:29:39.030Z",
  "feeds": [
   {
    "id": "auto-swiat",
@@ -18,9 +18,8 @@
   },
   {
    "id": "elektrowoz",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 10
   },
   {
    "id": "autokult",
@@ -71,7 +70,7 @@
   {
    "id": "electrek",
    "ok": true,
-   "count": 104
+   "count": 103
   },
   {
    "id": "motor1",
@@ -90,6 +89,113 @@
   }
  ],
  "items": [
+  {
+   "id": "ad20ce7122fb",
+   "title": "Ex-Ferrari academy boss recalls Jules Bianchi’s Charles Leclerc tip-off and 2017 F2 shootout",
+   "url": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2027-01-02T03:00:03.000Z",
+   "makes": [
+    "ferrari"
+   ],
+   "topics": [
+    "recall"
+   ]
+  },
+  {
+   "id": "e6cb7671f46e",
+   "title": "Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars",
+   "url": "https://cleantechnica.com/2027/01/01/toyota-kei-truck-solid-state-ev-battery-us-market/",
+   "source": "cleantechnica",
+   "lang": "en",
+   "published": "2027-01-02T02:58:26.000Z",
+   "makes": [
+    "toyota"
+   ],
+   "topics": [
+    "launch",
+    "ev"
+   ],
+   "lead": "t's not an EV, but that doesn't mean it will never be an EV: Toyota will launch the new KEI-01 tiny utility truck in the US in 2027 under its new \"Scion by Toyota\" innovation-centered brand."
+  },
+  {
+   "id": "bc8351f6236d",
+   "title": "Toyota Tacoma Driver Swept Sideways By Raging Floodwater In California",
+   "url": "https://www.motor1.com/news/820608/toyota-tacoma-flood-road-crossing-video/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2027-01-02T02:56:51.000Z",
+   "makes": [
+    "toyota"
+   ],
+   "topics": []
+  },
+  {
+   "id": "ade9d0d1fa71",
+   "title": "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari",
+   "url": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2027-01-02T01:00:02.000Z",
+   "makes": [
+    "ferrari"
+   ],
+   "topics": [
+    "test",
+    "motorsport"
+   ]
+  },
+  {
+   "id": "40893b630593",
+   "title": "Chinese Electric SUV Claims First 45-Degree Snow Slope Climb",
+   "url": "https://www.motor1.com/news/820604/voyah-taishan-x8-snow-climb/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2027-01-02T01:00:00.000Z",
+   "makes": [
+    "audi"
+   ],
+   "topics": [
+    "ev"
+   ]
+  },
+  {
+   "id": "00c2b0640294",
+   "title": "Lewis Hamilton signs one-of-one Ferrari Topps card alongside hero Ayrton Senna",
+   "url": "https://www.motorsport.com/culture/news/lewis-hamilton-signs-one-of-one-ferrari-card-alongside-childhood-hero-ayrton-senna-for-2026-topps-d/10885881/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
+   "source": "motorsport",
+   "lang": "en",
+   "published": "2027-01-02T00:10:18.000Z",
+   "makes": [
+    "ferrari"
+   ],
+   "topics": [
+    "launch",
+    "motorsport"
+   ]
+  },
+  {
+   "id": "15913d339994",
+   "title": "A Small U.S. Shop Is Bringing Back The Wild 1990s Romulus Predator",
+   "url": "https://www.carscoops.com/2359431/romulus-predator-sema-return/",
+   "source": "carscoops",
+   "lang": "en",
+   "published": "2027-01-01T23:00:00.000Z",
+   "makes": [],
+   "topics": [],
+   "lead": "The Romulus Predator was supposed to be one of the first American-made supercars. Now, a shop in Wisconsin plans to update and resurrect the concept."
+  },
+  {
+   "id": "8161c6413d10",
+   "title": "GM Envisions A Steering Wheel With Interchangeable Controls",
+   "url": "https://www.motor1.com/news/820561/gm-steering-wheel-patent-wheelchair/",
+   "source": "motor1",
+   "lang": "en",
+   "published": "2027-01-01T23:00:00.000Z",
+   "makes": [],
+   "topics": []
+  },
   {
    "id": "3284506473a4",
    "title": "I Yearn To Drive The Earth-Shatteringly Cute Wuling Mini EV Cabrio",
@@ -348,6 +454,19 @@
     "ev",
     "motorsport"
    ]
+  },
+  {
+   "id": "b15be8ee5fe3",
+   "title": "Polska będzie miał 20 proc. elektryków wśród aut nowych w 2032 roku. 50 procent przed 2040, 80 proc. po 2045 roku [prognozy]",
+   "url": "https://elektrowoz.pl/auta/polska-bedzie-mial-20-proc-elektrykow-wsrod-aut-nowych-w-2032-roku-50-procent-przed-2040-80-proc-po-2045-roku-prognozy/",
+   "source": "elektrowoz",
+   "lang": "pl",
+   "published": "2027-01-01T16:56:33.000Z",
+   "makes": [],
+   "topics": [
+    "ev"
+   ],
+   "lead": "Austriacki analityk LeRaffl sprawdza sprzedaż samochodów elektrycznych na świecie i tworzy nieustanne prognozy dotyczące tego, kiedy który rynek osiągnie poszczególne progi..."
   },
   {
    "id": "a246d507f4ef",
@@ -11092,126 +11211,6 @@
    "published": "2026-12-23T20:01:00.000Z",
    "makes": [],
    "topics": []
-  },
-  {
-   "id": "dfc0cb061385",
-   "title": "Eddie Irvine reveals how Michael Schumacher defied Ferrari's \"shocker of a car\" in 1996",
-   "url": "https://www.motorsport.com/f1/news/eddie-irvine-reveals-how-michael-schumacher-defied-ferraris-shocker-of-a-car-in-1996/10884669/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-23T20:00:03.000Z",
-   "makes": [
-    "ferrari"
-   ],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "e009aa94bd7a",
-   "title": "Volvo Says Touchscreens Aren't As Distracting As We Think",
-   "url": "https://www.motor1.com/news/819952/volvo-says-touchscreens-arent-distracting/",
-   "source": "motor1",
-   "lang": "en",
-   "published": "2026-12-23T20:00:00.000Z",
-   "makes": [
-    "volvo"
-   ],
-   "topics": []
-  },
-  {
-   "id": "d813299d1617",
-   "title": "Former NFL star Delanie Walker is looking for funding to pursue racing career",
-   "url": "https://www.motorsport.com/arca/news/former-nfl-star-delanie-walker-is-looking-for-funding-to-pursue-racing-career/10884687/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-23T19:42:02.000Z",
-   "makes": [
-    "dodge"
-   ],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "a36d59185b3a",
-   "title": "NHTSA Wants To Know If You Prefer Hitting Pedestrians At Low Speeds Or Getting False Positive Emergency Braking Events",
-   "url": "https://www.jalopnik.com/2354567/nhtsa-proposes-hitting-pedestrians-low-speeds-false-positive-emergency-braking/",
-   "source": "jalopnik",
-   "lang": "en",
-   "published": "2026-12-23T19:25:00.000Z",
-   "makes": [],
-   "topics": [],
-   "lead": "Instead of the currently proposed 40-mph no-contact requirement, NHTSA is considering reducing that to 18.6 mph, and pushing back the AEB mandate to 2029."
-  },
-  {
-   "id": "c650d9334821",
-   "title": "Chińskie samochody elektryczne mają coraz większy problem. Liczba skarg na akumulatory wzrosła o 60 proc.",
-   "url": "https://www.auto-swiat.pl/porady/problemy-z-akumulatorami-elektrykow-w-chinach-skargi-rosna-o-60-procent/08r5n48",
-   "source": "onet-moto",
-   "lang": "pl",
-   "published": "2026-12-23T19:02:00.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "3d7b321d90a1",
-   "title": "Geely Shipped Its First Batch Of Electric Crossovers To Canada",
-   "url": "https://insideevs.com/news/819961/geely-e5-canada-import-boat/",
-   "source": "insideevs",
-   "lang": "en",
-   "published": "2026-12-23T19:01:24.000Z",
-   "makes": [],
-   "topics": [
-    "ev"
-   ]
-  },
-  {
-   "id": "3459e9eb243f",
-   "title": "Arvid Lindblad and family volunteer at London homelessness charity",
-   "url": "https://www.motorsport.com/f1/news/arvid-lindblad-and-family-volunteer-at-london-homelessness-charity/10884666/?amp%3Butm_medium=referral&amp%3Butm_campaign=RSS-ALL&amp%3Butm_term=News&amp%3Butm_content=www",
-   "source": "motorsport",
-   "lang": "en",
-   "published": "2026-12-23T19:00:04.000Z",
-   "makes": [],
-   "topics": [
-    "launch",
-    "motorsport"
-   ]
-  },
-  {
-   "id": "d77500ca20f5",
-   "title": "The 2027 Kia Seltos Hybrid Feels Halfway To A Sportage",
-   "url": "https://www.carscoops.com/2349101/2027-kia-sportage-hybrid-review-australia/",
-   "source": "carscoops",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00.000Z",
-   "makes": [
-    "kia"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "With an all-new design and a hybrid-only powertrain, the 2027 Kia Seltos Hybrid is a crossover with a lot to like and some stiff competition on price."
-  },
-  {
-   "id": "539ec1f0cbe7",
-   "title": "EcoFlow RIVER 256Wh and 512Wh Gen4 power stations hit new lows from $218, Segway Max G2 e-scooter $630, more",
-   "url": "https://electrek.co/2026/12/23/ecoflow-river-256wh-and-512wh-gen4-power-stations/",
-   "source": "electrek",
-   "lang": "en",
-   "published": "2026-12-23T19:00:00.000Z",
-   "makes": [
-    "tesla"
-   ],
-   "topics": [
-    "ev"
-   ],
-   "lead": "Our midweek Green Deals is seeing plenty of low prices, like the latest EcoFlow RIVER 260 256Wh Gen4 and RIVER 520 512Wh Gen4 Power Stations at new lows from $218 . Behind those is a spotlight on…"
   }
  ]
 }
